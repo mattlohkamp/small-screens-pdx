@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-29T01:38:15.794Z",
-  "generator": "1.7.0-3b44223",
+  "generated_at": "2026-11-29T10:58:28.822Z",
+  "generator": "1.7.0-eea152b",
   "window": {
-    "start": "2026-11-28",
-    "end": "2026-12-04"
+    "start": "2026-11-29",
+    "end": "2026-12-05"
   },
   "venues": [
     {
@@ -159,136 +159,6 @@
   ],
   "films": [
     {
-      "id": null,
-      "slug": "the-cat-returns-dub-2002",
-      "title": "The Cat Returns (Dubbed)",
-      "year": 2002,
-      "director": "Hiroyuki Morita",
-      "runtime_minutes": 75,
-      "overview": "Young Haru rescues a cat from being run over, but soon learns it's no ordinary feline; it happens to be the Prince of the Cats.",
-      "poster_path": null,
-      "genres": [],
-      "showtimes": [
-        {
-          "venue_id": "cinemagic",
-          "datetime": "2026-11-28T14:40:00",
-          "format": null,
-          "ticket_url": "https://tickets.thecinemagictheater.com/checkout/showing/the-cat-returns-dub/4116577/"
-        },
-        {
-          "venue_id": "cinemagic",
-          "datetime": "2026-12-03T17:10:00",
-          "format": null,
-          "ticket_url": "https://tickets.thecinemagictheater.com/checkout/showing/the-cat-returns-dub/4116571/"
-        }
-      ]
-    },
-    {
-      "id": null,
-      "slug": "whisper-of-the-heart-dubbed-1995",
-      "title": "Whisper of the Heart (Dubbed)",
-      "year": 1995,
-      "director": "Yoshifumi Kondo",
-      "runtime_minutes": 111,
-      "overview": "Shizuku lives a simple life, dominated by her love for stories and writing. One day she notices that all the library books she has have been previously checked out by the same person: \"Seiji Amasawa.\"",
-      "poster_path": null,
-      "genres": [],
-      "showtimes": [
-        {
-          "venue_id": "cinemagic",
-          "datetime": "2026-11-28T16:30:00",
-          "format": null,
-          "ticket_url": "https://tickets.thecinemagictheater.com/checkout/showing/whisper-of-the-heart-dubbed/4116568/"
-        }
-      ]
-    },
-    {
-      "id": 128,
-      "slug": "princess-mononoke-1997",
-      "title": "Princess Mononoke",
-      "year": 1997,
-      "director": "Hayao Miyazaki",
-      "runtime_minutes": 134,
-      "overview": "Ashitaka, a prince of the disappearing Emishi people, is cursed by a demonized boar god and must journey to the west to find a cure. Along the way, he encounters San, a young human woman fighting to protect the forest, and Lady Eboshi, who is trying to destroy it. Ashitaka must find a way to bring balance to this conflict.",
-      "poster_path": "/cMYCDADoLKLbB83g4WnJegaZimC.jpg",
-      "genres": [
-        "Adventure",
-        "Fantasy",
-        "Animation"
-      ],
-      "showtimes": [
-        {
-          "venue_id": "cinemagic",
-          "datetime": "2026-11-28T19:00:00",
-          "format": null,
-          "ticket_url": "https://tickets.thecinemagictheater.com/checkout/showing/princess-mononoke/4133469/"
-        },
-        {
-          "venue_id": "cinemagic",
-          "datetime": "2026-11-29T16:10:00",
-          "format": null,
-          "ticket_url": "https://tickets.thecinemagictheater.com/checkout/showing/princess-mononoke/4133475/"
-        },
-        {
-          "venue_id": "cinemagic",
-          "datetime": "2026-11-30T15:45:00",
-          "format": null,
-          "ticket_url": "https://tickets.thecinemagictheater.com/checkout/showing/princess-mononoke/4133470/"
-        },
-        {
-          "venue_id": "cinemagic",
-          "datetime": "2026-12-03T19:00:00",
-          "format": null,
-          "ticket_url": "https://tickets.thecinemagictheater.com/checkout/showing/princess-mononoke/4133471/"
-        }
-      ],
-      "imdb_id": "tt0119698",
-      "rt_score": null,
-      "imdb_rating": 8.3,
-      "metacritic_score": 78,
-      "match_confidence": "verified"
-    },
-    {
-      "id": 11621,
-      "slug": "porco-rosso-1992",
-      "title": "Porco Rosso",
-      "year": 1992,
-      "director": "Hayao Miyazaki",
-      "runtime_minutes": 93,
-      "overview": "In Italy in the 1930s, sky pirates in biplanes terrorize wealthy cruise ships as they sail the Adriatic Sea. The only pilot brave enough to stop the scourge is the mysterious Porco Rosso, a former World War I flying ace who was somehow turned into a pig during the war. As he prepares to battle the pirate crew's American ace, Porco Rosso enlists the help of spunky girl mechanic Fio Piccolo and his longtime friend Madame Gina.",
-      "poster_path": "/8mIvSvnVBApfORL9N6S38Q7wD6A.jpg",
-      "genres": [
-        "Animation",
-        "Adventure",
-        "Fantasy"
-      ],
-      "showtimes": [
-        {
-          "venue_id": "cinemagic",
-          "datetime": "2026-11-28T21:45:00",
-          "format": null,
-          "ticket_url": "https://tickets.thecinemagictheater.com/checkout/showing/porco-rosso-sub/4116572/"
-        },
-        {
-          "venue_id": "cinemagic",
-          "datetime": "2026-11-29T14:00:00",
-          "format": null,
-          "ticket_url": "https://tickets.thecinemagictheater.com/checkout/showing/porco-rosso-sub/4116574/"
-        },
-        {
-          "venue_id": "cinemagic",
-          "datetime": "2026-12-02T16:50:00",
-          "format": null,
-          "ticket_url": "https://tickets.thecinemagictheater.com/checkout/showing/porco-rosso-sub/4116575/"
-        }
-      ],
-      "imdb_id": "tt0104652",
-      "rt_score": null,
-      "imdb_rating": 7.7,
-      "metacritic_score": 83,
-      "match_confidence": "verified"
-    },
-    {
       "id": 791523,
       "slug": "wildwood-2026",
       "title": "Wildwood",
@@ -314,30 +184,6 @@
           "datetime": "2026-11-29T21:00:00",
           "format": null,
           "ticket_url": "https://tickets.thecinemagictheater.com/checkout/showing/wildwood-2/4406925/"
-        },
-        {
-          "venue_id": "laurelhurst",
-          "datetime": "2026-11-28T12:00:00",
-          "format": null,
-          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46657"
-        },
-        {
-          "venue_id": "laurelhurst",
-          "datetime": "2026-11-28T15:30:00",
-          "format": null,
-          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46704"
-        },
-        {
-          "venue_id": "laurelhurst",
-          "datetime": "2026-11-28T19:00:00",
-          "format": null,
-          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46705"
-        },
-        {
-          "venue_id": "laurelhurst",
-          "datetime": "2026-11-28T21:50:00",
-          "format": null,
-          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46659"
         },
         {
           "venue_id": "laurelhurst",
@@ -392,12 +238,6 @@
           "datetime": "2026-12-02T19:00:00",
           "format": "OC",
           "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46690"
-        },
-        {
-          "venue_id": "baghdad",
-          "datetime": "2026-11-28T19:00:00",
-          "format": null,
-          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/103329?siteToken=ta6mvcbmchak78n7cqtdb8e3jw"
         },
         {
           "venue_id": "baghdad",
@@ -708,6 +548,80 @@
       "match_confidence": "verified"
     },
     {
+      "id": 11621,
+      "slug": "porco-rosso-1992",
+      "title": "Porco Rosso",
+      "year": 1992,
+      "director": "Hayao Miyazaki",
+      "runtime_minutes": 93,
+      "overview": "In Italy in the 1930s, sky pirates in biplanes terrorize wealthy cruise ships as they sail the Adriatic Sea. The only pilot brave enough to stop the scourge is the mysterious Porco Rosso, a former World War I flying ace who was somehow turned into a pig during the war. As he prepares to battle the pirate crew's American ace, Porco Rosso enlists the help of spunky girl mechanic Fio Piccolo and his longtime friend Madame Gina.",
+      "poster_path": "/8mIvSvnVBApfORL9N6S38Q7wD6A.jpg",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Fantasy"
+      ],
+      "showtimes": [
+        {
+          "venue_id": "cinemagic",
+          "datetime": "2026-11-29T14:00:00",
+          "format": null,
+          "ticket_url": "https://tickets.thecinemagictheater.com/checkout/showing/porco-rosso-sub/4116574/"
+        },
+        {
+          "venue_id": "cinemagic",
+          "datetime": "2026-12-02T16:50:00",
+          "format": null,
+          "ticket_url": "https://tickets.thecinemagictheater.com/checkout/showing/porco-rosso-sub/4116575/"
+        }
+      ],
+      "imdb_id": "tt0104652",
+      "rt_score": null,
+      "imdb_rating": 7.7,
+      "metacritic_score": 83,
+      "match_confidence": "verified"
+    },
+    {
+      "id": 128,
+      "slug": "princess-mononoke-1997",
+      "title": "Princess Mononoke",
+      "year": 1997,
+      "director": "Hayao Miyazaki",
+      "runtime_minutes": 134,
+      "overview": "Ashitaka, a prince of the disappearing Emishi people, is cursed by a demonized boar god and must journey to the west to find a cure. Along the way, he encounters San, a young human woman fighting to protect the forest, and Lady Eboshi, who is trying to destroy it. Ashitaka must find a way to bring balance to this conflict.",
+      "poster_path": "/cMYCDADoLKLbB83g4WnJegaZimC.jpg",
+      "genres": [
+        "Adventure",
+        "Fantasy",
+        "Animation"
+      ],
+      "showtimes": [
+        {
+          "venue_id": "cinemagic",
+          "datetime": "2026-11-29T16:10:00",
+          "format": null,
+          "ticket_url": "https://tickets.thecinemagictheater.com/checkout/showing/princess-mononoke/4133475/"
+        },
+        {
+          "venue_id": "cinemagic",
+          "datetime": "2026-11-30T15:45:00",
+          "format": null,
+          "ticket_url": "https://tickets.thecinemagictheater.com/checkout/showing/princess-mononoke/4133470/"
+        },
+        {
+          "venue_id": "cinemagic",
+          "datetime": "2026-12-03T19:00:00",
+          "format": null,
+          "ticket_url": "https://tickets.thecinemagictheater.com/checkout/showing/princess-mononoke/4133471/"
+        }
+      ],
+      "imdb_id": "tt0119698",
+      "rt_score": null,
+      "imdb_rating": 8.3,
+      "metacritic_score": 78,
+      "match_confidence": "verified"
+    },
+    {
       "id": null,
       "slug": "the-cat-returns-sub-2002",
       "title": "The Cat Returns (Subtitled)",
@@ -780,6 +694,25 @@
       ]
     },
     {
+      "id": null,
+      "slug": "the-cat-returns-dub-2002",
+      "title": "The Cat Returns (Dubbed)",
+      "year": 2002,
+      "director": "Hiroyuki Morita",
+      "runtime_minutes": 75,
+      "overview": "Young Haru rescues a cat from being run over, but soon learns it's no ordinary feline; it happens to be the Prince of the Cats.",
+      "poster_path": null,
+      "genres": [],
+      "showtimes": [
+        {
+          "venue_id": "cinemagic",
+          "datetime": "2026-12-03T17:10:00",
+          "format": null,
+          "ticket_url": "https://tickets.thecinemagictheater.com/checkout/showing/the-cat-returns-dub/4116571/"
+        }
+      ]
+    },
+    {
       "id": 927,
       "slug": "gremlins-1984",
       "title": "Gremlins",
@@ -799,6 +732,12 @@
           "datetime": "2026-12-04T19:00:00",
           "format": null,
           "ticket_url": "https://tickets.thecinemagictheater.com/checkout/showing/gremlins/4158029/"
+        },
+        {
+          "venue_id": "cinemagic",
+          "datetime": "2026-12-05T21:10:00",
+          "format": null,
+          "ticket_url": "https://tickets.thecinemagictheater.com/checkout/showing/gremlins/4158028/"
         }
       ],
       "imdb_id": "tt0087363",
@@ -831,6 +770,109 @@
       "rt_score": null,
       "imdb_rating": 6.2,
       "metacritic_score": null,
+      "match_confidence": "verified"
+    },
+    {
+      "id": 10437,
+      "slug": "the-muppet-christmas-carol-1992",
+      "title": "The Muppet Christmas Carol",
+      "year": 1992,
+      "director": "Brian Henson",
+      "runtime_minutes": 86,
+      "overview": "A retelling of the classic Dickens tale of Ebenezer Scrooge, miser extraordinaire. He is held accountable for his dastardly ways during nighttime visitations by the Ghosts of Christmas Past, Present and Future.",
+      "poster_path": "/ssrV29QSVVJuemBHho0Qx7pFYak.jpg",
+      "genres": [
+        "Music",
+        "Comedy",
+        "Family",
+        "Fantasy",
+        "Drama"
+      ],
+      "showtimes": [
+        {
+          "venue_id": "cinemagic",
+          "datetime": "2026-12-05T12:40:00",
+          "format": null,
+          "ticket_url": "https://tickets.thecinemagictheater.com/checkout/showing/the-muppet-christmas-carol/4158036/"
+        },
+        {
+          "venue_id": "cinemagic",
+          "datetime": "2026-12-05T14:40:00",
+          "format": null,
+          "ticket_url": "https://tickets.thecinemagictheater.com/checkout/showing/the-muppet-christmas-carol/4158037/"
+        },
+        {
+          "venue_id": "tomorrow",
+          "datetime": "2026-12-05T15:00",
+          "format": null,
+          "ticket_url": "https://tomorrowtheater.org/showtimes/the-muppet-christmas-carol-12-5-26-300-pm/"
+        }
+      ],
+      "imdb_id": "tt0104940",
+      "rt_score": null,
+      "imdb_rating": 7.8,
+      "metacritic_score": 64,
+      "match_confidence": "verified"
+    },
+    {
+      "id": 771,
+      "slug": "home-alone-1990",
+      "title": "Home Alone",
+      "year": 1990,
+      "director": "Chris Columbus",
+      "runtime_minutes": 103,
+      "overview": "Eight-year-old Kevin McCallister makes the most of the situation after his family unwittingly leaves him behind when they go on Christmas vacation. When thieves try to break into his home, he puts up a fight like no other.",
+      "poster_path": "/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg",
+      "genres": [
+        "Comedy",
+        "Family"
+      ],
+      "showtimes": [
+        {
+          "venue_id": "cinemagic",
+          "datetime": "2026-12-05T16:40:00",
+          "format": null,
+          "ticket_url": "https://tickets.thecinemagictheater.com/checkout/showing/home-alone-2/4311899/"
+        }
+      ],
+      "imdb_id": "tt0099785",
+      "rt_score": null,
+      "imdb_rating": 7.8,
+      "metacritic_score": 63,
+      "match_confidence": "verified"
+    },
+    {
+      "id": 13398,
+      "slug": "tokyo-godfathers-2003",
+      "title": "Tokyo Godfathers",
+      "year": 2003,
+      "director": "Satoshi Kon",
+      "runtime_minutes": 92,
+      "overview": "On Christmas Eve, three homeless people living on the streets of Tokyo discover a newborn baby among the trash and set out to find its parents.",
+      "poster_path": "/sPC66btzQlzuRdPKiSDYZ5Hvxgc.jpg",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Comedy"
+      ],
+      "showtimes": [
+        {
+          "venue_id": "cinemagic",
+          "datetime": "2026-12-05T19:00:00",
+          "format": null,
+          "ticket_url": "https://tickets.thecinemagictheater.com/checkout/showing/tokyo-godfathers/4311898/"
+        },
+        {
+          "venue_id": "moreland",
+          "datetime": "2026-12-04T21:30:00",
+          "format": null,
+          "ticket_url": "https://morelandtheater.com/tickets/"
+        }
+      ],
+      "imdb_id": "tt0388473",
+      "rt_score": null,
+      "imdb_rating": 7.8,
+      "metacritic_score": 75,
       "match_confidence": "verified"
     },
     {
@@ -900,6 +942,25 @@
       "match_confidence": "verified"
     },
     {
+      "id": null,
+      "slug": "the-films-of-artavazd-peleshian",
+      "title": "THE FILMS OF ARTAVAZD PELESHIAN",
+      "year": null,
+      "director": null,
+      "runtime_minutes": null,
+      "overview": null,
+      "poster_path": null,
+      "genres": [],
+      "showtimes": [
+        {
+          "venue_id": "clinton-street",
+          "datetime": "2026-12-02T19:00:00",
+          "format": null,
+          "ticket_url": "https://cstpdxtickets.square.site/product/the-films-of-artavazd-peleshian-church-of-film-wednesday-december-2nd-at-7-00-pm/SUAH3E35EVR6SXXROTSEGNAZ"
+        }
+      ]
+    },
+    {
       "id": 891933,
       "slug": "sometimes-i-think-about-dying-2024",
       "title": "Sometimes I Think About Dying",
@@ -947,6 +1008,72 @@
       ]
     },
     {
+      "id": null,
+      "slug": "the-nerd-reich-with-gil-dur-n",
+      "title": "The Nerd Reich with Gil Durán",
+      "year": null,
+      "director": null,
+      "runtime_minutes": null,
+      "overview": null,
+      "poster_path": null,
+      "genres": [],
+      "showtimes": [
+        {
+          "venue_id": "clinton-street",
+          "datetime": "2026-12-05T15:00:00",
+          "format": null,
+          "ticket_url": "https://www.ojrc.info/the-nerd-reich"
+        }
+      ]
+    },
+    {
+      "id": null,
+      "slug": "santacon-with-chuck-palahniuk-friends",
+      "title": "Santacon with Chuck Palahniuk & Friends",
+      "year": null,
+      "director": null,
+      "runtime_minutes": null,
+      "overview": null,
+      "poster_path": null,
+      "genres": [],
+      "showtimes": [
+        {
+          "venue_id": "clinton-street",
+          "datetime": "2026-12-05T19:00:00",
+          "format": null,
+          "ticket_url": "https://cstpdxtickets.square.site/product/santacon-with-chuck-palahniuk-friends-saturday-december-5th-at-7-00-pm/H7P23EK6YR3VNNHXFFDXX5UT"
+        }
+      ]
+    },
+    {
+      "id": 36685,
+      "slug": "the-rocky-horror-picture-show-1975",
+      "title": "The Rocky Horror Picture Show",
+      "year": 1975,
+      "director": "Jim Sharman",
+      "runtime_minutes": 100,
+      "overview": "After getting a flat tire in the middle of nowhere, newly engaged couple Brad and Janet encounter the eerie mansion of the flamboyant, seductive Dr Frank-N-Furter and a variety of eccentric characters. Through elaborate dance and rock music, the mad scientist unveils his latest creation: a perfect, muscular man.",
+      "poster_path": "/3pyE6ZqDbuJi7zrNzzQzcKTWdmN.jpg",
+      "genres": [
+        "Comedy",
+        "Science Fiction",
+        "Horror"
+      ],
+      "showtimes": [
+        {
+          "venue_id": "clinton-street",
+          "datetime": "2026-12-05T22:30:00",
+          "format": null,
+          "ticket_url": "https://cstpdxtickets.square.site/product/the-rocky-horror-picture-show-with-the-clinton-street-cabaret-saturday-december-5th-at-10-30-pm/64L64EJMR5UU5GRYJ2MK2MBM"
+        }
+      ],
+      "imdb_id": "tt0073629",
+      "rt_score": null,
+      "imdb_rating": 7.4,
+      "metacritic_score": 65,
+      "match_confidence": "verified"
+    },
+    {
       "id": 1599230,
       "slug": "elsinore-2026",
       "title": "Elsinore",
@@ -959,30 +1086,6 @@
         "Drama"
       ],
       "showtimes": [
-        {
-          "venue_id": "laurelhurst",
-          "datetime": "2026-11-28T12:30:00",
-          "format": null,
-          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46660"
-        },
-        {
-          "venue_id": "laurelhurst",
-          "datetime": "2026-11-28T15:15:00",
-          "format": null,
-          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46652"
-        },
-        {
-          "venue_id": "laurelhurst",
-          "datetime": "2026-11-28T18:30:00",
-          "format": null,
-          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46653"
-        },
-        {
-          "venue_id": "laurelhurst",
-          "datetime": "2026-11-28T21:30:00",
-          "format": null,
-          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46656"
-        },
         {
           "venue_id": "laurelhurst",
           "datetime": "2026-11-29T12:30:00",
@@ -1273,6 +1376,12 @@
         },
         {
           "venue_id": "moreland",
+          "datetime": "2026-12-05T16:40:00",
+          "format": null,
+          "ticket_url": "https://morelandtheater.com/tickets/"
+        },
+        {
+          "venue_id": "moreland",
           "datetime": "2026-12-03T19:00:00",
           "format": null,
           "ticket_url": "https://morelandtheater.com/tickets/"
@@ -1291,6 +1400,12 @@
         },
         {
           "venue_id": "moreland",
+          "datetime": "2026-12-05T19:00:00",
+          "format": null,
+          "ticket_url": "https://morelandtheater.com/tickets/"
+        },
+        {
+          "venue_id": "moreland",
           "datetime": "2026-11-29T16:40:00",
           "format": null,
           "ticket_url": "https://morelandtheater.com/tickets/"
@@ -1298,6 +1413,12 @@
         {
           "venue_id": "moreland",
           "datetime": "2026-11-29T19:00:00",
+          "format": null,
+          "ticket_url": "https://morelandtheater.com/tickets/"
+        },
+        {
+          "venue_id": "moreland",
+          "datetime": "2026-12-05T14:20:00",
           "format": null,
           "ticket_url": "https://morelandtheater.com/tickets/"
         }
@@ -1323,30 +1444,6 @@
         "Thriller"
       ],
       "showtimes": [
-        {
-          "venue_id": "laurelhurst",
-          "datetime": "2026-11-28T12:15:00",
-          "format": null,
-          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46723"
-        },
-        {
-          "venue_id": "laurelhurst",
-          "datetime": "2026-11-28T15:45:00",
-          "format": null,
-          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46724"
-        },
-        {
-          "venue_id": "laurelhurst",
-          "datetime": "2026-11-28T18:45:00",
-          "format": null,
-          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46725"
-        },
-        {
-          "venue_id": "laurelhurst",
-          "datetime": "2026-11-28T21:20:00",
-          "format": null,
-          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46726"
-        },
         {
           "venue_id": "laurelhurst",
           "datetime": "2026-11-29T12:15:00",
@@ -1541,24 +1638,6 @@
         },
         {
           "venue_id": "hollywood",
-          "datetime": "2026-11-28T15:30",
-          "format": null,
-          "ticket_url": "https://hollywoodtheatre.org/event/wild-horse-nine-2026-11-28-330pm/"
-        },
-        {
-          "venue_id": "hollywood",
-          "datetime": "2026-11-28T18:30",
-          "format": null,
-          "ticket_url": "https://hollywoodtheatre.org/event/wild-horse-nine-2026-11-28-630pm/"
-        },
-        {
-          "venue_id": "hollywood",
-          "datetime": "2026-11-28T21:15",
-          "format": null,
-          "ticket_url": "https://hollywoodtheatre.org/event/wild-horse-nine-2026-11-28-915pm/"
-        },
-        {
-          "venue_id": "hollywood",
           "datetime": "2026-11-29T15:30",
           "format": null,
           "ticket_url": "https://hollywoodtheatre.org/event/wild-horse-nine-2026-11-29-330pm/"
@@ -1601,30 +1680,6 @@
         "Documentary"
       ],
       "showtimes": [
-        {
-          "venue_id": "laurelhurst",
-          "datetime": "2026-11-28T11:30:00",
-          "format": null,
-          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46655"
-        },
-        {
-          "venue_id": "laurelhurst",
-          "datetime": "2026-11-28T15:00:00",
-          "format": null,
-          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46661"
-        },
-        {
-          "venue_id": "laurelhurst",
-          "datetime": "2026-11-28T18:00:00",
-          "format": null,
-          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46654"
-        },
-        {
-          "venue_id": "laurelhurst",
-          "datetime": "2026-11-28T21:00:00",
-          "format": null,
-          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46662"
-        },
         {
           "venue_id": "laurelhurst",
           "datetime": "2026-11-29T11:30:00",
@@ -1768,12 +1823,6 @@
       "showtimes": [
         {
           "venue_id": "kennedy-school",
-          "datetime": "2026-11-28T18:45:00",
-          "format": null,
-          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/103456?siteToken=wh74yr6fq3am4qbkh72fhcyr4g"
-        },
-        {
-          "venue_id": "kennedy-school",
           "datetime": "2026-11-29T19:00:00",
           "format": null,
           "ticket_url": "https://ticketing.uswest.veezi.com/purchase/103463?siteToken=wh74yr6fq3am4qbkh72fhcyr4g"
@@ -1859,12 +1908,6 @@
       "showtimes": [
         {
           "venue_id": "kennedy-school",
-          "datetime": "2026-11-28T21:45:00",
-          "format": null,
-          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/103458?siteToken=wh74yr6fq3am4qbkh72fhcyr4g"
-        },
-        {
-          "venue_id": "kennedy-school",
           "datetime": "2026-11-29T16:00:00",
           "format": null,
           "ticket_url": "https://ticketing.uswest.veezi.com/purchase/103461?siteToken=wh74yr6fq3am4qbkh72fhcyr4g"
@@ -1901,7 +1944,7 @@
       "year": 2026,
       "director": "Eleanor Wilson",
       "runtime_minutes": 105,
-      "overview": "On the outskirts of a village by the sea, lives a Fisherwoman; smelly, single and perpetually ridiculed. One day, fed up with her stuffy, small-minded neighbours, she commissions herself a husband to be made from wicker. In an otherwise conservative town, this unconventional romance sparks outrage, jealousy and chaos.",
+      "overview": "When the ostracized Fisherwoman commissions a wicker husband from the local Basketmaker, her unexpected romance with the creation sparks jealousy and threatens the village's social order.",
       "poster_path": "/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg",
       "genres": [
         "Romance",
@@ -2222,12 +2265,6 @@
           "datetime": "2026-12-04T21:30:00",
           "format": "DCP",
           "ticket_url": "https://booking.academytheaterpdx.com/launch/ticketing/09965011-e5d0-572d-a8d4-49c2466aecca"
-        },
-        {
-          "venue_id": "hollywood",
-          "datetime": "2026-11-28T14:30",
-          "format": null,
-          "ticket_url": "https://hollywoodtheatre.org/event/star-trek-first-contact-2026-11-28-230pm/"
         }
       ],
       "imdb_id": "tt0117731",
@@ -2417,6 +2454,38 @@
       "match_confidence": "verified"
     },
     {
+      "id": 1723978,
+      "slug": "national-theatre-live-golden-boy-2026",
+      "title": "National Theatre Live: Golden Boy",
+      "year": 2026,
+      "director": "Sam Yates",
+      "runtime_minutes": 156,
+      "overview": "1930s New York, at the height of the Depression. Joe Bonaparte is a gifted young violinist with a future in music, until a chance at fame and fortune lures him into the brutal world of professional boxing. He must confront what he’s willing to sacrifice, who he’s willing to become and how to find his place in a world that demands he choose a side. A live stage production filmed at the Almeida Theatre in London, UK.",
+      "poster_path": "/hYfGOJlr1WTJU1IRA5Sb7a14Xba.jpg",
+      "genres": [
+        "Drama"
+      ],
+      "showtimes": [
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-11-29T12:00:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/national-theatre-live-golden-boy?showingId=4266896"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-02T18:45:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/national-theatre-live-golden-boy?showingId=4266897"
+        }
+      ],
+      "imdb_id": "tt44475956",
+      "rt_score": null,
+      "imdb_rating": null,
+      "metacritic_score": null,
+      "match_confidence": "verified"
+    },
+    {
       "id": 1381273,
       "slug": "paper-tiger-2026",
       "title": "Paper Tiger",
@@ -2547,24 +2616,6 @@
         },
         {
           "venue_id": "hollywood",
-          "datetime": "2026-11-28T15:00",
-          "format": null,
-          "ticket_url": "https://hollywoodtheatre.org/event/paper-tiger-2026-11-28-300pm/"
-        },
-        {
-          "venue_id": "hollywood",
-          "datetime": "2026-11-28T18:00",
-          "format": null,
-          "ticket_url": "https://hollywoodtheatre.org/event/paper-tiger-2026-11-28-600pm/"
-        },
-        {
-          "venue_id": "hollywood",
-          "datetime": "2026-11-28T20:45",
-          "format": null,
-          "ticket_url": "https://hollywoodtheatre.org/event/paper-tiger-2026-11-28-845pm/"
-        },
-        {
-          "venue_id": "hollywood",
           "datetime": "2026-11-29T15:00",
           "format": null,
           "ticket_url": "https://hollywoodtheatre.org/event/paper-tiger-2026-11-29-300pm/"
@@ -2687,18 +2738,6 @@
       "showtimes": [
         {
           "venue_id": "omsi",
-          "datetime": "2026-11-28T16:00:00",
-          "format": null,
-          "ticket_url": "https://tickets.omsi.edu/events/01a16b3a-c214-8ad8-9039-e0c0fbce7dc4"
-        },
-        {
-          "venue_id": "omsi",
-          "datetime": "2026-11-28T19:00:00",
-          "format": null,
-          "ticket_url": "https://tickets.omsi.edu/events/01a16b3a-c214-8ad8-9039-e0c0fbce7dc4"
-        },
-        {
-          "venue_id": "omsi",
           "datetime": "2026-11-29T15:00:00",
           "format": null,
           "ticket_url": "https://tickets.omsi.edu/events/01a16b3a-c214-8ad8-9039-e0c0fbce7dc4"
@@ -2809,18 +2848,6 @@
       "showtimes": [
         {
           "venue_id": "omsi",
-          "datetime": "2026-11-28T13:00:00",
-          "format": null,
-          "ticket_url": "https://tickets.omsi.edu/events/019e4239-a7c0-1590-2d4f-a3686e412dc4"
-        },
-        {
-          "venue_id": "omsi",
-          "datetime": "2026-11-28T15:00:00",
-          "format": null,
-          "ticket_url": "https://tickets.omsi.edu/events/019e4239-a7c0-1590-2d4f-a3686e412dc4"
-        },
-        {
-          "venue_id": "omsi",
           "datetime": "2026-11-29T11:00:00",
           "format": null,
           "ticket_url": "https://tickets.omsi.edu/events/019e4239-a7c0-1590-2d4f-a3686e412dc4"
@@ -2896,6 +2923,18 @@
           "datetime": "2026-12-04T15:00:00",
           "format": null,
           "ticket_url": "https://tickets.omsi.edu/events/019e4239-a7c0-1590-2d4f-a3686e412dc4"
+        },
+        {
+          "venue_id": "omsi",
+          "datetime": "2026-12-05T11:00:00",
+          "format": null,
+          "ticket_url": "https://tickets.omsi.edu/events/019e4239-a7c0-1590-2d4f-a3686e412dc4"
+        },
+        {
+          "venue_id": "omsi",
+          "datetime": "2026-12-05T13:00:00",
+          "format": null,
+          "ticket_url": "https://tickets.omsi.edu/events/019e4239-a7c0-1590-2d4f-a3686e412dc4"
         }
       ],
       "imdb_id": "tt42702648",
@@ -2946,6 +2985,12 @@
           "datetime": "2026-12-04T16:00:00",
           "format": null,
           "ticket_url": "https://tickets.omsi.edu/events/019987c5-cb0c-bec3-97a1-13641c5b3233"
+        },
+        {
+          "venue_id": "omsi",
+          "datetime": "2026-12-05T12:00:00",
+          "format": null,
+          "ticket_url": "https://tickets.omsi.edu/events/019987c5-cb0c-bec3-97a1-13641c5b3233"
         }
       ],
       "imdb_id": "tt22077760",
@@ -2967,12 +3012,6 @@
         "Documentary"
       ],
       "showtimes": [
-        {
-          "venue_id": "omsi",
-          "datetime": "2026-11-28T12:30:00",
-          "format": null,
-          "ticket_url": "https://tickets.omsi.edu/events/019783f8-5c3e-818c-8db2-9b1c0d1feaaa"
-        },
         {
           "venue_id": "omsi",
           "datetime": "2026-12-01T12:30:00",
@@ -3002,6 +3041,12 @@
           "datetime": "2026-12-04T16:30:00",
           "format": null,
           "ticket_url": "https://tickets.omsi.edu/events/019783f8-5c3e-818c-8db2-9b1c0d1feaaa"
+        },
+        {
+          "venue_id": "omsi",
+          "datetime": "2026-12-05T12:30:00",
+          "format": null,
+          "ticket_url": "https://tickets.omsi.edu/events/019783f8-5c3e-818c-8db2-9b1c0d1feaaa"
         }
       ],
       "imdb_id": "tt32140915",
@@ -3023,12 +3068,6 @@
         "Documentary"
       ],
       "showtimes": [
-        {
-          "venue_id": "omsi",
-          "datetime": "2026-11-28T14:00:00",
-          "format": null,
-          "ticket_url": "https://tickets.omsi.edu/events/0198619f-8f24-533c-aabc-fc55e1a1e16e"
-        },
         {
           "venue_id": "omsi",
           "datetime": "2026-12-01T14:00:00",
@@ -3075,12 +3114,6 @@
         "Action"
       ],
       "showtimes": [
-        {
-          "venue_id": "omsi",
-          "datetime": "2026-11-28T14:30:00",
-          "format": null,
-          "ticket_url": "https://tickets.omsi.edu/events/018fd064-dd58-14dc-ed5c-dd617dc15720"
-        },
         {
           "venue_id": "omsi",
           "datetime": "2026-12-01T14:30:00",
@@ -3285,33 +3318,6 @@
       ]
     },
     {
-      "id": 1676784,
-      "slug": "rozz-williams-romeo-s-distress-2026",
-      "title": "Rozz Williams: Romeo's Distress",
-      "year": 2026,
-      "director": "Nico Bruinsma",
-      "runtime_minutes": 100,
-      "overview": "Documentary film about the controversial artist, poet, and musician Rozz Williams, founder of the band Christian Death, who passed away at the young age of 34, leaving a legacy behind, now to be discovered for the first time for a new generation.",
-      "poster_path": "/twy3SnBIimVx5JS5rMYHh42za4R.jpg",
-      "genres": [
-        "Documentary",
-        "Music"
-      ],
-      "showtimes": [
-        {
-          "venue_id": "hollywood",
-          "datetime": "2026-11-28T19:00",
-          "format": null,
-          "ticket_url": "https://hollywoodtheatre.org/event/rozz-williams-romeos-distress-2026-11-28-700pm/"
-        }
-      ],
-      "imdb_id": "tt41548573",
-      "rt_score": null,
-      "imdb_rating": null,
-      "metacritic_score": null,
-      "match_confidence": "verified"
-    },
-    {
       "id": null,
       "slug": "srs-cinema-presents-kaiju-guy",
       "title": "SRS Cinema Presents – KAIJU GUY",
@@ -3333,25 +3339,6 @@
           "datetime": "2026-11-30T20:00",
           "format": null,
           "ticket_url": "https://hollywoodtheatre.org/event/srs-cinema-presents-kaiju-guy-2026-11-30-800pm/"
-        }
-      ]
-    },
-    {
-      "id": null,
-      "slug": "best-of-the-h-p-lovecraft-film-festival",
-      "title": "Best of the H. P. Lovecraft Film FestivaL",
-      "year": null,
-      "director": null,
-      "runtime_minutes": null,
-      "overview": null,
-      "poster_path": null,
-      "genres": [],
-      "showtimes": [
-        {
-          "venue_id": "hollywood",
-          "datetime": "2026-11-28T19:00",
-          "format": null,
-          "ticket_url": "https://hollywoodtheatre.org/event/best-of-the-h-p-lovecraft-film-festival-2026-11-28-700pm/"
         }
       ]
     },
@@ -3393,31 +3380,56 @@
       ]
     },
     {
-      "id": 13398,
-      "slug": "tokyo-godfathers-2003",
-      "title": "Tokyo Godfathers",
-      "year": 2003,
-      "director": "Satoshi Kon",
-      "runtime_minutes": 92,
-      "overview": "On Christmas Eve, three homeless people living on the streets of Tokyo discover a newborn baby among the trash and set out to find its parents.",
-      "poster_path": "/sPC66btzQlzuRdPKiSDYZ5Hvxgc.jpg",
+      "id": 83011,
+      "slug": "santa-claus-conquers-the-martians-2008",
+      "title": "Santa Claus Conquers The Martians",
+      "year": 2008,
+      "director": "Stoney Sharp",
+      "runtime_minutes": 86,
+      "overview": "The children of Mars are in a funk, and nothing on the red planet seems to be able to cheer them up. Martian King Kimar comes up with the only reasonable solution: kidnap Santa Claus from Earth's North Pole and bring him to their planet to make toys for their joyless, listless little green kids. Meanwhile, two Earth children get wise to the plan and are abducted along with Santa to prevent them from talking to the authorities. Luckily for them, Dropo, the Jerry Lewis of the fourth planet from the sun, is there to help them. The fiendish plot doesn't go according to plan, and there's plenty of intrigue, double-crossing, mistaken identity and stock footage for kids of all ages and planets to enjoy.  Poorly conceived, sloppily made, and unfailingly bizarre, \"Santa Claus Conquers the Martians\" is the ultimate Christmas movie-riffing classic (as fans of MST3K know) which is why Cinematic Titanic chose to revisit, re-riff, and release this holiday hamfest with all new jokes. Merry Crap-mas!",
+      "poster_path": "/jU3BbqvZFXFeisJpP7dK7A0GKdK.jpg",
       "genres": [
-        "Animation",
-        "Drama",
         "Comedy"
       ],
       "showtimes": [
         {
           "venue_id": "moreland",
-          "datetime": "2026-12-04T21:30:00",
+          "datetime": "2026-12-05T21:30:00",
           "format": null,
           "ticket_url": "https://morelandtheater.com/tickets/"
         }
       ],
-      "imdb_id": "tt0388473",
+      "imdb_id": "tt1334588",
       "rt_score": null,
-      "imdb_rating": 7.8,
-      "metacritic_score": 75,
+      "imdb_rating": 7.9,
+      "metacritic_score": null,
+      "match_confidence": "verified"
+    },
+    {
+      "id": 155895,
+      "slug": "serendipity-2007",
+      "title": "Serendipity",
+      "year": 2007,
+      "director": "Akiko Ohku",
+      "runtime_minutes": 113,
+      "overview": "Yui, a college student, moves in to her first own apartment, where she begins her new independent life in a big city. Soon after, the upstairs neighbor Takashi sparks her interest.",
+      "poster_path": "/xnHHIQCN7d1uCI2COEpa6BwxYNB.jpg",
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "showtimes": [
+        {
+          "venue_id": "tomorrow",
+          "datetime": "2026-12-05T18:00",
+          "format": null,
+          "ticket_url": "https://tomorrowtheater.org/showtimes/serendipity-x-book-of-dates-12-5-26-600-pm/"
+        }
+      ],
+      "imdb_id": "tt0991219",
+      "rt_score": null,
+      "imdb_rating": 6,
+      "metacritic_score": null,
       "match_confidence": "verified"
     },
     {
