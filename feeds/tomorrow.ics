@@ -10,47 +10,6 @@ X-WR-TIMEZONE:America/Los_Angeles
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:tomorrow-20261129T1600-when-harry-met-sally-1989@small-screens-pdx
-DTSTAMP:20261123T111454Z
-DTSTART:20261130T000000Z
-DTEND:20261130T013600Z
-SUMMARY:When Harry Met Sally… (1989)
-LOCATION:Tomorrow Theater\, 1219 SW Park Ave\, Portland OR
-GEO:45.5158;-122.6831
-DESCRIPTION:Dir. Rob Reiner · 96 min\n\nSex always gets in the way of frie
- ndships between men and women. At least\, that's what Harry Burns believes
- . So when Harry meets Sally Albright and a deep friendship blossoms betwee
- n them\, Harry's determined not to let his attraction to Sally destroy it.
-  But when a night of weakness ends in a morning of panic\, can the pair av
- oid succumbing to Harry's fears by remaining friends and admitting they ju
- st might be the perfect match for each other?\n\nTickets: https://tomorrow
- theater.org/showtimes/when-harry-met-sally-11-29-26-400-pm/\n\nMore showti
- mes: https://mattlohkamp.github.io/small-screens-pdx/
-URL:https://tomorrowtheater.org/showtimes/when-harry-met-sally-11-29-26-400
- -pm/
-END:VEVENT
-BEGIN:VEVENT
-UID:tomorrow-20261129T1900-moonstruck-1987@small-screens-pdx
-DTSTAMP:20261123T111454Z
-DTSTART:20261130T030000Z
-DTEND:20261130T044200Z
-SUMMARY:Moonstruck (1987)
-LOCATION:Tomorrow Theater\, 1219 SW Park Ave\, Portland OR
-GEO:45.5158;-122.6831
-DESCRIPTION:Dir. Norman Jewison · 102 min\n\n37-year-old Italian-American 
- widow Loretta Castorini believes she is unlucky in love\, and so accepts a
-  marriage proposal from her boyfriend Johnny\, even though she doesn't lov
- e him. When she meets his estranged younger brother Ronny\, an emotional a
- nd passionate man\, she finds herself drawn to him. She tries to resist\, 
- but Ronny\, who blames his brother for the loss of his hand\, has no scrup
- les about aggressively pursuing her while Johnny is out of the country. As
-  Loretta falls for Ronny\, she learns that she's not the only one in her f
- amily with a secret romance.\n\nTickets: https://tomorrowtheater.org/showt
- imes/moonstruck-11-29-26-700-pm/\n\nMore showtimes: https://mattlohkamp.gi
- thub.io/small-screens-pdx/
-URL:https://tomorrowtheater.org/showtimes/moonstruck-11-29-26-700-pm/
-END:VEVENT
-BEGIN:VEVENT
 UID:tomorrow-20261204T1900-rent-2005@small-screens-pdx
 DTSTAMP:20261128T105149Z
 DTSTART:20261205T030000Z
@@ -99,5 +58,39 @@ DESCRIPTION:Dir. Akiko Ohku · 113 min\n\nYui\, a college student\, moves i
  mall-screens-pdx/
 URL:https://tomorrowtheater.org/showtimes/serendipity-x-book-of-dates-12-5-
  26-600-pm/
+END:VEVENT
+BEGIN:VEVENT
+UID:tomorrow-20261206T1430-the-shining-1980@small-screens-pdx
+DTSTAMP:20261130T113841Z
+DTSTART:20261206T223000Z
+DTEND:20261207T005400Z
+SUMMARY:The Shining (1980)
+LOCATION:Tomorrow Theater\, 1219 SW Park Ave\, Portland OR
+GEO:45.5158;-122.6831
+DESCRIPTION:Dir. Stanley Kubrick · 144 min\n\nJack Torrance accepts a care
+ taker job at the Overlook Hotel\, where he\, along with his wife Wendy and
+  their son Danny\, must live isolated from the rest of the world for the w
+ inter. But they aren't prepared for the madness that lurks within.\n\nTick
+ ets: https://tomorrowtheater.org/showtimes/the-shining-x-movie-book-club-1
+ 2-6-26-230-pm/\n\nMore showtimes: https://mattlohkamp.github.io/small-scre
+ ens-pdx/
+URL:https://tomorrowtheater.org/showtimes/the-shining-x-movie-book-club-12-
+ 6-26-230-pm/
+END:VEVENT
+BEGIN:VEVENT
+UID:tomorrow-20261206T1900-carol-2015@small-screens-pdx
+DTSTAMP:20261130T113841Z
+DTSTART:20261207T030000Z
+DTEND:20261207T045800Z
+SUMMARY:Carol (2015)
+LOCATION:Tomorrow Theater\, 1219 SW Park Ave\, Portland OR
+GEO:45.5158;-122.6831
+DESCRIPTION:Dir. Todd Haynes · 118 min\n\nIn 1950s New York\, a department
+ -store clerk who dreams of a better life falls for an older\, married woma
+ n.\n\nTickets: https://tomorrowtheater.org/showtimes/carol-x-pride-northwe
+ st-12-6-26-700-pm/\n\nMore showtimes: https://mattlohkamp.github.io/small-
+ screens-pdx/
+URL:https://tomorrowtheater.org/showtimes/carol-x-pride-northwest-12-6-26-7
+ 00-pm/
 END:VEVENT
 END:VCALENDAR

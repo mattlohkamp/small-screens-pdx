@@ -10,36 +10,6 @@ X-WR-TIMEZONE:America/Los_Angeles
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:clinton-street-20261129T130000-laika-takes-portland-to-the-movies@small
- -screens-pdx
-DTSTAMP:20261123T111454Z
-DTSTART:20261129T210000Z
-DTEND:20261129T230000Z
-SUMMARY:LAIKA Takes Portland to the Movies
-LOCATION:Clinton Street Theater\, 2522 SE Clinton St\, Portland OR
-GEO:45.5058;-122.6482
-DESCRIPTION:Tickets: https://cstpdxtickets.square.site/product/laika-takes-
- portland-to-the-movies-for-thanksgiving-sunday-november-29th-at-1-00-pm/7V
- VYC2VWWW66BFJLXXVVVG3M\n\nMore showtimes: https://mattlohkamp.github.io/sm
- all-screens-pdx/
-URL:https://cstpdxtickets.square.site/product/laika-takes-portland-to-the-m
- ovies-for-thanksgiving-sunday-november-29th-at-1-00-pm/7VVYC2VWWW66BFJLXXV
- VVG3M
-END:VEVENT
-BEGIN:VEVENT
-UID:clinton-street-20261129T180000-melange-a-queer-and-p-o-c-variety-show@s
- mall-screens-pdx
-DTSTAMP:20261123T111454Z
-DTSTART:20261130T020000Z
-DTEND:20261130T040000Z
-SUMMARY:Melange: A Queer and P.O.C. Variety Show
-LOCATION:Clinton Street Theater\, 2522 SE Clinton St\, Portland OR
-GEO:45.5058;-122.6482
-DESCRIPTION:Tickets: https://www.tickettomato.com/event/10430\n\nMore showt
- imes: https://mattlohkamp.github.io/small-screens-pdx/
-URL:https://www.tickettomato.com/event/10430
-END:VEVENT
-BEGIN:VEVENT
 UID:clinton-street-20261201T190000-sometimes-a-great-notion-1971@small-scre
  ens-pdx
 DTSTAMP:20261125T215940Z
@@ -161,5 +131,21 @@ DESCRIPTION:Dir. Jim Sharman · 100 min\n\nAfter getting a flat tire in the
 URL:https://cstpdxtickets.square.site/product/the-rocky-horror-picture-show
  -with-the-clinton-street-cabaret-saturday-december-5th-at-10-30-pm/64L64EJ
  MR5UU5GRYJ2MK2MBM
+END:VEVENT
+BEGIN:VEVENT
+UID:clinton-street-20261206T140000-twin-peaks-the-return-episodes-3-4-5-6@s
+ mall-screens-pdx
+DTSTAMP:20261130T113841Z
+DTSTART:20261206T220000Z
+DTEND:20261207T000000Z
+SUMMARY:Twin Peaks: The Return Episodes 3\, 4\, 5 & 6
+LOCATION:Clinton Street Theater\, 2522 SE Clinton St\, Portland OR
+GEO:45.5058;-122.6482
+DESCRIPTION:Tickets: https://cstpdxtickets.square.site/product/twin-peaks-t
+ he-return-episodes-3-4-5-6-sunday-december-6th-at-2-00-pm/YFURFTXCTO5ZB4JK
+ VWS6DSYL\n\nMore showtimes: https://mattlohkamp.github.io/small-screens-pd
+ x/
+URL:https://cstpdxtickets.square.site/product/twin-peaks-the-return-episode
+ s-3-4-5-6-sunday-december-6th-at-2-00-pm/YFURFTXCTO5ZB4JKVWS6DSYL
 END:VEVENT
 END:VCALENDAR
