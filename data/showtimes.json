@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-01T03:08:25.087Z",
-  "generator": "1.7.0-4e257f2",
+  "generated_at": "2026-12-01T19:24:57.309Z",
+  "generator": "1.7.0-0fdc908",
   "window": {
-    "start": "2026-11-30",
-    "end": "2026-12-06"
+    "start": "2026-12-01",
+    "end": "2026-12-07"
   },
   "venues": [
     {
@@ -159,40 +159,6 @@
   ],
   "films": [
     {
-      "id": 128,
-      "slug": "princess-mononoke-1997",
-      "title": "Princess Mononoke",
-      "year": 1997,
-      "director": "Hayao Miyazaki",
-      "runtime_minutes": 134,
-      "overview": "Ashitaka, a prince of the disappearing Emishi people, is cursed by a demonized boar god and must journey to the west to find a cure. Along the way, he encounters San, a young human woman fighting to protect the forest, and Lady Eboshi, who is trying to destroy it. Ashitaka must find a way to bring balance to this conflict.",
-      "poster_path": "/cMYCDADoLKLbB83g4WnJegaZimC.jpg",
-      "genres": [
-        "Adventure",
-        "Fantasy",
-        "Animation"
-      ],
-      "showtimes": [
-        {
-          "venue_id": "cinemagic",
-          "datetime": "2026-11-30T15:45:00",
-          "format": null,
-          "ticket_url": "https://tickets.thecinemagictheater.com/checkout/showing/princess-mononoke/4133470/"
-        },
-        {
-          "venue_id": "cinemagic",
-          "datetime": "2026-12-03T19:00:00",
-          "format": null,
-          "ticket_url": "https://tickets.thecinemagictheater.com/checkout/showing/princess-mononoke/4133471/"
-        }
-      ],
-      "imdb_id": "tt0119698",
-      "rt_score": null,
-      "imdb_rating": 8.3,
-      "metacritic_score": 78,
-      "match_confidence": "verified"
-    },
-    {
       "id": 15283,
       "slug": "pom-poko-1994",
       "title": "Pom Poko",
@@ -293,6 +259,34 @@
       ]
     },
     {
+      "id": 128,
+      "slug": "princess-mononoke-1997",
+      "title": "Princess Mononoke",
+      "year": 1997,
+      "director": "Hayao Miyazaki",
+      "runtime_minutes": 134,
+      "overview": "Ashitaka, a prince of the disappearing Emishi people, is cursed by a demonized boar god and must journey to the west to find a cure. Along the way, he encounters San, a young human woman fighting to protect the forest, and Lady Eboshi, who is trying to destroy it. Ashitaka must find a way to bring balance to this conflict.",
+      "poster_path": "/cMYCDADoLKLbB83g4WnJegaZimC.jpg",
+      "genres": [
+        "Adventure",
+        "Fantasy",
+        "Animation"
+      ],
+      "showtimes": [
+        {
+          "venue_id": "cinemagic",
+          "datetime": "2026-12-03T19:00:00",
+          "format": null,
+          "ticket_url": "https://tickets.thecinemagictheater.com/checkout/showing/princess-mononoke/4133471/"
+        }
+      ],
+      "imdb_id": "tt0119698",
+      "rt_score": null,
+      "imdb_rating": 8.3,
+      "metacritic_score": 78,
+      "match_confidence": "verified"
+    },
+    {
       "id": 927,
       "slug": "gremlins-1984",
       "title": "Gremlins",
@@ -318,6 +312,12 @@
           "datetime": "2026-12-05T21:10:00",
           "format": null,
           "ticket_url": "https://tickets.thecinemagictheater.com/checkout/showing/gremlins/4158028/"
+        },
+        {
+          "venue_id": "cinemagic",
+          "datetime": "2026-12-07T19:00:00",
+          "format": null,
+          "ticket_url": "https://tickets.thecinemagictheater.com/checkout/showing/gremlins/4158043/"
         },
         {
           "venue_id": "kennedy-school",
@@ -529,12 +529,44 @@
           "datetime": "2026-12-06T19:00:00",
           "format": null,
           "ticket_url": "https://tickets.thecinemagictheater.com/checkout/showing/black-christmas/4158044/"
+        },
+        {
+          "venue_id": "cinemagic",
+          "datetime": "2026-12-07T21:20:00",
+          "format": null,
+          "ticket_url": "https://tickets.thecinemagictheater.com/checkout/showing/black-christmas/4158045/"
         }
       ],
       "imdb_id": "tt0071222",
       "rt_score": null,
       "imdb_rating": 7.1,
       "metacritic_score": 65,
+      "match_confidence": "verified"
+    },
+    {
+      "id": 5825,
+      "slug": "national-lampoon-s-christmas-vacation-1989",
+      "title": "National Lampoon's Christmas Vacation",
+      "year": 1989,
+      "director": "Jeremiah S. Chechik",
+      "runtime_minutes": 97,
+      "overview": "It's Christmastime, and the Griswolds are preparing for a family seasonal celebration. But things never run smoothly for Clark, his wife Ellen, and their two kids. Clark's continual bad luck is worsened by his obnoxious family guests, but he manages to keep going, knowing that his Christmas bonus is due soon.",
+      "poster_path": "/oat42hUw8XzKYUmfy0YLAxYd484.jpg",
+      "genres": [
+        "Comedy"
+      ],
+      "showtimes": [
+        {
+          "venue_id": "cinemagic",
+          "datetime": "2026-12-07T16:45:00",
+          "format": null,
+          "ticket_url": "https://tickets.thecinemagictheater.com/checkout/showing/national-lampoons-christmas-vacation-3/4158042/"
+        }
+      ],
+      "imdb_id": "tt0097958",
+      "rt_score": null,
+      "imdb_rating": 7.5,
+      "metacritic_score": 49,
       "match_confidence": "verified"
     },
     {
@@ -717,6 +749,32 @@
       ]
     },
     {
+      "id": 1408375,
+      "slug": "another-annette-bening-mug-2025",
+      "title": "Another Annette Bening Mug",
+      "year": 2025,
+      "director": "Roge Stack",
+      "runtime_minutes": 98,
+      "overview": "A video diary from Xmas 2023 New Years to awards season, the filmmaker's personal cinema, and a tribute/time capsule of their cat Fox, their movie-loving friends and film community of Portland, and the actresses they love -- with Annette Bening's Nyad Oscar campaign as its political backdrop.",
+      "poster_path": "/7qkTxVF9uaMo5547Yv184pddRtW.jpg",
+      "genres": [
+        "Documentary"
+      ],
+      "showtimes": [
+        {
+          "venue_id": "clinton-street",
+          "datetime": "2026-12-07T19:00:00",
+          "format": null,
+          "ticket_url": "https://cstpdxtickets.square.site/product/another-annette-bening-mug-monday-december-7th-at-7-00-pm/SSNSDHHZKOFGUQNZP6LFWO6K?cs=true&amp;cst=custom"
+        }
+      ],
+      "imdb_id": null,
+      "rt_score": null,
+      "imdb_rating": null,
+      "metacritic_score": null,
+      "match_confidence": "verified"
+    },
+    {
       "id": 1599230,
       "slug": "elsinore-2026",
       "title": "Elsinore",
@@ -729,18 +787,6 @@
         "Drama"
       ],
       "showtimes": [
-        {
-          "venue_id": "laurelhurst",
-          "datetime": "2026-11-30T15:15:00",
-          "format": null,
-          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46676"
-        },
-        {
-          "venue_id": "laurelhurst",
-          "datetime": "2026-11-30T18:30:00",
-          "format": null,
-          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46677"
-        },
         {
           "venue_id": "laurelhurst",
           "datetime": "2026-12-01T15:15:00",
@@ -947,13 +993,13 @@
         },
         {
           "venue_id": "moreland",
-          "datetime": "2026-12-01T16:40:00",
+          "datetime": "2026-12-01T19:00:00",
           "format": null,
           "ticket_url": "https://morelandtheater.com/tickets/"
         },
         {
           "venue_id": "moreland",
-          "datetime": "2026-12-01T19:00:00",
+          "datetime": "2026-12-01T16:40:00",
           "format": null,
           "ticket_url": "https://morelandtheater.com/tickets/"
         },
@@ -965,19 +1011,7 @@
         },
         {
           "venue_id": "moreland",
-          "datetime": "2026-12-03T19:00:00",
-          "format": null,
-          "ticket_url": "https://morelandtheater.com/tickets/"
-        },
-        {
-          "venue_id": "moreland",
           "datetime": "2026-12-04T16:40:00",
-          "format": null,
-          "ticket_url": "https://morelandtheater.com/tickets/"
-        },
-        {
-          "venue_id": "moreland",
-          "datetime": "2026-12-04T19:00:00",
           "format": null,
           "ticket_url": "https://morelandtheater.com/tickets/"
         },
@@ -1001,6 +1035,18 @@
         },
         {
           "venue_id": "moreland",
+          "datetime": "2026-12-07T19:00:00",
+          "format": null,
+          "ticket_url": "https://morelandtheater.com/tickets/"
+        },
+        {
+          "venue_id": "moreland",
+          "datetime": "2026-12-07T16:40:00",
+          "format": null,
+          "ticket_url": "https://morelandtheater.com/tickets/"
+        },
+        {
+          "venue_id": "moreland",
           "datetime": "2026-12-05T14:20:00",
           "format": null,
           "ticket_url": "https://morelandtheater.com/tickets/"
@@ -1008,6 +1054,18 @@
         {
           "venue_id": "moreland",
           "datetime": "2026-12-06T14:20:00",
+          "format": null,
+          "ticket_url": "https://morelandtheater.com/tickets/"
+        },
+        {
+          "venue_id": "moreland",
+          "datetime": "2026-12-04T19:00:00",
+          "format": null,
+          "ticket_url": "https://morelandtheater.com/tickets/"
+        },
+        {
+          "venue_id": "moreland",
+          "datetime": "2026-12-03T19:00:00",
           "format": null,
           "ticket_url": "https://morelandtheater.com/tickets/"
         }
@@ -1033,18 +1091,6 @@
         "Thriller"
       ],
       "showtimes": [
-        {
-          "venue_id": "laurelhurst",
-          "datetime": "2026-11-30T15:45:00",
-          "format": null,
-          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46730"
-        },
-        {
-          "venue_id": "laurelhurst",
-          "datetime": "2026-11-30T18:45:00",
-          "format": null,
-          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46731"
-        },
         {
           "venue_id": "laurelhurst",
           "datetime": "2026-12-01T15:45:00",
@@ -1214,6 +1260,12 @@
           "ticket_url": "https://hollywoodtheatre.org/event/wild-horse-nine-2026-12-06-730pm/"
         },
         {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-07T19:00",
+          "format": null,
+          "ticket_url": "https://hollywoodtheatre.org/event/wild-horse-nine-2026-12-07-700pm/"
+        },
+        {
           "venue_id": "st-johns",
           "datetime": "2026-12-04T16:00",
           "format": null,
@@ -1260,6 +1312,18 @@
           "datetime": "2026-12-06T19:30",
           "format": null,
           "ticket_url": "https://ticketing.useast.veezi.com/purchase/19860?siteToken=wa27tvhkay8eqf8wswr30vk6xg"
+        },
+        {
+          "venue_id": "st-johns",
+          "datetime": "2026-12-07T16:00",
+          "format": null,
+          "ticket_url": "https://ticketing.useast.veezi.com/purchase/19873?siteToken=wa27tvhkay8eqf8wswr30vk6xg"
+        },
+        {
+          "venue_id": "st-johns",
+          "datetime": "2026-12-07T19:30",
+          "format": null,
+          "ticket_url": "https://ticketing.useast.veezi.com/purchase/19861?siteToken=wa27tvhkay8eqf8wswr30vk6xg"
         }
       ],
       "imdb_id": "tt15799564",
@@ -1283,18 +1347,6 @@
         "Fantasy"
       ],
       "showtimes": [
-        {
-          "venue_id": "laurelhurst",
-          "datetime": "2026-11-30T15:30:00",
-          "format": null,
-          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46700"
-        },
-        {
-          "venue_id": "laurelhurst",
-          "datetime": "2026-11-30T19:00:00",
-          "format": null,
-          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46701"
-        },
         {
           "venue_id": "laurelhurst",
           "datetime": "2026-12-01T15:30:00",
@@ -1342,6 +1394,96 @@
           "datetime": "2026-12-02T19:00:00",
           "format": null,
           "ticket_url": "https://ticketing.uswest.veezi.com/purchase/103333?siteToken=ta6mvcbmchak78n7cqtdb8e3jw"
+        },
+        {
+          "venue_id": "baghdad",
+          "datetime": "2026-12-03T12:00:00",
+          "format": null,
+          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/103555?siteToken=ta6mvcbmchak78n7cqtdb8e3jw"
+        },
+        {
+          "venue_id": "baghdad",
+          "datetime": "2026-12-03T15:15:00",
+          "format": null,
+          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/103556?siteToken=ta6mvcbmchak78n7cqtdb8e3jw"
+        },
+        {
+          "venue_id": "baghdad",
+          "datetime": "2026-12-03T19:00:00",
+          "format": null,
+          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/103557?siteToken=ta6mvcbmchak78n7cqtdb8e3jw"
+        },
+        {
+          "venue_id": "baghdad",
+          "datetime": "2026-12-04T12:00:00",
+          "format": null,
+          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/103558?siteToken=ta6mvcbmchak78n7cqtdb8e3jw"
+        },
+        {
+          "venue_id": "baghdad",
+          "datetime": "2026-12-04T15:15:00",
+          "format": null,
+          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/103564?siteToken=ta6mvcbmchak78n7cqtdb8e3jw"
+        },
+        {
+          "venue_id": "baghdad",
+          "datetime": "2026-12-04T19:00:00",
+          "format": null,
+          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/103570?siteToken=ta6mvcbmchak78n7cqtdb8e3jw"
+        },
+        {
+          "venue_id": "baghdad",
+          "datetime": "2026-12-05T12:00:00",
+          "format": null,
+          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/103559?siteToken=ta6mvcbmchak78n7cqtdb8e3jw"
+        },
+        {
+          "venue_id": "baghdad",
+          "datetime": "2026-12-05T15:15:00",
+          "format": null,
+          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/103565?siteToken=ta6mvcbmchak78n7cqtdb8e3jw"
+        },
+        {
+          "venue_id": "baghdad",
+          "datetime": "2026-12-05T19:00:00",
+          "format": null,
+          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/103571?siteToken=ta6mvcbmchak78n7cqtdb8e3jw"
+        },
+        {
+          "venue_id": "baghdad",
+          "datetime": "2026-12-06T12:00:00",
+          "format": null,
+          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/103560?siteToken=ta6mvcbmchak78n7cqtdb8e3jw"
+        },
+        {
+          "venue_id": "baghdad",
+          "datetime": "2026-12-06T15:15:00",
+          "format": null,
+          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/103566?siteToken=ta6mvcbmchak78n7cqtdb8e3jw"
+        },
+        {
+          "venue_id": "baghdad",
+          "datetime": "2026-12-06T19:00:00",
+          "format": null,
+          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/103572?siteToken=ta6mvcbmchak78n7cqtdb8e3jw"
+        },
+        {
+          "venue_id": "baghdad",
+          "datetime": "2026-12-07T12:00:00",
+          "format": null,
+          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/103561?siteToken=ta6mvcbmchak78n7cqtdb8e3jw"
+        },
+        {
+          "venue_id": "baghdad",
+          "datetime": "2026-12-07T15:15:00",
+          "format": null,
+          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/103567?siteToken=ta6mvcbmchak78n7cqtdb8e3jw"
+        },
+        {
+          "venue_id": "baghdad",
+          "datetime": "2026-12-07T19:00:00",
+          "format": null,
+          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/103573?siteToken=ta6mvcbmchak78n7cqtdb8e3jw"
         },
         {
           "venue_id": "baghdad",
@@ -1618,6 +1760,30 @@
           "datetime": "2026-12-06T19:00",
           "format": null,
           "ticket_url": "https://ticketing.useast.veezi.com/purchase/19854?siteToken=wa27tvhkay8eqf8wswr30vk6xg"
+        },
+        {
+          "venue_id": "st-johns",
+          "datetime": "2026-12-07T15:45",
+          "format": null,
+          "ticket_url": "https://ticketing.useast.veezi.com/purchase/19868?siteToken=wa27tvhkay8eqf8wswr30vk6xg"
+        },
+        {
+          "venue_id": "st-johns",
+          "datetime": "2026-12-07T19:00",
+          "format": null,
+          "ticket_url": "https://ticketing.useast.veezi.com/purchase/19855?siteToken=wa27tvhkay8eqf8wswr30vk6xg"
+        },
+        {
+          "venue_id": "moreland",
+          "datetime": "2026-12-05T11:00:00",
+          "format": null,
+          "ticket_url": "https://morelandtheater.com/tickets/"
+        },
+        {
+          "venue_id": "moreland",
+          "datetime": "2026-12-06T11:00:00",
+          "format": null,
+          "ticket_url": "https://morelandtheater.com/tickets/"
         }
       ],
       "imdb_id": "tt2056785",
@@ -1639,18 +1805,6 @@
         "Documentary"
       ],
       "showtimes": [
-        {
-          "venue_id": "laurelhurst",
-          "datetime": "2026-11-30T15:00:00",
-          "format": null,
-          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46683"
-        },
-        {
-          "venue_id": "laurelhurst",
-          "datetime": "2026-11-30T18:00:00",
-          "format": null,
-          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46678"
-        },
         {
           "venue_id": "laurelhurst",
           "datetime": "2026-12-01T15:00:00",
@@ -1762,6 +1916,18 @@
           "datetime": "2026-12-06T19:00:00",
           "format": null,
           "ticket_url": "https://ticketing.uswest.veezi.com/purchase/103506?siteToken=wh74yr6fq3am4qbkh72fhcyr4g"
+        },
+        {
+          "venue_id": "kennedy-school",
+          "datetime": "2026-12-07T12:45:00",
+          "format": null,
+          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/103510?siteToken=wh74yr6fq3am4qbkh72fhcyr4g"
+        },
+        {
+          "venue_id": "kennedy-school",
+          "datetime": "2026-12-07T19:00:00",
+          "format": null,
+          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/103507?siteToken=wh74yr6fq3am4qbkh72fhcyr4g"
         }
       ],
       "imdb_id": "tt31450459",
@@ -1814,6 +1980,12 @@
           "datetime": "2026-12-06T13:00:00",
           "format": null,
           "ticket_url": "https://ticketing.uswest.veezi.com/purchase/103502?siteToken=wh74yr6fq3am4qbkh72fhcyr4g"
+        },
+        {
+          "venue_id": "kennedy-school",
+          "datetime": "2026-12-07T16:00:00",
+          "format": null,
+          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/103495?siteToken=wh74yr6fq3am4qbkh72fhcyr4g"
         }
       ],
       "imdb_id": "tt36583977",
@@ -1990,6 +2162,18 @@
           "datetime": "2026-12-06T20:45",
           "format": null,
           "ticket_url": "https://hollywoodtheatre.org/event/ray-gunn-2026-12-06-845pm/"
+        },
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-07T18:00",
+          "format": null,
+          "ticket_url": "https://hollywoodtheatre.org/event/ray-gunn-2026-12-07-600pm/"
+        },
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-07T20:45",
+          "format": null,
+          "ticket_url": "https://hollywoodtheatre.org/event/ray-gunn-2026-12-07-845pm/"
         }
       ],
       "imdb_id": "tt18270542",
@@ -2964,6 +3148,18 @@
           "datetime": "2026-12-06T19:00",
           "format": null,
           "ticket_url": "https://ticketing.uswest.veezi.com/purchase/31664?siteToken=02fhxgcv98zq7pswjm69s8n9tc"
+        },
+        {
+          "venue_id": "cinema-21",
+          "datetime": "2026-12-07T16:00",
+          "format": "Open Captions",
+          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/31666?siteToken=02fhxgcv98zq7pswjm69s8n9tc"
+        },
+        {
+          "venue_id": "cinema-21",
+          "datetime": "2026-12-07T19:00",
+          "format": null,
+          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/31669?siteToken=02fhxgcv98zq7pswjm69s8n9tc"
         }
       ],
       "imdb_id": "tt38058097",
@@ -3045,6 +3241,18 @@
           "datetime": "2026-12-06T18:45",
           "format": null,
           "ticket_url": "https://ticketing.uswest.veezi.com/purchase/31663?siteToken=02fhxgcv98zq7pswjm69s8n9tc"
+        },
+        {
+          "venue_id": "cinema-21",
+          "datetime": "2026-12-07T15:45",
+          "format": null,
+          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/31671?siteToken=02fhxgcv98zq7pswjm69s8n9tc"
+        },
+        {
+          "venue_id": "cinema-21",
+          "datetime": "2026-12-07T18:45",
+          "format": null,
+          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/31675?siteToken=02fhxgcv98zq7pswjm69s8n9tc"
         }
       ],
       "imdb_id": "tt36415529",
@@ -3052,6 +3260,25 @@
       "imdb_rating": null,
       "metacritic_score": null,
       "match_confidence": "verified"
+    },
+    {
+      "id": null,
+      "slug": "5-years-of-animayhem",
+      "title": "5 Years Of Animayhem",
+      "year": null,
+      "director": null,
+      "runtime_minutes": null,
+      "overview": null,
+      "poster_path": null,
+      "genres": [],
+      "showtimes": [
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-06T19:00",
+          "format": null,
+          "ticket_url": "https://hollywoodtheatre.org/event/5-years-of-animayhem-2026-12-06-700pm/"
+        }
+      ]
     },
     {
       "id": 212,
@@ -3115,59 +3342,29 @@
       "match_confidence": "verified"
     },
     {
-      "id": 1381,
-      "slug": "the-fountain-2006",
-      "title": "The Fountain",
-      "year": 2006,
-      "director": "Darren Aronofsky",
-      "runtime_minutes": 96,
-      "overview": "Spanning over one thousand years, and three parallel stories, The Fountain is a story of love, death, spirituality, and the fragility of our existence in this world.",
-      "poster_path": "/4XTf8GuCVLWolubANaKkpk62YPq.jpg",
-      "genres": [
-        "Drama",
-        "Science Fiction",
-        "Romance"
-      ],
+      "id": null,
+      "slug": "gkids-presents-love-pop",
+      "title": "GKIDS Presents – LOVE & POP",
+      "year": null,
+      "director": null,
+      "runtime_minutes": null,
+      "overview": null,
+      "poster_path": null,
+      "genres": [],
       "showtimes": [
         {
           "venue_id": "hollywood",
-          "datetime": "2026-12-03T19:30",
-          "format": "35mm",
-          "ticket_url": "https://hollywoodtheatre.org/event/the-fountain-in-35mm-2026-12-03-730pm/"
-        }
-      ],
-      "imdb_id": "tt0414993",
-      "rt_score": null,
-      "imdb_rating": 7.1,
-      "metacritic_score": 51,
-      "match_confidence": "verified"
-    },
-    {
-      "id": 24126,
-      "slug": "warlock-the-armageddon-1993",
-      "title": "Warlock: The Armageddon",
-      "year": 1993,
-      "director": "Anthony Hickox",
-      "runtime_minutes": 98,
-      "overview": "Every six hundred years, a great evil has the opportunity to escape and unleash Armageddon. A group of five stones has the power to either free the evil, or banish it for another six hundred years. An order of Druids battles with a Warlock determined to unleash his father upon the world.",
-      "poster_path": "/qpRtxbnLb0qFP93db5vwDDXvWz2.jpg",
-      "genres": [
-        "Fantasy",
-        "Horror"
-      ],
-      "showtimes": [
-        {
-          "venue_id": "hollywood",
-          "datetime": "2026-12-02T19:30",
+          "datetime": "2026-12-07T18:00",
           "format": null,
-          "ticket_url": "https://hollywoodtheatre.org/event/warlock-the-armageddon-2026-12-02-730pm/"
+          "ticket_url": "https://hollywoodtheatre.org/event/gkids-presents-love-pop-2026-12-07-600pm/"
+        },
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-07T20:30",
+          "format": null,
+          "ticket_url": "https://hollywoodtheatre.org/event/gkids-presents-love-pop-2026-12-07-830pm/"
         }
-      ],
-      "imdb_id": "tt0108517",
-      "rt_score": null,
-      "imdb_rating": 5.4,
-      "metacritic_score": null,
-      "match_confidence": "verified"
+      ]
     },
     {
       "id": 80343,
@@ -3196,25 +3393,6 @@
       "imdb_rating": 5.1,
       "metacritic_score": null,
       "match_confidence": "verified"
-    },
-    {
-      "id": null,
-      "slug": "5-years-of-animayhem",
-      "title": "5 Years Of Animayhem",
-      "year": null,
-      "director": null,
-      "runtime_minutes": null,
-      "overview": null,
-      "poster_path": null,
-      "genres": [],
-      "showtimes": [
-        {
-          "venue_id": "hollywood",
-          "datetime": "2026-12-06T19:00",
-          "format": null,
-          "ticket_url": "https://hollywoodtheatre.org/event/5-years-of-animayhem-2026-12-06-700pm/"
-        }
-      ]
     },
     {
       "id": null,
@@ -3290,6 +3468,89 @@
       "rt_score": null,
       "imdb_rating": 5.4,
       "metacritic_score": 47,
+      "match_confidence": "verified"
+    },
+    {
+      "id": 173670,
+      "slug": "sister-mary-explains-it-all-2001",
+      "title": "Sister Mary Explains It All",
+      "year": 2001,
+      "director": "Marshall Brickman",
+      "runtime_minutes": 77,
+      "overview": "Near Christmas, four former students of Sister Mary Ignatius drop in at a holiday event at the school where the Roman Catholic nun has taught for many years. Now adults, the students have decided to tell Sister Mary that her rigid classroom lessons and demeanor left them emotionally wounded. Sister Mary tries to maintain her composure, but as the ex-students keep at it, the evening takes a stunning turn.",
+      "poster_path": "/dlxK8ahtQTlsjfkSIJ1D8MuKEVm.jpg",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "TV Movie"
+      ],
+      "showtimes": [
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-07T19:30",
+          "format": null,
+          "ticket_url": "https://hollywoodtheatre.org/event/sister-mary-explains-it-all-2026-12-07-730pm/"
+        }
+      ],
+      "imdb_id": "tt0250739",
+      "rt_score": null,
+      "imdb_rating": 5.7,
+      "metacritic_score": null,
+      "match_confidence": "verified"
+    },
+    {
+      "id": 1381,
+      "slug": "the-fountain-2006",
+      "title": "The Fountain",
+      "year": 2006,
+      "director": "Darren Aronofsky",
+      "runtime_minutes": 96,
+      "overview": "Spanning over one thousand years, and three parallel stories, The Fountain is a story of love, death, spirituality, and the fragility of our existence in this world.",
+      "poster_path": "/4XTf8GuCVLWolubANaKkpk62YPq.jpg",
+      "genres": [
+        "Drama",
+        "Science Fiction",
+        "Romance"
+      ],
+      "showtimes": [
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-03T19:30",
+          "format": "35mm",
+          "ticket_url": "https://hollywoodtheatre.org/event/the-fountain-in-35mm-2026-12-03-730pm/"
+        }
+      ],
+      "imdb_id": "tt0414993",
+      "rt_score": null,
+      "imdb_rating": 7.1,
+      "metacritic_score": 51,
+      "match_confidence": "verified"
+    },
+    {
+      "id": 24126,
+      "slug": "warlock-the-armageddon-1993",
+      "title": "Warlock: The Armageddon",
+      "year": 1993,
+      "director": "Anthony Hickox",
+      "runtime_minutes": 98,
+      "overview": "Every six hundred years, a great evil has the opportunity to escape and unleash Armageddon. A group of five stones has the power to either free the evil, or banish it for another six hundred years. An order of Druids battles with a Warlock determined to unleash his father upon the world.",
+      "poster_path": "/qpRtxbnLb0qFP93db5vwDDXvWz2.jpg",
+      "genres": [
+        "Fantasy",
+        "Horror"
+      ],
+      "showtimes": [
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-02T19:30",
+          "format": null,
+          "ticket_url": "https://hollywoodtheatre.org/event/warlock-the-armageddon-2026-12-02-730pm/"
+        }
+      ],
+      "imdb_id": "tt0108517",
+      "rt_score": null,
+      "imdb_rating": 5.4,
+      "metacritic_score": null,
       "match_confidence": "verified"
     },
     {
