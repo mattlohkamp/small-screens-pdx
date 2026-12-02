@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-01T19:24:57.309Z",
-  "generator": "1.7.0-0fdc908",
+  "generated_at": "2026-12-02T11:17:59.935Z",
+  "generator": "1.7.0-f53b5fb",
   "window": {
-    "start": "2026-12-01",
-    "end": "2026-12-07"
+    "start": "2026-12-02",
+    "end": "2026-12-08"
   },
   "venues": [
     {
@@ -159,59 +159,6 @@
   ],
   "films": [
     {
-      "id": 15283,
-      "slug": "pom-poko-1994",
-      "title": "Pom Poko",
-      "year": 1994,
-      "director": "Isao Takahata",
-      "runtime_minutes": 119,
-      "overview": "The Raccoons of the Tama Hills are being forced from their homes by the rapid development of houses and shopping malls. As it becomes harder to find food and shelter, they decide to band together and fight back. The Raccoons practice and perfect the ancient art of transformation until they are even able to appear as humans in hilarious circumstances.",
-      "poster_path": "/gyoJmFf24MOUc4TTu97sd0cHIQF.jpg",
-      "genres": [
-        "Adventure",
-        "Animation",
-        "Fantasy"
-      ],
-      "showtimes": [
-        {
-          "venue_id": "cinemagic",
-          "datetime": "2026-12-01T16:20:00",
-          "format": null,
-          "ticket_url": "https://tickets.thecinemagictheater.com/checkout/showing/pom-poko-sub/4116576/"
-        },
-        {
-          "venue_id": "cinemagic",
-          "datetime": "2026-12-02T19:00:00",
-          "format": null,
-          "ticket_url": "https://tickets.thecinemagictheater.com/checkout/showing/pom-poko-sub/4116567/"
-        }
-      ],
-      "imdb_id": "tt0110008",
-      "rt_score": null,
-      "imdb_rating": 7.2,
-      "metacritic_score": 77,
-      "match_confidence": "verified"
-    },
-    {
-      "id": null,
-      "slug": "whisper-of-the-heart-subbed-1995",
-      "title": "Whisper of the Heart (Subtitled)",
-      "year": 1995,
-      "director": "Yoshifumi Kondo",
-      "runtime_minutes": 111,
-      "overview": "Shizuku lives a simple life, dominated by her love for stories and writing. One day she notices that all the library books she has have been previously checked out by the same person: \"Seiji Amasawa.\"",
-      "poster_path": null,
-      "genres": [],
-      "showtimes": [
-        {
-          "venue_id": "cinemagic",
-          "datetime": "2026-12-01T19:00:00",
-          "format": null,
-          "ticket_url": "https://tickets.thecinemagictheater.com/checkout/showing/whisper-of-the-heart-subbed/4116566/"
-        }
-      ]
-    },
-    {
       "id": 11621,
       "slug": "porco-rosso-1992",
       "title": "Porco Rosso",
@@ -237,6 +184,34 @@
       "rt_score": null,
       "imdb_rating": 7.7,
       "metacritic_score": 83,
+      "match_confidence": "verified"
+    },
+    {
+      "id": 15283,
+      "slug": "pom-poko-1994",
+      "title": "Pom Poko",
+      "year": 1994,
+      "director": "Isao Takahata",
+      "runtime_minutes": 119,
+      "overview": "The Raccoons of the Tama Hills are being forced from their homes by the rapid development of houses and shopping malls. As it becomes harder to find food and shelter, they decide to band together and fight back. The Raccoons practice and perfect the ancient art of transformation until they are even able to appear as humans in hilarious circumstances.",
+      "poster_path": "/gyoJmFf24MOUc4TTu97sd0cHIQF.jpg",
+      "genres": [
+        "Adventure",
+        "Animation",
+        "Fantasy"
+      ],
+      "showtimes": [
+        {
+          "venue_id": "cinemagic",
+          "datetime": "2026-12-02T19:00:00",
+          "format": null,
+          "ticket_url": "https://tickets.thecinemagictheater.com/checkout/showing/pom-poko-sub/4116567/"
+        }
+      ],
+      "imdb_id": "tt0110008",
+      "rt_score": null,
+      "imdb_rating": 7.2,
+      "metacritic_score": 77,
       "match_confidence": "verified"
     },
     {
@@ -350,6 +325,12 @@
           "ticket_url": "https://ticketing.uswest.veezi.com/purchase/103504?siteToken=wh74yr6fq3am4qbkh72fhcyr4g"
         },
         {
+          "venue_id": "kennedy-school",
+          "datetime": "2026-12-08T16:00:00",
+          "format": null,
+          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/103505?siteToken=wh74yr6fq3am4qbkh72fhcyr4g"
+        },
+        {
           "venue_id": "hollywood",
           "datetime": "2026-12-04T19:30",
           "format": null,
@@ -461,6 +442,12 @@
           "datetime": "2026-12-05T16:40:00",
           "format": null,
           "ticket_url": "https://tickets.thecinemagictheater.com/checkout/showing/home-alone-2/4311899/"
+        },
+        {
+          "venue_id": "cinemagic",
+          "datetime": "2026-12-08T19:00:00",
+          "format": null,
+          "ticket_url": "https://tickets.thecinemagictheater.com/checkout/showing/home-alone-2/4158030/"
         }
       ],
       "imdb_id": "tt0099785",
@@ -495,6 +482,12 @@
           "datetime": "2026-12-06T16:45:00",
           "format": null,
           "ticket_url": "https://tickets.thecinemagictheater.com/checkout/showing/tokyo-godfathers/4158040/"
+        },
+        {
+          "venue_id": "cinemagic",
+          "datetime": "2026-12-08T16:50:00",
+          "format": null,
+          "ticket_url": "https://tickets.thecinemagictheater.com/checkout/showing/tokyo-godfathers/4158033/"
         },
         {
           "venue_id": "moreland",
@@ -567,34 +560,6 @@
       "rt_score": null,
       "imdb_rating": 7.5,
       "metacritic_score": 49,
-      "match_confidence": "verified"
-    },
-    {
-      "id": 40083,
-      "slug": "sometimes-a-great-notion-1971",
-      "title": "Sometimes a Great Notion",
-      "year": 1971,
-      "director": "Paul Newman",
-      "runtime_minutes": 114,
-      "overview": "Hank Stamper and his father, Henry, own and operate the family business by cutting and shipping logs in Oregon. The town is furious when they continue working despite the town going broke and the other loggers go on strike ordering the Stampers to stop, however Hank continues to push his family on cutting more trees. Hank's wife wishes he would stop and hopes that they can spend more time together. When Hank's half brother Leland comes to work for them, more trouble starts.",
-      "poster_path": "/8ZSweQLYQR1J7oS3IRPk2XE5hRc.jpg",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Drama"
-      ],
-      "showtimes": [
-        {
-          "venue_id": "clinton-street",
-          "datetime": "2026-12-01T19:00:00",
-          "format": null,
-          "ticket_url": "https://cstpdxtickets.square.site/product/sometimes-a-great-notion-tuesday-december-1st-at-7-00-pm/FLIST2IYERTZRZ5WJDWUFOIA"
-        }
-      ],
-      "imdb_id": "tt0067774",
-      "rt_score": null,
-      "imdb_rating": 6.9,
-      "metacritic_score": null,
       "match_confidence": "verified"
     },
     {
@@ -775,6 +740,477 @@
       "match_confidence": "verified"
     },
     {
+      "id": null,
+      "slug": "fly-fusion-s-trout-tour",
+      "title": "Fly Fusion’s Trout Tour",
+      "year": null,
+      "director": null,
+      "runtime_minutes": null,
+      "overview": null,
+      "poster_path": null,
+      "genres": [],
+      "showtimes": [
+        {
+          "venue_id": "clinton-street",
+          "datetime": "2026-12-08T18:00:00",
+          "format": null,
+          "ticket_url": "https://flyfusionmag.com/trouttour-portlandor/"
+        }
+      ]
+    },
+    {
+      "id": 940009,
+      "slug": "ray-gunn-2026",
+      "title": "Ray Gunn",
+      "year": 2026,
+      "director": "Brad Bird",
+      "runtime_minutes": 120,
+      "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
+      "poster_path": "/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
+      "genres": [
+        "Animation",
+        "Science Fiction",
+        "Crime",
+        "Mystery"
+      ],
+      "showtimes": [
+        {
+          "venue_id": "laurelhurst",
+          "datetime": "2026-12-04T15:45:00",
+          "format": null,
+          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46763"
+        },
+        {
+          "venue_id": "laurelhurst",
+          "datetime": "2026-12-04T18:45:00",
+          "format": null,
+          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46764"
+        },
+        {
+          "venue_id": "laurelhurst",
+          "datetime": "2026-12-04T21:40:00",
+          "format": null,
+          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46765"
+        },
+        {
+          "venue_id": "laurelhurst",
+          "datetime": "2026-12-05T12:30:00",
+          "format": null,
+          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46777"
+        },
+        {
+          "venue_id": "laurelhurst",
+          "datetime": "2026-12-05T15:45:00",
+          "format": null,
+          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46778"
+        },
+        {
+          "venue_id": "laurelhurst",
+          "datetime": "2026-12-05T18:45:00",
+          "format": null,
+          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46779"
+        },
+        {
+          "venue_id": "laurelhurst",
+          "datetime": "2026-12-05T21:40:00",
+          "format": null,
+          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46780"
+        },
+        {
+          "venue_id": "laurelhurst",
+          "datetime": "2026-12-06T12:30:00",
+          "format": null,
+          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46792"
+        },
+        {
+          "venue_id": "laurelhurst",
+          "datetime": "2026-12-06T15:45:00",
+          "format": null,
+          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46793"
+        },
+        {
+          "venue_id": "laurelhurst",
+          "datetime": "2026-12-06T18:45:00",
+          "format": null,
+          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46794"
+        },
+        {
+          "venue_id": "laurelhurst",
+          "datetime": "2026-12-07T15:45:00",
+          "format": null,
+          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46808"
+        },
+        {
+          "venue_id": "laurelhurst",
+          "datetime": "2026-12-07T18:45:00",
+          "format": null,
+          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46809"
+        },
+        {
+          "venue_id": "laurelhurst",
+          "datetime": "2026-12-08T15:45:00",
+          "format": null,
+          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46820"
+        },
+        {
+          "venue_id": "laurelhurst",
+          "datetime": "2026-12-08T18:45:00",
+          "format": null,
+          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46821"
+        },
+        {
+          "venue_id": "academy",
+          "datetime": "2026-12-04T12:45:00",
+          "format": "DCP",
+          "ticket_url": "https://booking.academytheaterpdx.com/launch/ticketing/ffc1973d-f36a-58a9-87a1-711652a5e556"
+        },
+        {
+          "venue_id": "academy",
+          "datetime": "2026-12-04T15:45:00",
+          "format": "DCP",
+          "ticket_url": "https://booking.academytheaterpdx.com/launch/ticketing/ccd22385-5471-5229-b864-a08e7a6c5c37"
+        },
+        {
+          "venue_id": "academy",
+          "datetime": "2026-12-04T18:30:00",
+          "format": "DCP",
+          "ticket_url": "https://booking.academytheaterpdx.com/launch/ticketing/bc143f9c-0f24-50f2-9cef-a050da777405"
+        },
+        {
+          "venue_id": "academy",
+          "datetime": "2026-12-04T21:15:00",
+          "format": "DCP",
+          "ticket_url": "https://booking.academytheaterpdx.com/launch/ticketing/ab118c08-15a7-590a-ac1c-77778d58bd8a"
+        },
+        {
+          "venue_id": "academy",
+          "datetime": "2026-12-05T12:45:00",
+          "format": "DCP",
+          "ticket_url": "https://booking.academytheaterpdx.com/launch/ticketing/39520c3e-fa53-549a-af26-1a4802d24d73"
+        },
+        {
+          "venue_id": "academy",
+          "datetime": "2026-12-05T15:45:00",
+          "format": "DCP",
+          "ticket_url": "https://booking.academytheaterpdx.com/launch/ticketing/4fc1b210-0063-565f-a226-e63046b240ae"
+        },
+        {
+          "venue_id": "academy",
+          "datetime": "2026-12-05T18:30:00",
+          "format": "DCP",
+          "ticket_url": "https://booking.academytheaterpdx.com/launch/ticketing/765cbfd8-2965-5f4d-b9ab-9fcb6053a79b"
+        },
+        {
+          "venue_id": "academy",
+          "datetime": "2026-12-05T21:15:00",
+          "format": "DCP",
+          "ticket_url": "https://booking.academytheaterpdx.com/launch/ticketing/b74fe32d-453d-5536-aa12-60c6df063004"
+        },
+        {
+          "venue_id": "academy",
+          "datetime": "2026-12-06T12:45:00",
+          "format": "DCP",
+          "ticket_url": "https://booking.academytheaterpdx.com/launch/ticketing/041887a1-f608-5b7d-b94c-685482ba0459"
+        },
+        {
+          "venue_id": "academy",
+          "datetime": "2026-12-06T16:00:00",
+          "format": "DCP",
+          "ticket_url": "https://booking.academytheaterpdx.com/launch/ticketing/e7aebc5a-d9c6-595b-97b7-463cd9c97ca4"
+        },
+        {
+          "venue_id": "academy",
+          "datetime": "2026-12-06T19:00:00",
+          "format": "DCP",
+          "ticket_url": "https://booking.academytheaterpdx.com/launch/ticketing/e996ae0c-31d7-5de5-ba5e-436c1d7005f3"
+        },
+        {
+          "venue_id": "academy",
+          "datetime": "2026-12-07T12:45:00",
+          "format": "DCP",
+          "ticket_url": "https://booking.academytheaterpdx.com/launch/ticketing/0a312e2e-7c92-5d0d-a39a-ba600ec4e470"
+        },
+        {
+          "venue_id": "academy",
+          "datetime": "2026-12-07T16:00:00",
+          "format": "DCP",
+          "ticket_url": "https://booking.academytheaterpdx.com/launch/ticketing/6ebd65ad-d603-50f3-b055-4cf8a8214722"
+        },
+        {
+          "venue_id": "academy",
+          "datetime": "2026-12-07T19:00:00",
+          "format": "DCP",
+          "ticket_url": "https://booking.academytheaterpdx.com/launch/ticketing/d1987b58-1a0b-59b1-a360-655f3abb9a47"
+        },
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-04T18:00",
+          "format": null,
+          "ticket_url": "https://hollywoodtheatre.org/event/ray-gunn-2026-12-04-600pm/"
+        },
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-04T20:45",
+          "format": null,
+          "ticket_url": "https://hollywoodtheatre.org/event/ray-gunn-2026-12-04-845pm/"
+        },
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-05T14:30",
+          "format": null,
+          "ticket_url": "https://hollywoodtheatre.org/event/ray-gunn-2026-12-05-230pm/"
+        },
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-05T18:00",
+          "format": null,
+          "ticket_url": "https://hollywoodtheatre.org/event/ray-gunn-2026-12-05-600pm/"
+        },
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-05T20:45",
+          "format": null,
+          "ticket_url": "https://hollywoodtheatre.org/event/ray-gunn-2026-12-05-845pm/"
+        },
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-06T14:30",
+          "format": null,
+          "ticket_url": "https://hollywoodtheatre.org/event/ray-gunn-2026-12-06-230pm/"
+        },
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-06T18:00",
+          "format": null,
+          "ticket_url": "https://hollywoodtheatre.org/event/ray-gunn-2026-12-06-600pm/"
+        },
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-06T20:45",
+          "format": null,
+          "ticket_url": "https://hollywoodtheatre.org/event/ray-gunn-2026-12-06-845pm/"
+        },
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-07T18:00",
+          "format": null,
+          "ticket_url": "https://hollywoodtheatre.org/event/ray-gunn-2026-12-07-600pm/"
+        },
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-07T20:45",
+          "format": null,
+          "ticket_url": "https://hollywoodtheatre.org/event/ray-gunn-2026-12-07-845pm/"
+        },
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-08T18:00",
+          "format": null,
+          "ticket_url": "https://hollywoodtheatre.org/event/ray-gunn-2026-12-08-600pm/"
+        },
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-08T20:45",
+          "format": null,
+          "ticket_url": "https://hollywoodtheatre.org/event/ray-gunn-2026-12-08-845pm/"
+        }
+      ],
+      "imdb_id": "tt18270542",
+      "rt_score": null,
+      "imdb_rating": null,
+      "metacritic_score": null,
+      "match_confidence": "verified"
+    },
+    {
+      "id": 1452168,
+      "slug": "behemoth-2026",
+      "title": "Behemoth!",
+      "year": 2026,
+      "director": "Tony Gilroy",
+      "runtime_minutes": 127,
+      "overview": "Gifted cellist Alex Serian returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
+      "poster_path": "/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
+      "genres": [
+        "Music",
+        "Drama"
+      ],
+      "showtimes": [
+        {
+          "venue_id": "laurelhurst",
+          "datetime": "2026-12-04T15:30:00",
+          "format": null,
+          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46767"
+        },
+        {
+          "venue_id": "laurelhurst",
+          "datetime": "2026-12-04T19:00:00",
+          "format": null,
+          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46768"
+        },
+        {
+          "venue_id": "laurelhurst",
+          "datetime": "2026-12-04T21:30:00",
+          "format": null,
+          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46815"
+        },
+        {
+          "venue_id": "laurelhurst",
+          "datetime": "2026-12-05T12:15:00",
+          "format": null,
+          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46781"
+        },
+        {
+          "venue_id": "laurelhurst",
+          "datetime": "2026-12-05T15:30:00",
+          "format": null,
+          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46782"
+        },
+        {
+          "venue_id": "laurelhurst",
+          "datetime": "2026-12-05T19:00:00",
+          "format": null,
+          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46783"
+        },
+        {
+          "venue_id": "laurelhurst",
+          "datetime": "2026-12-05T21:30:00",
+          "format": null,
+          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46814"
+        },
+        {
+          "venue_id": "laurelhurst",
+          "datetime": "2026-12-06T12:15:00",
+          "format": null,
+          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46796"
+        },
+        {
+          "venue_id": "laurelhurst",
+          "datetime": "2026-12-06T15:30:00",
+          "format": null,
+          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46797"
+        },
+        {
+          "venue_id": "laurelhurst",
+          "datetime": "2026-12-06T19:00:00",
+          "format": null,
+          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46798"
+        },
+        {
+          "venue_id": "laurelhurst",
+          "datetime": "2026-12-07T15:30:00",
+          "format": null,
+          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46812"
+        },
+        {
+          "venue_id": "laurelhurst",
+          "datetime": "2026-12-07T19:00:00",
+          "format": null,
+          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46813"
+        },
+        {
+          "venue_id": "laurelhurst",
+          "datetime": "2026-12-08T15:30:00",
+          "format": null,
+          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46822"
+        },
+        {
+          "venue_id": "laurelhurst",
+          "datetime": "2026-12-08T19:00:00",
+          "format": null,
+          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46823"
+        },
+        {
+          "venue_id": "cinema-21",
+          "datetime": "2026-12-04T15:45",
+          "format": null,
+          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/31641?siteToken=02fhxgcv98zq7pswjm69s8n9tc"
+        },
+        {
+          "venue_id": "cinema-21",
+          "datetime": "2026-12-04T18:45",
+          "format": null,
+          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/31642?siteToken=02fhxgcv98zq7pswjm69s8n9tc"
+        },
+        {
+          "venue_id": "cinema-21",
+          "datetime": "2026-12-04T21:35",
+          "format": null,
+          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/31643?siteToken=02fhxgcv98zq7pswjm69s8n9tc"
+        },
+        {
+          "venue_id": "cinema-21",
+          "datetime": "2026-12-05T12:45",
+          "format": null,
+          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/31653?siteToken=02fhxgcv98zq7pswjm69s8n9tc"
+        },
+        {
+          "venue_id": "cinema-21",
+          "datetime": "2026-12-05T15:45",
+          "format": null,
+          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/31644?siteToken=02fhxgcv98zq7pswjm69s8n9tc"
+        },
+        {
+          "venue_id": "cinema-21",
+          "datetime": "2026-12-05T18:45",
+          "format": null,
+          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/31647?siteToken=02fhxgcv98zq7pswjm69s8n9tc"
+        },
+        {
+          "venue_id": "cinema-21",
+          "datetime": "2026-12-05T21:35",
+          "format": null,
+          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/31650?siteToken=02fhxgcv98zq7pswjm69s8n9tc"
+        },
+        {
+          "venue_id": "cinema-21",
+          "datetime": "2026-12-06T12:45",
+          "format": "Open Captions",
+          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/31657?siteToken=02fhxgcv98zq7pswjm69s8n9tc"
+        },
+        {
+          "venue_id": "cinema-21",
+          "datetime": "2026-12-06T15:45",
+          "format": null,
+          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/31660?siteToken=02fhxgcv98zq7pswjm69s8n9tc"
+        },
+        {
+          "venue_id": "cinema-21",
+          "datetime": "2026-12-06T18:45",
+          "format": null,
+          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/31663?siteToken=02fhxgcv98zq7pswjm69s8n9tc"
+        },
+        {
+          "venue_id": "cinema-21",
+          "datetime": "2026-12-07T15:45",
+          "format": null,
+          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/31671?siteToken=02fhxgcv98zq7pswjm69s8n9tc"
+        },
+        {
+          "venue_id": "cinema-21",
+          "datetime": "2026-12-07T18:45",
+          "format": null,
+          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/31675?siteToken=02fhxgcv98zq7pswjm69s8n9tc"
+        },
+        {
+          "venue_id": "cinema-21",
+          "datetime": "2026-12-08T15:45",
+          "format": null,
+          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/31672?siteToken=02fhxgcv98zq7pswjm69s8n9tc"
+        },
+        {
+          "venue_id": "cinema-21",
+          "datetime": "2026-12-08T18:45",
+          "format": null,
+          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/31676?siteToken=02fhxgcv98zq7pswjm69s8n9tc"
+        }
+      ],
+      "imdb_id": "tt36415529",
+      "rt_score": null,
+      "imdb_rating": null,
+      "metacritic_score": null,
+      "match_confidence": "verified"
+    },
+    {
       "id": 1599230,
       "slug": "elsinore-2026",
       "title": "Elsinore",
@@ -789,15 +1225,99 @@
       "showtimes": [
         {
           "venue_id": "laurelhurst",
-          "datetime": "2026-12-01T15:15:00",
+          "datetime": "2026-12-03T15:15:00",
           "format": null,
-          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46685"
+          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46746"
         },
         {
           "venue_id": "laurelhurst",
-          "datetime": "2026-12-01T18:30:00",
+          "datetime": "2026-12-03T18:30:00",
           "format": null,
-          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46686"
+          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46747"
+        },
+        {
+          "venue_id": "laurelhurst",
+          "datetime": "2026-12-04T15:15:00",
+          "format": null,
+          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46755"
+        },
+        {
+          "venue_id": "laurelhurst",
+          "datetime": "2026-12-04T18:15:00",
+          "format": null,
+          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46756"
+        },
+        {
+          "venue_id": "laurelhurst",
+          "datetime": "2026-12-04T21:00:00",
+          "format": null,
+          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46757"
+        },
+        {
+          "venue_id": "laurelhurst",
+          "datetime": "2026-12-05T12:45:00",
+          "format": null,
+          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46769"
+        },
+        {
+          "venue_id": "laurelhurst",
+          "datetime": "2026-12-05T15:15:00",
+          "format": null,
+          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46770"
+        },
+        {
+          "venue_id": "laurelhurst",
+          "datetime": "2026-12-05T18:15:00",
+          "format": null,
+          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46771"
+        },
+        {
+          "venue_id": "laurelhurst",
+          "datetime": "2026-12-05T21:00:00",
+          "format": null,
+          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46772"
+        },
+        {
+          "venue_id": "laurelhurst",
+          "datetime": "2026-12-06T12:45:00",
+          "format": null,
+          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46784"
+        },
+        {
+          "venue_id": "laurelhurst",
+          "datetime": "2026-12-06T15:15:00",
+          "format": null,
+          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46785"
+        },
+        {
+          "venue_id": "laurelhurst",
+          "datetime": "2026-12-06T18:15:00",
+          "format": null,
+          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46786"
+        },
+        {
+          "venue_id": "laurelhurst",
+          "datetime": "2026-12-07T15:15:00",
+          "format": null,
+          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46800"
+        },
+        {
+          "venue_id": "laurelhurst",
+          "datetime": "2026-12-07T18:15:00",
+          "format": null,
+          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46801"
+        },
+        {
+          "venue_id": "laurelhurst",
+          "datetime": "2026-12-08T15:15:00",
+          "format": null,
+          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46816"
+        },
+        {
+          "venue_id": "laurelhurst",
+          "datetime": "2026-12-08T18:15:00",
+          "format": null,
+          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46817"
         },
         {
           "venue_id": "laurelhurst",
@@ -810,30 +1330,6 @@
           "datetime": "2026-12-02T18:30:00",
           "format": "OC",
           "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46697"
-        },
-        {
-          "venue_id": "living-room",
-          "datetime": "2026-12-01T11:45:00",
-          "format": null,
-          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/elsinore?showingId=4354986"
-        },
-        {
-          "venue_id": "living-room",
-          "datetime": "2026-12-01T14:10:00",
-          "format": null,
-          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/elsinore?showingId=4354987"
-        },
-        {
-          "venue_id": "living-room",
-          "datetime": "2026-12-01T16:35:00",
-          "format": null,
-          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/elsinore?showingId=4354988"
-        },
-        {
-          "venue_id": "living-room",
-          "datetime": "2026-12-01T19:00:00",
-          "format": null,
-          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/elsinore?showingId=4354989"
         },
         {
           "venue_id": "living-room",
@@ -884,16 +1380,136 @@
           "ticket_url": "https://pdx.livingroomtheaters.com/purchase/elsinore?showingId=4354889"
         },
         {
-          "venue_id": "cinema-21",
-          "datetime": "2026-12-01T16:15",
-          "format": "Open Captions",
-          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/31507?siteToken=02fhxgcv98zq7pswjm69s8n9tc"
+          "venue_id": "living-room",
+          "datetime": "2026-12-04T12:00:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/elsinore?showingId=4412301"
         },
         {
-          "venue_id": "cinema-21",
-          "datetime": "2026-12-01T19:15",
+          "venue_id": "living-room",
+          "datetime": "2026-12-04T14:20:00",
           "format": null,
-          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/31509?siteToken=02fhxgcv98zq7pswjm69s8n9tc"
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/elsinore?showingId=4412300"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-04T16:40:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/elsinore?showingId=4412299"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-04T19:00:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/elsinore?showingId=4412298"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-04T21:25:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/elsinore?showingId=4412297"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-05T12:00:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/elsinore?showingId=4451784"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-05T14:20:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/elsinore?showingId=4451787"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-05T16:40:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/elsinore?showingId=4451790"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-05T19:00:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/elsinore?showingId=4451395"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-05T21:25:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/elsinore?showingId=4451398"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-06T12:00:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/elsinore?showingId=4451751"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-06T14:20:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/elsinore?showingId=4451754"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-06T16:40:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/elsinore?showingId=4451756"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-06T19:00:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/elsinore?showingId=4451334"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-07T12:00:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/elsinore?showingId=4451759"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-07T14:20:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/elsinore?showingId=4451762"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-07T16:40:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/elsinore?showingId=4451765"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-07T19:00:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/elsinore?showingId=4451355"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-08T12:00:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/elsinore?showingId=4451850"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-08T14:20:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/elsinore?showingId=4451855"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-08T16:40:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/elsinore?showingId=4451861"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-08T19:00:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/elsinore?showingId=4451872"
         },
         {
           "venue_id": "cinema-21",
@@ -974,16 +1590,16 @@
           "ticket_url": "https://ticketing.uswest.veezi.com/purchase/31662?siteToken=02fhxgcv98zq7pswjm69s8n9tc"
         },
         {
-          "venue_id": "moreland",
-          "datetime": "2026-12-02T16:40:00",
+          "venue_id": "cinema-21",
+          "datetime": "2026-12-08T16:15",
           "format": null,
-          "ticket_url": "https://morelandtheater.com/tickets/"
+          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/31686?siteToken=02fhxgcv98zq7pswjm69s8n9tc"
         },
         {
-          "venue_id": "moreland",
-          "datetime": "2026-12-02T19:00:00",
+          "venue_id": "cinema-21",
+          "datetime": "2026-12-08T19:15",
           "format": null,
-          "ticket_url": "https://morelandtheater.com/tickets/"
+          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/31687?siteToken=02fhxgcv98zq7pswjm69s8n9tc"
         },
         {
           "venue_id": "moreland",
@@ -993,13 +1609,13 @@
         },
         {
           "venue_id": "moreland",
-          "datetime": "2026-12-01T19:00:00",
+          "datetime": "2026-12-02T16:40:00",
           "format": null,
           "ticket_url": "https://morelandtheater.com/tickets/"
         },
         {
           "venue_id": "moreland",
-          "datetime": "2026-12-01T16:40:00",
+          "datetime": "2026-12-02T19:00:00",
           "format": null,
           "ticket_url": "https://morelandtheater.com/tickets/"
         },
@@ -1059,7 +1675,19 @@
         },
         {
           "venue_id": "moreland",
+          "datetime": "2026-12-08T19:00:00",
+          "format": null,
+          "ticket_url": "https://morelandtheater.com/tickets/"
+        },
+        {
+          "venue_id": "moreland",
           "datetime": "2026-12-04T19:00:00",
+          "format": null,
+          "ticket_url": "https://morelandtheater.com/tickets/"
+        },
+        {
+          "venue_id": "moreland",
+          "datetime": "2026-12-08T16:40:00",
           "format": null,
           "ticket_url": "https://morelandtheater.com/tickets/"
         },
@@ -1093,15 +1721,15 @@
       "showtimes": [
         {
           "venue_id": "laurelhurst",
-          "datetime": "2026-12-01T15:45:00",
+          "datetime": "2026-12-03T15:45:00",
           "format": null,
-          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46732"
+          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46748"
         },
         {
           "venue_id": "laurelhurst",
-          "datetime": "2026-12-01T18:45:00",
+          "datetime": "2026-12-03T18:45:00",
           "format": null,
-          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46733"
+          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46749"
         },
         {
           "venue_id": "laurelhurst",
@@ -1114,30 +1742,6 @@
           "datetime": "2026-12-02T18:45:00",
           "format": "OC",
           "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46737"
-        },
-        {
-          "venue_id": "living-room",
-          "datetime": "2026-12-01T12:00:00",
-          "format": null,
-          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/wild-horse-nine?showingId=4354991"
-        },
-        {
-          "venue_id": "living-room",
-          "datetime": "2026-12-01T14:30:00",
-          "format": null,
-          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/wild-horse-nine?showingId=4354996"
-        },
-        {
-          "venue_id": "living-room",
-          "datetime": "2026-12-01T17:00:00",
-          "format": null,
-          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/wild-horse-nine?showingId=4355002"
-        },
-        {
-          "venue_id": "living-room",
-          "datetime": "2026-12-01T19:30:00",
-          "format": null,
-          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/wild-horse-nine?showingId=4355007"
         },
         {
           "venue_id": "living-room",
@@ -1182,28 +1786,142 @@
           "ticket_url": "https://pdx.livingroomtheaters.com/purchase/wild-horse-nine?showingId=4354902"
         },
         {
-          "venue_id": "cinema-21",
-          "datetime": "2026-12-01T18:45",
-          "format": "Open Captions",
-          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/31599?siteToken=02fhxgcv98zq7pswjm69s8n9tc"
+          "venue_id": "living-room",
+          "datetime": "2026-12-04T12:00:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/wild-horse-nine?showingId=4412294"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-04T14:30:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/wild-horse-nine?showingId=4412293"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-04T17:00:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/wild-horse-nine?showingId=4412292"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-04T19:30:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/wild-horse-nine?showingId=4412290"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-04T22:00:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/wild-horse-nine?showingId=4412291"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-05T12:00:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/wild-horse-nine?showingId=4451381"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-05T14:30:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/wild-horse-nine?showingId=4451387"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-05T17:00:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/wild-horse-nine?showingId=4451393"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-05T19:30:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/wild-horse-nine?showingId=4451396"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-05T22:00:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/wild-horse-nine?showingId=4451400"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-06T12:00:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/wild-horse-nine?showingId=4451321"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-06T14:30:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/wild-horse-nine?showingId=4451327"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-06T17:00:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/wild-horse-nine?showingId=4451332"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-06T19:30:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/wild-horse-nine?showingId=4451335"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-07T12:00:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/wild-horse-nine?showingId=4451341"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-07T14:30:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/wild-horse-nine?showingId=4451347"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-07T17:00:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/wild-horse-nine?showingId=4451353"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-07T19:30:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/wild-horse-nine?showingId=4451356"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-08T12:00:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/wild-horse-nine?showingId=4451849"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-08T14:30:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/wild-horse-nine?showingId=4451856"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-08T17:00:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/wild-horse-nine?showingId=4451864"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-08T19:30:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/wild-horse-nine?showingId=4451876"
         },
         {
           "venue_id": "cinema-21",
           "datetime": "2026-12-02T15:45",
           "format": null,
           "ticket_url": "https://ticketing.uswest.veezi.com/purchase/31598?siteToken=02fhxgcv98zq7pswjm69s8n9tc"
-        },
-        {
-          "venue_id": "hollywood",
-          "datetime": "2026-12-01T18:30",
-          "format": null,
-          "ticket_url": "https://hollywoodtheatre.org/event/wild-horse-nine-2026-12-01-630pm/"
-        },
-        {
-          "venue_id": "hollywood",
-          "datetime": "2026-12-01T21:15",
-          "format": null,
-          "ticket_url": "https://hollywoodtheatre.org/event/wild-horse-nine-2026-12-01-915pm/"
         },
         {
           "venue_id": "hollywood",
@@ -1266,6 +1984,12 @@
           "ticket_url": "https://hollywoodtheatre.org/event/wild-horse-nine-2026-12-07-700pm/"
         },
         {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-08T19:00",
+          "format": null,
+          "ticket_url": "https://hollywoodtheatre.org/event/wild-horse-nine-2026-12-08-700pm/"
+        },
+        {
           "venue_id": "st-johns",
           "datetime": "2026-12-04T16:00",
           "format": null,
@@ -1324,6 +2048,18 @@
           "datetime": "2026-12-07T19:30",
           "format": null,
           "ticket_url": "https://ticketing.useast.veezi.com/purchase/19861?siteToken=wa27tvhkay8eqf8wswr30vk6xg"
+        },
+        {
+          "venue_id": "st-johns",
+          "datetime": "2026-12-08T16:00",
+          "format": null,
+          "ticket_url": "https://ticketing.useast.veezi.com/purchase/19874?siteToken=wa27tvhkay8eqf8wswr30vk6xg"
+        },
+        {
+          "venue_id": "st-johns",
+          "datetime": "2026-12-08T19:30",
+          "format": null,
+          "ticket_url": "https://ticketing.useast.veezi.com/purchase/19862?siteToken=wa27tvhkay8eqf8wswr30vk6xg"
         }
       ],
       "imdb_id": "tt15799564",
@@ -1349,15 +2085,69 @@
       "showtimes": [
         {
           "venue_id": "laurelhurst",
-          "datetime": "2026-12-01T15:30:00",
+          "datetime": "2026-12-03T15:30:00",
           "format": null,
-          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46698"
+          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46750"
         },
         {
           "venue_id": "laurelhurst",
-          "datetime": "2026-12-01T19:00:00",
+          "datetime": "2026-12-03T19:00:00",
           "format": null,
-          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46699"
+          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46751"
+        },
+        {
+          "venue_id": "laurelhurst",
+          "datetime": "2026-12-04T18:30:00",
+          "format": null,
+          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46759"
+        },
+        {
+          "venue_id": "laurelhurst",
+          "datetime": "2026-12-04T21:20:00",
+          "format": null,
+          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46760"
+        },
+        {
+          "venue_id": "laurelhurst",
+          "datetime": "2026-12-05T12:00:00",
+          "format": null,
+          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46773"
+        },
+        {
+          "venue_id": "laurelhurst",
+          "datetime": "2026-12-05T18:30:00",
+          "format": null,
+          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46774"
+        },
+        {
+          "venue_id": "laurelhurst",
+          "datetime": "2026-12-05T21:20:00",
+          "format": null,
+          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46775"
+        },
+        {
+          "venue_id": "laurelhurst",
+          "datetime": "2026-12-06T12:00:00",
+          "format": null,
+          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46788"
+        },
+        {
+          "venue_id": "laurelhurst",
+          "datetime": "2026-12-06T18:30:00",
+          "format": null,
+          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46789"
+        },
+        {
+          "venue_id": "laurelhurst",
+          "datetime": "2026-12-07T18:30:00",
+          "format": null,
+          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46804"
+        },
+        {
+          "venue_id": "laurelhurst",
+          "datetime": "2026-12-08T18:30:00",
+          "format": null,
+          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46818"
         },
         {
           "venue_id": "laurelhurst",
@@ -1370,12 +2160,6 @@
           "datetime": "2026-12-02T19:00:00",
           "format": "OC",
           "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46690"
-        },
-        {
-          "venue_id": "baghdad",
-          "datetime": "2026-12-01T19:00:00",
-          "format": null,
-          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/103332?siteToken=ta6mvcbmchak78n7cqtdb8e3jw"
         },
         {
           "venue_id": "baghdad",
@@ -1487,33 +2271,21 @@
         },
         {
           "venue_id": "baghdad",
-          "datetime": "2026-12-01T12:00:00",
-          "format": "OC",
-          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/103318?siteToken=ta6mvcbmchak78n7cqtdb8e3jw"
+          "datetime": "2026-12-08T19:00:00",
+          "format": null,
+          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/103574?siteToken=ta6mvcbmchak78n7cqtdb8e3jw"
         },
         {
           "venue_id": "baghdad",
-          "datetime": "2026-12-01T15:15:00",
+          "datetime": "2026-12-08T12:00:00",
           "format": "OC",
-          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/103324?siteToken=ta6mvcbmchak78n7cqtdb8e3jw"
+          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/103562?siteToken=ta6mvcbmchak78n7cqtdb8e3jw"
         },
         {
-          "venue_id": "academy",
-          "datetime": "2026-12-01T12:45:00",
-          "format": "DCP",
-          "ticket_url": "https://booking.academytheaterpdx.com/launch/ticketing/afb17696-b8fd-5d83-b70e-4ff65f0c598c"
-        },
-        {
-          "venue_id": "academy",
-          "datetime": "2026-12-01T15:45:00",
-          "format": "DCP",
-          "ticket_url": "https://booking.academytheaterpdx.com/launch/ticketing/7de46cca-6a6f-5b03-bb58-3c0ceaac931c"
-        },
-        {
-          "venue_id": "academy",
-          "datetime": "2026-12-01T19:00:00",
-          "format": "DCP",
-          "ticket_url": "https://booking.academytheaterpdx.com/launch/ticketing/838d9992-51ab-589f-bd90-0aa98bf84bd9"
+          "venue_id": "baghdad",
+          "datetime": "2026-12-08T15:15:00",
+          "format": "OC",
+          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/103568?siteToken=ta6mvcbmchak78n7cqtdb8e3jw"
         },
         {
           "venue_id": "academy",
@@ -1624,22 +2396,22 @@
           "ticket_url": "https://booking.academytheaterpdx.com/launch/ticketing/6288439b-b79f-5c6b-a91f-729f28975c8b"
         },
         {
-          "venue_id": "living-room",
-          "datetime": "2026-12-01T12:30:00",
-          "format": null,
-          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/wildwood?showingId=4354992"
+          "venue_id": "academy",
+          "datetime": "2026-12-07T12:30:00",
+          "format": "DCP",
+          "ticket_url": "https://booking.academytheaterpdx.com/launch/ticketing/da20b5f2-91ed-5155-a9b4-cafe0b315c6a"
         },
         {
-          "venue_id": "living-room",
-          "datetime": "2026-12-01T15:20:00",
-          "format": null,
-          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/wildwood?showingId=4354998"
+          "venue_id": "academy",
+          "datetime": "2026-12-07T16:15:00",
+          "format": "DCP",
+          "ticket_url": "https://booking.academytheaterpdx.com/launch/ticketing/032cba6d-9440-5453-afa0-d8335413e548"
         },
         {
-          "venue_id": "living-room",
-          "datetime": "2026-12-01T18:15:00",
-          "format": null,
-          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/wildwood?showingId=4355003"
+          "venue_id": "academy",
+          "datetime": "2026-12-07T19:30:00",
+          "format": "DCP",
+          "ticket_url": "https://booking.academytheaterpdx.com/launch/ticketing/8641a54e-4303-5873-95da-9c057d266493"
         },
         {
           "venue_id": "living-room",
@@ -1678,16 +2450,124 @@
           "ticket_url": "https://pdx.livingroomtheaters.com/purchase/wildwood?showingId=4354903"
         },
         {
-          "venue_id": "st-johns",
-          "datetime": "2026-12-01T15:30",
+          "venue_id": "living-room",
+          "datetime": "2026-12-04T12:30:00",
           "format": null,
-          "ticket_url": "https://ticketing.useast.veezi.com/purchase/19828?siteToken=wa27tvhkay8eqf8wswr30vk6xg"
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/wildwood?showingId=4412289"
         },
         {
-          "venue_id": "st-johns",
-          "datetime": "2026-12-01T19:30",
+          "venue_id": "living-room",
+          "datetime": "2026-12-04T15:20:00",
           "format": null,
-          "ticket_url": "https://ticketing.useast.veezi.com/purchase/19831?siteToken=wa27tvhkay8eqf8wswr30vk6xg"
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/wildwood?showingId=4412288"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-04T18:15:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/wildwood?showingId=4412287"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-04T21:15:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/wildwood?showingId=4412286"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-05T12:30:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/wildwood?showingId=4451382"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-05T15:20:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/wildwood?showingId=4451388"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-05T18:15:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/wildwood?showingId=4451394"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-05T21:15:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/wildwood?showingId=4451397"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-06T12:30:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/wildwood?showingId=4451322"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-06T15:20:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/wildwood?showingId=4451328"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-06T18:15:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/wildwood?showingId=4451333"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-07T12:30:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/wildwood?showingId=4451342"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-07T15:20:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/wildwood?showingId=4451348"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-07T18:15:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/wildwood?showingId=4451354"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-08T12:30:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/wildwood?showingId=4451851"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-08T15:20:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/wildwood?showingId=4451857"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-08T18:15:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/wildwood?showingId=4451866"
+        },
+        {
+          "venue_id": "omsi",
+          "datetime": "2026-12-04T14:00:00",
+          "format": null,
+          "ticket_url": "https://tickets.omsi.edu/events/01a04a32-5e8e-d57f-9203-ae603b12c27c"
+        },
+        {
+          "venue_id": "omsi",
+          "datetime": "2026-12-05T13:00:00",
+          "format": null,
+          "ticket_url": "https://tickets.omsi.edu/events/01a04a32-5e8e-d57f-9203-ae603b12c27c"
+        },
+        {
+          "venue_id": "omsi",
+          "datetime": "2026-12-06T12:00:00",
+          "format": null,
+          "ticket_url": "https://tickets.omsi.edu/events/01a04a32-5e8e-d57f-9203-ae603b12c27c"
         },
         {
           "venue_id": "st-johns",
@@ -1774,6 +2654,18 @@
           "ticket_url": "https://ticketing.useast.veezi.com/purchase/19855?siteToken=wa27tvhkay8eqf8wswr30vk6xg"
         },
         {
+          "venue_id": "st-johns",
+          "datetime": "2026-12-08T15:45",
+          "format": null,
+          "ticket_url": "https://ticketing.useast.veezi.com/purchase/19869?siteToken=wa27tvhkay8eqf8wswr30vk6xg"
+        },
+        {
+          "venue_id": "st-johns",
+          "datetime": "2026-12-08T19:00",
+          "format": null,
+          "ticket_url": "https://ticketing.useast.veezi.com/purchase/19856?siteToken=wa27tvhkay8eqf8wswr30vk6xg"
+        },
+        {
           "venue_id": "moreland",
           "datetime": "2026-12-05T11:00:00",
           "format": null,
@@ -1807,15 +2699,45 @@
       "showtimes": [
         {
           "venue_id": "laurelhurst",
-          "datetime": "2026-12-01T15:00:00",
+          "datetime": "2026-12-03T15:00:00",
           "format": null,
-          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46689"
+          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46752"
         },
         {
           "venue_id": "laurelhurst",
-          "datetime": "2026-12-01T18:00:00",
+          "datetime": "2026-12-03T18:00:00",
           "format": null,
-          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46687"
+          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46753"
+        },
+        {
+          "venue_id": "laurelhurst",
+          "datetime": "2026-12-04T15:00:00",
+          "format": null,
+          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46761"
+        },
+        {
+          "venue_id": "laurelhurst",
+          "datetime": "2026-12-05T15:00:00",
+          "format": null,
+          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46776"
+        },
+        {
+          "venue_id": "laurelhurst",
+          "datetime": "2026-12-06T15:00:00",
+          "format": null,
+          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46791"
+        },
+        {
+          "venue_id": "laurelhurst",
+          "datetime": "2026-12-07T15:00:00",
+          "format": null,
+          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46806"
+        },
+        {
+          "venue_id": "laurelhurst",
+          "datetime": "2026-12-08T15:00:00",
+          "format": null,
+          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46819"
         },
         {
           "venue_id": "laurelhurst",
@@ -1831,12 +2753,6 @@
         },
         {
           "venue_id": "academy",
-          "datetime": "2026-12-01T12:30:00",
-          "format": "DCP",
-          "ticket_url": "https://booking.academytheaterpdx.com/launch/ticketing/6ea765ef-ee71-5c17-81d8-f6fe754bf9ad"
-        },
-        {
-          "venue_id": "academy",
           "datetime": "2026-12-02T18:45:00",
           "format": "DCP",
           "ticket_url": "https://booking.academytheaterpdx.com/launch/ticketing/f2716b09-deec-51cc-b5fb-2a888c5276bb"
@@ -1846,12 +2762,6 @@
           "datetime": "2026-12-03T12:30:00",
           "format": "DCP",
           "ticket_url": "https://booking.academytheaterpdx.com/launch/ticketing/7c5e13a5-d815-5071-a5b9-c7332341f0f6"
-        },
-        {
-          "venue_id": "cinema-21",
-          "datetime": "2026-12-01T15:15",
-          "format": "Open Captions",
-          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/31600?siteToken=02fhxgcv98zq7pswjm69s8n9tc"
         },
         {
           "venue_id": "cinema-21",
@@ -1928,6 +2838,12 @@
           "datetime": "2026-12-07T19:00:00",
           "format": null,
           "ticket_url": "https://ticketing.uswest.veezi.com/purchase/103507?siteToken=wh74yr6fq3am4qbkh72fhcyr4g"
+        },
+        {
+          "venue_id": "kennedy-school",
+          "datetime": "2026-12-08T19:00:00",
+          "format": null,
+          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/103508?siteToken=wh74yr6fq3am4qbkh72fhcyr4g"
         }
       ],
       "imdb_id": "tt31450459",
@@ -1951,12 +2867,6 @@
         "Adventure"
       ],
       "showtimes": [
-        {
-          "venue_id": "kennedy-school",
-          "datetime": "2026-12-01T16:00:00",
-          "format": null,
-          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/103453?siteToken=wh74yr6fq3am4qbkh72fhcyr4g"
-        },
         {
           "venue_id": "kennedy-school",
           "datetime": "2026-12-03T16:00:00",
@@ -2010,12 +2920,6 @@
       "showtimes": [
         {
           "venue_id": "kennedy-school",
-          "datetime": "2026-12-01T19:00:00",
-          "format": null,
-          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/103467?siteToken=wh74yr6fq3am4qbkh72fhcyr4g"
-        },
-        {
-          "venue_id": "kennedy-school",
           "datetime": "2026-12-02T16:00:00",
           "format": null,
           "ticket_url": "https://ticketing.uswest.veezi.com/purchase/103462?siteToken=wh74yr6fq3am4qbkh72fhcyr4g"
@@ -2034,162 +2938,13 @@
       "match_confidence": "verified"
     },
     {
-      "id": 940009,
-      "slug": "ray-gunn-2026",
-      "title": "Ray Gunn",
-      "year": 2026,
-      "director": "Brad Bird",
-      "runtime_minutes": 120,
-      "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
-      "poster_path": "/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-      "genres": [
-        "Animation",
-        "Science Fiction",
-        "Crime",
-        "Mystery"
-      ],
-      "showtimes": [
-        {
-          "venue_id": "academy",
-          "datetime": "2026-12-04T12:45:00",
-          "format": "DCP",
-          "ticket_url": "https://booking.academytheaterpdx.com/launch/ticketing/ffc1973d-f36a-58a9-87a1-711652a5e556"
-        },
-        {
-          "venue_id": "academy",
-          "datetime": "2026-12-04T15:45:00",
-          "format": "DCP",
-          "ticket_url": "https://booking.academytheaterpdx.com/launch/ticketing/ccd22385-5471-5229-b864-a08e7a6c5c37"
-        },
-        {
-          "venue_id": "academy",
-          "datetime": "2026-12-04T18:30:00",
-          "format": "DCP",
-          "ticket_url": "https://booking.academytheaterpdx.com/launch/ticketing/bc143f9c-0f24-50f2-9cef-a050da777405"
-        },
-        {
-          "venue_id": "academy",
-          "datetime": "2026-12-04T21:15:00",
-          "format": "DCP",
-          "ticket_url": "https://booking.academytheaterpdx.com/launch/ticketing/ab118c08-15a7-590a-ac1c-77778d58bd8a"
-        },
-        {
-          "venue_id": "academy",
-          "datetime": "2026-12-05T12:45:00",
-          "format": "DCP",
-          "ticket_url": "https://booking.academytheaterpdx.com/launch/ticketing/39520c3e-fa53-549a-af26-1a4802d24d73"
-        },
-        {
-          "venue_id": "academy",
-          "datetime": "2026-12-05T15:45:00",
-          "format": "DCP",
-          "ticket_url": "https://booking.academytheaterpdx.com/launch/ticketing/4fc1b210-0063-565f-a226-e63046b240ae"
-        },
-        {
-          "venue_id": "academy",
-          "datetime": "2026-12-05T18:30:00",
-          "format": "DCP",
-          "ticket_url": "https://booking.academytheaterpdx.com/launch/ticketing/765cbfd8-2965-5f4d-b9ab-9fcb6053a79b"
-        },
-        {
-          "venue_id": "academy",
-          "datetime": "2026-12-05T21:15:00",
-          "format": "DCP",
-          "ticket_url": "https://booking.academytheaterpdx.com/launch/ticketing/b74fe32d-453d-5536-aa12-60c6df063004"
-        },
-        {
-          "venue_id": "academy",
-          "datetime": "2026-12-06T12:45:00",
-          "format": "DCP",
-          "ticket_url": "https://booking.academytheaterpdx.com/launch/ticketing/041887a1-f608-5b7d-b94c-685482ba0459"
-        },
-        {
-          "venue_id": "academy",
-          "datetime": "2026-12-06T16:00:00",
-          "format": "DCP",
-          "ticket_url": "https://booking.academytheaterpdx.com/launch/ticketing/e7aebc5a-d9c6-595b-97b7-463cd9c97ca4"
-        },
-        {
-          "venue_id": "academy",
-          "datetime": "2026-12-06T19:00:00",
-          "format": "DCP",
-          "ticket_url": "https://booking.academytheaterpdx.com/launch/ticketing/e996ae0c-31d7-5de5-ba5e-436c1d7005f3"
-        },
-        {
-          "venue_id": "hollywood",
-          "datetime": "2026-12-04T18:00",
-          "format": null,
-          "ticket_url": "https://hollywoodtheatre.org/event/ray-gunn-2026-12-04-600pm/"
-        },
-        {
-          "venue_id": "hollywood",
-          "datetime": "2026-12-04T20:45",
-          "format": null,
-          "ticket_url": "https://hollywoodtheatre.org/event/ray-gunn-2026-12-04-845pm/"
-        },
-        {
-          "venue_id": "hollywood",
-          "datetime": "2026-12-05T14:30",
-          "format": null,
-          "ticket_url": "https://hollywoodtheatre.org/event/ray-gunn-2026-12-05-230pm/"
-        },
-        {
-          "venue_id": "hollywood",
-          "datetime": "2026-12-05T18:00",
-          "format": null,
-          "ticket_url": "https://hollywoodtheatre.org/event/ray-gunn-2026-12-05-600pm/"
-        },
-        {
-          "venue_id": "hollywood",
-          "datetime": "2026-12-05T20:45",
-          "format": null,
-          "ticket_url": "https://hollywoodtheatre.org/event/ray-gunn-2026-12-05-845pm/"
-        },
-        {
-          "venue_id": "hollywood",
-          "datetime": "2026-12-06T14:30",
-          "format": null,
-          "ticket_url": "https://hollywoodtheatre.org/event/ray-gunn-2026-12-06-230pm/"
-        },
-        {
-          "venue_id": "hollywood",
-          "datetime": "2026-12-06T18:00",
-          "format": null,
-          "ticket_url": "https://hollywoodtheatre.org/event/ray-gunn-2026-12-06-600pm/"
-        },
-        {
-          "venue_id": "hollywood",
-          "datetime": "2026-12-06T20:45",
-          "format": null,
-          "ticket_url": "https://hollywoodtheatre.org/event/ray-gunn-2026-12-06-845pm/"
-        },
-        {
-          "venue_id": "hollywood",
-          "datetime": "2026-12-07T18:00",
-          "format": null,
-          "ticket_url": "https://hollywoodtheatre.org/event/ray-gunn-2026-12-07-600pm/"
-        },
-        {
-          "venue_id": "hollywood",
-          "datetime": "2026-12-07T20:45",
-          "format": null,
-          "ticket_url": "https://hollywoodtheatre.org/event/ray-gunn-2026-12-07-845pm/"
-        }
-      ],
-      "imdb_id": "tt18270542",
-      "rt_score": null,
-      "imdb_rating": null,
-      "metacritic_score": null,
-      "match_confidence": "verified"
-    },
-    {
       "id": 1195803,
       "slug": "wicker-2026",
       "title": "Wicker",
       "year": 2026,
-      "director": "Alex Huston Fischer",
+      "director": "Eleanor Wilson",
       "runtime_minutes": 105,
-      "overview": "When the ostracized Fisherwoman commissions a wicker husband from the local Basketmaker, her unexpected romance with the creation sparks jealousy and threatens the village's social order.",
+      "overview": "On the outskirts of a village by the sea, lives a Fisherwoman; smelly, single and perpetually ridiculed. One day, fed up with her stuffy, small-minded neighbours, she commissions herself a husband to be made from wicker. In an otherwise conservative town, this unconventional romance sparks outrage, jealousy and chaos.",
       "poster_path": "/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg",
       "genres": [
         "Romance",
@@ -2197,18 +2952,6 @@
         "Comedy"
       ],
       "showtimes": [
-        {
-          "venue_id": "academy",
-          "datetime": "2026-12-01T16:00:00",
-          "format": "DCP",
-          "ticket_url": "https://booking.academytheaterpdx.com/launch/ticketing/ea427bb8-5298-5713-956e-78059b4f6d1d"
-        },
-        {
-          "venue_id": "academy",
-          "datetime": "2026-12-01T19:15:00",
-          "format": "DCP",
-          "ticket_url": "https://booking.academytheaterpdx.com/launch/ticketing/cd9178b0-0f42-535f-b518-02eb2fb8781a"
-        },
         {
           "venue_id": "academy",
           "datetime": "2026-12-02T12:30:00",
@@ -2262,12 +3005,6 @@
       "showtimes": [
         {
           "venue_id": "academy",
-          "datetime": "2026-12-01T13:00:00",
-          "format": "DCP",
-          "ticket_url": "https://booking.academytheaterpdx.com/launch/ticketing/37c7bd77-dff6-5331-a82c-bf0d55aa6624"
-        },
-        {
-          "venue_id": "academy",
           "datetime": "2026-12-02T19:30:00",
           "format": "DCP",
           "ticket_url": "https://booking.academytheaterpdx.com/launch/ticketing/543e6456-42f1-513f-82af-2a846c35d709"
@@ -2306,12 +3043,6 @@
       "showtimes": [
         {
           "venue_id": "academy",
-          "datetime": "2026-12-01T19:30:00",
-          "format": "DCP",
-          "ticket_url": "https://booking.academytheaterpdx.com/launch/ticketing/8fea0daa-d6bb-5d81-b3e0-0eae6331be6a"
-        },
-        {
-          "venue_id": "academy",
           "datetime": "2026-12-02T16:30:00",
           "format": "DCP",
           "ticket_url": "https://booking.academytheaterpdx.com/launch/ticketing/d6471bd8-a0c4-5387-bb50-8359ec206572"
@@ -2344,12 +3075,6 @@
         "Drama"
       ],
       "showtimes": [
-        {
-          "venue_id": "academy",
-          "datetime": "2026-12-01T16:30:00",
-          "format": "DCP",
-          "ticket_url": "https://booking.academytheaterpdx.com/launch/ticketing/0d0ff04a-caae-5ae8-be84-8a08e2a0e276"
-        },
         {
           "venue_id": "academy",
           "datetime": "2026-12-02T13:00:00",
@@ -2400,6 +3125,12 @@
           "datetime": "2026-12-06T19:15:00",
           "format": "DCP",
           "ticket_url": "https://booking.academytheaterpdx.com/launch/ticketing/e60081f9-23e7-52ea-831d-83d2351fa4a3"
+        },
+        {
+          "venue_id": "academy",
+          "datetime": "2026-12-07T19:15:00",
+          "format": "DCP",
+          "ticket_url": "https://booking.academytheaterpdx.com/launch/ticketing/9bcfebe2-c5d0-5c5e-887c-5052d5147920"
         }
       ],
       "imdb_id": "tt0093058",
@@ -2445,6 +3176,12 @@
           "datetime": "2026-12-06T16:30:00",
           "format": "DCP",
           "ticket_url": "https://booking.academytheaterpdx.com/launch/ticketing/9e41ca4f-8072-5ec7-a45b-52ca4b369ae2"
+        },
+        {
+          "venue_id": "academy",
+          "datetime": "2026-12-07T13:00:00",
+          "format": "DCP",
+          "ticket_url": "https://booking.academytheaterpdx.com/launch/ticketing/46004844-23dd-599e-a2fb-852c1c89f890"
         }
       ],
       "imdb_id": "tt0805564",
@@ -2492,6 +3229,12 @@
           "datetime": "2026-12-06T13:00:00",
           "format": "DCP",
           "ticket_url": "https://booking.academytheaterpdx.com/launch/ticketing/8586125d-6480-56bb-b3d7-158619959d16"
+        },
+        {
+          "venue_id": "academy",
+          "datetime": "2026-12-07T16:30:00",
+          "format": "DCP",
+          "ticket_url": "https://booking.academytheaterpdx.com/launch/ticketing/daaff71f-1844-5071-b279-1cca7ba1fe22"
         }
       ],
       "imdb_id": "tt0117731",
@@ -2514,18 +3257,6 @@
         "History"
       ],
       "showtimes": [
-        {
-          "venue_id": "living-room",
-          "datetime": "2026-12-01T14:45:00",
-          "format": null,
-          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/fatherland?showingId=4354997"
-        },
-        {
-          "venue_id": "living-room",
-          "datetime": "2026-12-01T18:45:00",
-          "format": null,
-          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/fatherland?showingId=4355005"
-        },
         {
           "venue_id": "living-room",
           "datetime": "2026-12-02T14:45:00",
@@ -2559,24 +3290,6 @@
         "History"
       ],
       "showtimes": [
-        {
-          "venue_id": "living-room",
-          "datetime": "2026-12-01T13:00:00",
-          "format": null,
-          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/i-play-rocky?showingId=4354994"
-        },
-        {
-          "venue_id": "living-room",
-          "datetime": "2026-12-01T15:45:00",
-          "format": null,
-          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/i-play-rocky?showingId=4354999"
-        },
-        {
-          "venue_id": "living-room",
-          "datetime": "2026-12-01T18:30:00",
-          "format": null,
-          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/i-play-rocky?showingId=4355004"
-        },
         {
           "venue_id": "living-room",
           "datetime": "2026-12-02T13:00:00",
@@ -2621,6 +3334,32 @@
       "match_confidence": "verified"
     },
     {
+      "id": 1723978,
+      "slug": "national-theatre-live-golden-boy-2026",
+      "title": "National Theatre Live: Golden Boy",
+      "year": 2026,
+      "director": "Sam Yates",
+      "runtime_minutes": 156,
+      "overview": "1930s New York, at the height of the Depression. Joe Bonaparte is a gifted young violinist with a future in music, until a chance at fame and fortune lures him into the brutal world of professional boxing. He must confront what he’s willing to sacrifice, who he’s willing to become and how to find his place in a world that demands he choose a side. A live stage production filmed at the Almeida Theatre in London, UK.",
+      "poster_path": "/hYfGOJlr1WTJU1IRA5Sb7a14Xba.jpg",
+      "genres": [
+        "Drama"
+      ],
+      "showtimes": [
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-02T18:45:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/national-theatre-live-golden-boy?showingId=4266897"
+        }
+      ],
+      "imdb_id": "tt44475956",
+      "rt_score": null,
+      "imdb_rating": null,
+      "metacritic_score": null,
+      "match_confidence": "verified"
+    },
+    {
       "id": 1381273,
       "slug": "paper-tiger-2026",
       "title": "Paper Tiger",
@@ -2635,30 +3374,6 @@
         "Thriller"
       ],
       "showtimes": [
-        {
-          "venue_id": "living-room",
-          "datetime": "2026-12-01T11:50:00",
-          "format": null,
-          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/paper-tiger?showingId=4354990"
-        },
-        {
-          "venue_id": "living-room",
-          "datetime": "2026-12-01T14:20:00",
-          "format": null,
-          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/paper-tiger?showingId=4354995"
-        },
-        {
-          "venue_id": "living-room",
-          "datetime": "2026-12-01T16:45:00",
-          "format": null,
-          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/paper-tiger?showingId=4355001"
-        },
-        {
-          "venue_id": "living-room",
-          "datetime": "2026-12-01T19:15:00",
-          "format": null,
-          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/paper-tiger?showingId=4355006"
-        },
         {
           "venue_id": "living-room",
           "datetime": "2026-12-02T11:50:00",
@@ -2702,16 +3417,58 @@
           "ticket_url": "https://pdx.livingroomtheaters.com/purchase/paper-tiger?showingId=4354905"
         },
         {
-          "venue_id": "hollywood",
-          "datetime": "2026-12-01T19:00",
+          "venue_id": "living-room",
+          "datetime": "2026-12-04T11:50:00",
           "format": null,
-          "ticket_url": "https://hollywoodtheatre.org/event/paper-tiger-2026-12-01-700pm/"
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/paper-tiger?showingId=4451187"
         },
         {
-          "venue_id": "hollywood",
-          "datetime": "2026-12-01T21:35",
+          "venue_id": "living-room",
+          "datetime": "2026-12-04T16:20:00",
           "format": null,
-          "ticket_url": "https://hollywoodtheatre.org/event/paper-tiger-2026-12-01-935pm/"
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/paper-tiger?showingId=4451257"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-05T11:50:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/paper-tiger?showingId=4451782"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-05T16:20:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/paper-tiger?showingId=4451788"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-06T11:50:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/paper-tiger?showingId=4451749"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-07T11:50:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/paper-tiger?showingId=4451757"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-07T16:20:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/paper-tiger?showingId=4451763"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-08T11:50:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/paper-tiger?showingId=4451848"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-08T16:20:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/paper-tiger?showingId=4451859"
         },
         {
           "venue_id": "hollywood",
@@ -2761,18 +3518,6 @@
       "showtimes": [
         {
           "venue_id": "living-room",
-          "datetime": "2026-12-01T12:45:00",
-          "format": null,
-          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/the-only-living-pickpocket-in-new-york?showingId=4354993"
-        },
-        {
-          "venue_id": "living-room",
-          "datetime": "2026-12-01T16:40:00",
-          "format": null,
-          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/the-only-living-pickpocket-in-new-york?showingId=4355000"
-        },
-        {
-          "venue_id": "living-room",
           "datetime": "2026-12-02T12:45:00",
           "format": null,
           "ticket_url": "https://pdx.livingroomtheaters.com/purchase/the-only-living-pickpocket-in-new-york?showingId=4355015"
@@ -2794,6 +3539,48 @@
           "datetime": "2026-12-03T16:40:00",
           "format": null,
           "ticket_url": "https://pdx.livingroomtheaters.com/purchase/the-only-living-pickpocket-in-new-york?showingId=4354900"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-04T11:45:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/the-only-living-pickpocket-in-new-york?showingId=4451258"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-04T21:45:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/the-only-living-pickpocket-in-new-york?showingId=4412304"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-05T11:45:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/the-only-living-pickpocket-in-new-york?showingId=4451783"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-05T21:45:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/the-only-living-pickpocket-in-new-york?showingId=4451399"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-06T11:45:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/the-only-living-pickpocket-in-new-york?showingId=4451750"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-07T11:45:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/the-only-living-pickpocket-in-new-york?showingId=4451758"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-08T11:45:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/the-only-living-pickpocket-in-new-york?showingId=4451847"
         }
       ],
       "imdb_id": "tt36482679",
@@ -2819,12 +3606,6 @@
       "showtimes": [
         {
           "venue_id": "omsi",
-          "datetime": "2026-12-01T20:15:00",
-          "format": null,
-          "ticket_url": "https://tickets.omsi.edu/events/01a16b3a-c214-8ad8-9039-e0c0fbce7dc4"
-        },
-        {
-          "venue_id": "omsi",
           "datetime": "2026-12-02T15:00:00",
           "format": null,
           "ticket_url": "https://tickets.omsi.edu/events/01a16b3a-c214-8ad8-9039-e0c0fbce7dc4"
@@ -2842,16 +3623,46 @@
           "ticket_url": "https://tickets.omsi.edu/events/01a16b3a-c214-8ad8-9039-e0c0fbce7dc4"
         },
         {
-          "venue_id": "st-johns",
-          "datetime": "2026-12-01T15:50",
+          "venue_id": "omsi",
+          "datetime": "2026-12-04T17:00:00",
           "format": null,
-          "ticket_url": "https://ticketing.useast.veezi.com/purchase/19829?siteToken=wa27tvhkay8eqf8wswr30vk6xg"
+          "ticket_url": "https://tickets.omsi.edu/events/01a16b3a-c214-8ad8-9039-e0c0fbce7dc4"
         },
         {
-          "venue_id": "st-johns",
-          "datetime": "2026-12-01T19:00",
+          "venue_id": "omsi",
+          "datetime": "2026-12-04T20:00:00",
           "format": null,
-          "ticket_url": "https://ticketing.useast.veezi.com/purchase/19830?siteToken=wa27tvhkay8eqf8wswr30vk6xg"
+          "ticket_url": "https://tickets.omsi.edu/events/01a16b3a-c214-8ad8-9039-e0c0fbce7dc4"
+        },
+        {
+          "venue_id": "omsi",
+          "datetime": "2026-12-05T16:00:00",
+          "format": null,
+          "ticket_url": "https://tickets.omsi.edu/events/01a16b3a-c214-8ad8-9039-e0c0fbce7dc4"
+        },
+        {
+          "venue_id": "omsi",
+          "datetime": "2026-12-05T19:00:00",
+          "format": null,
+          "ticket_url": "https://tickets.omsi.edu/events/01a16b3a-c214-8ad8-9039-e0c0fbce7dc4"
+        },
+        {
+          "venue_id": "omsi",
+          "datetime": "2026-12-06T15:00:00",
+          "format": null,
+          "ticket_url": "https://tickets.omsi.edu/events/01a16b3a-c214-8ad8-9039-e0c0fbce7dc4"
+        },
+        {
+          "venue_id": "omsi",
+          "datetime": "2026-12-06T18:00:00",
+          "format": null,
+          "ticket_url": "https://tickets.omsi.edu/events/01a16b3a-c214-8ad8-9039-e0c0fbce7dc4"
+        },
+        {
+          "venue_id": "omsi",
+          "datetime": "2026-12-08T15:00:00",
+          "format": null,
+          "ticket_url": "https://tickets.omsi.edu/events/01a16b3a-c214-8ad8-9039-e0c0fbce7dc4"
         },
         {
           "venue_id": "st-johns",
@@ -2885,6 +3696,25 @@
       "match_confidence": "verified"
     },
     {
+      "id": null,
+      "slug": "reel-science-snail-hunters",
+      "title": "Reel Science: Snail Hunters",
+      "year": null,
+      "director": null,
+      "runtime_minutes": null,
+      "overview": null,
+      "poster_path": null,
+      "genres": [],
+      "showtimes": [
+        {
+          "venue_id": "omsi",
+          "datetime": "2026-12-08T18:30:00",
+          "format": null,
+          "ticket_url": "https://tickets.omsi.edu/events/01a1460e-8864-9d6c-8760-5c3cc4062efc"
+        }
+      ]
+    },
+    {
       "id": 1711116,
       "slug": "running-wild-return-to-the-river-2026",
       "title": "Running Wild: Return to the River",
@@ -2897,24 +3727,6 @@
         "Documentary"
       ],
       "showtimes": [
-        {
-          "venue_id": "omsi",
-          "datetime": "2026-12-01T11:00:00",
-          "format": null,
-          "ticket_url": "https://tickets.omsi.edu/events/019e4239-a7c0-1590-2d4f-a3686e412dc4"
-        },
-        {
-          "venue_id": "omsi",
-          "datetime": "2026-12-01T13:00:00",
-          "format": null,
-          "ticket_url": "https://tickets.omsi.edu/events/019e4239-a7c0-1590-2d4f-a3686e412dc4"
-        },
-        {
-          "venue_id": "omsi",
-          "datetime": "2026-12-01T15:00:00",
-          "format": null,
-          "ticket_url": "https://tickets.omsi.edu/events/019e4239-a7c0-1590-2d4f-a3686e412dc4"
-        },
         {
           "venue_id": "omsi",
           "datetime": "2026-12-02T11:00:00",
@@ -2968,6 +3780,18 @@
           "datetime": "2026-12-06T11:00:00",
           "format": null,
           "ticket_url": "https://tickets.omsi.edu/events/019e4239-a7c0-1590-2d4f-a3686e412dc4"
+        },
+        {
+          "venue_id": "omsi",
+          "datetime": "2026-12-08T11:00:00",
+          "format": null,
+          "ticket_url": "https://tickets.omsi.edu/events/019e4239-a7c0-1590-2d4f-a3686e412dc4"
+        },
+        {
+          "venue_id": "omsi",
+          "datetime": "2026-12-08T13:00:00",
+          "format": null,
+          "ticket_url": "https://tickets.omsi.edu/events/019e4239-a7c0-1590-2d4f-a3686e412dc4"
         }
       ],
       "imdb_id": "tt42702648",
@@ -2991,12 +3815,6 @@
       "showtimes": [
         {
           "venue_id": "omsi",
-          "datetime": "2026-12-01T14:00:00",
-          "format": null,
-          "ticket_url": "https://tickets.omsi.edu/events/0198619f-8f24-533c-aabc-fc55e1a1e16e"
-        },
-        {
-          "venue_id": "omsi",
           "datetime": "2026-12-02T14:00:00",
           "format": null,
           "ticket_url": "https://tickets.omsi.edu/events/0198619f-8f24-533c-aabc-fc55e1a1e16e"
@@ -3006,6 +3824,12 @@
           "datetime": "2026-12-03T14:00:00",
           "format": null,
           "ticket_url": "https://tickets.omsi.edu/events/0198619f-8f24-533c-aabc-fc55e1a1e16e"
+        },
+        {
+          "venue_id": "omsi",
+          "datetime": "2026-12-08T14:00:00",
+          "format": null,
+          "ticket_url": "https://tickets.omsi.edu/events/0198619f-8f24-533c-aabc-fc55e1a1e16e"
         }
       ],
       "imdb_id": "tt22077766",
@@ -3013,6 +3837,55 @@
       "imdb_rating": null,
       "metacritic_score": null,
       "match_confidence": "verified"
+    },
+    {
+      "id": null,
+      "slug": "member-museum-admission",
+      "title": "Member - Museum Admission",
+      "year": null,
+      "director": null,
+      "runtime_minutes": null,
+      "overview": null,
+      "poster_path": null,
+      "genres": [],
+      "showtimes": [
+        {
+          "venue_id": "omsi",
+          "datetime": "2026-12-02T09:30:00",
+          "format": null,
+          "ticket_url": "https://tickets.omsi.edu/events/01a15617-b06a-0352-9da6-721a0fdfc6fe"
+        },
+        {
+          "venue_id": "omsi",
+          "datetime": "2026-12-03T09:30:00",
+          "format": null,
+          "ticket_url": "https://tickets.omsi.edu/events/01a15617-b06a-0352-9da6-721a0fdfc6fe"
+        },
+        {
+          "venue_id": "omsi",
+          "datetime": "2026-12-04T09:30:00",
+          "format": null,
+          "ticket_url": "https://tickets.omsi.edu/events/01a15617-b06a-0352-9da6-721a0fdfc6fe"
+        },
+        {
+          "venue_id": "omsi",
+          "datetime": "2026-12-05T09:30:00",
+          "format": null,
+          "ticket_url": "https://tickets.omsi.edu/events/01a15617-b06a-0352-9da6-721a0fdfc6fe"
+        },
+        {
+          "venue_id": "omsi",
+          "datetime": "2026-12-06T09:30:00",
+          "format": null,
+          "ticket_url": "https://tickets.omsi.edu/events/01a15617-b06a-0352-9da6-721a0fdfc6fe"
+        },
+        {
+          "venue_id": "omsi",
+          "datetime": "2026-12-08T09:30:00",
+          "format": null,
+          "ticket_url": "https://tickets.omsi.edu/events/01a15617-b06a-0352-9da6-721a0fdfc6fe"
+        }
+      ]
     },
     {
       "id": null,
@@ -3053,18 +3926,6 @@
         "Drama"
       ],
       "showtimes": [
-        {
-          "venue_id": "cinema-21",
-          "datetime": "2026-12-01T16:00",
-          "format": "Open Captions",
-          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/31506?siteToken=02fhxgcv98zq7pswjm69s8n9tc"
-        },
-        {
-          "venue_id": "cinema-21",
-          "datetime": "2026-12-01T19:00",
-          "format": null,
-          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/31508?siteToken=02fhxgcv98zq7pswjm69s8n9tc"
-        },
         {
           "venue_id": "cinema-21",
           "datetime": "2026-12-02T16:00",
@@ -3160,6 +4021,12 @@
           "datetime": "2026-12-07T19:00",
           "format": null,
           "ticket_url": "https://ticketing.uswest.veezi.com/purchase/31669?siteToken=02fhxgcv98zq7pswjm69s8n9tc"
+        },
+        {
+          "venue_id": "cinema-21",
+          "datetime": "2026-12-08T16:00",
+          "format": null,
+          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/31684?siteToken=02fhxgcv98zq7pswjm69s8n9tc"
         }
       ],
       "imdb_id": "tt38058097",
@@ -3169,95 +4036,29 @@
       "match_confidence": "verified"
     },
     {
-      "id": 1452168,
-      "slug": "behemoth-2026",
-      "title": "Behemoth!",
-      "year": 2026,
-      "director": "Tony Gilroy",
-      "runtime_minutes": 127,
-      "overview": "Gifted cellist Alex Serian returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
-      "poster_path": "/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
+      "id": 46114,
+      "slug": "36-crazy-fists-1977",
+      "title": "36 Crazy Fists",
+      "year": 1977,
+      "director": "Chen Chi-Hwa",
+      "runtime_minutes": 90,
+      "overview": "When a young man's village is destroyed by a band of thugs, he seeks help from a great kung-fu master, but his real lessons come from a drunk old man, he basically learns kung fu by accident and seeks his revenge.",
+      "poster_path": "/b7zAv5Pbt1zJ9Jg90W6iustsB7g.jpg",
       "genres": [
-        "Music",
-        "Drama"
+        "Action",
+        "Comedy"
       ],
       "showtimes": [
         {
-          "venue_id": "cinema-21",
-          "datetime": "2026-12-04T15:45",
-          "format": null,
-          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/31641?siteToken=02fhxgcv98zq7pswjm69s8n9tc"
-        },
-        {
-          "venue_id": "cinema-21",
-          "datetime": "2026-12-04T18:45",
-          "format": null,
-          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/31642?siteToken=02fhxgcv98zq7pswjm69s8n9tc"
-        },
-        {
-          "venue_id": "cinema-21",
-          "datetime": "2026-12-04T21:35",
-          "format": null,
-          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/31643?siteToken=02fhxgcv98zq7pswjm69s8n9tc"
-        },
-        {
-          "venue_id": "cinema-21",
-          "datetime": "2026-12-05T12:45",
-          "format": null,
-          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/31653?siteToken=02fhxgcv98zq7pswjm69s8n9tc"
-        },
-        {
-          "venue_id": "cinema-21",
-          "datetime": "2026-12-05T15:45",
-          "format": null,
-          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/31644?siteToken=02fhxgcv98zq7pswjm69s8n9tc"
-        },
-        {
-          "venue_id": "cinema-21",
-          "datetime": "2026-12-05T18:45",
-          "format": null,
-          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/31647?siteToken=02fhxgcv98zq7pswjm69s8n9tc"
-        },
-        {
-          "venue_id": "cinema-21",
-          "datetime": "2026-12-05T21:35",
-          "format": null,
-          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/31650?siteToken=02fhxgcv98zq7pswjm69s8n9tc"
-        },
-        {
-          "venue_id": "cinema-21",
-          "datetime": "2026-12-06T12:45",
-          "format": "Open Captions",
-          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/31657?siteToken=02fhxgcv98zq7pswjm69s8n9tc"
-        },
-        {
-          "venue_id": "cinema-21",
-          "datetime": "2026-12-06T15:45",
-          "format": null,
-          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/31660?siteToken=02fhxgcv98zq7pswjm69s8n9tc"
-        },
-        {
-          "venue_id": "cinema-21",
-          "datetime": "2026-12-06T18:45",
-          "format": null,
-          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/31663?siteToken=02fhxgcv98zq7pswjm69s8n9tc"
-        },
-        {
-          "venue_id": "cinema-21",
-          "datetime": "2026-12-07T15:45",
-          "format": null,
-          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/31671?siteToken=02fhxgcv98zq7pswjm69s8n9tc"
-        },
-        {
-          "venue_id": "cinema-21",
-          "datetime": "2026-12-07T18:45",
-          "format": null,
-          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/31675?siteToken=02fhxgcv98zq7pswjm69s8n9tc"
+          "venue_id": "hollywood",
+          "datetime": "2026-12-08T19:30",
+          "format": "35mm",
+          "ticket_url": "https://hollywoodtheatre.org/event/36-crazy-fists-in-35mm-2026-12-08-730pm/"
         }
       ],
-      "imdb_id": "tt36415529",
+      "imdb_id": "tt0076661",
       "rt_score": null,
-      "imdb_rating": null,
+      "imdb_rating": 5,
       "metacritic_score": null,
       "match_confidence": "verified"
     },
@@ -3367,34 +4168,6 @@
       ]
     },
     {
-      "id": 80343,
-      "slug": "lady-dragon-1992",
-      "title": "Lady Dragon",
-      "year": 1992,
-      "director": "David Worth",
-      "runtime_minutes": 97,
-      "overview": "An ex-CIA agent living in Indonesia tracks the arms dealer who killed her husband. Along the way, she meets a young boy and his grandfather, who teach her in the ways of the Lady Dragon.",
-      "poster_path": "/znBk8IhKmIhrdHNiXhgJ7Aeuwhi.jpg",
-      "genres": [
-        "Action",
-        "Crime",
-        "Drama"
-      ],
-      "showtimes": [
-        {
-          "venue_id": "hollywood",
-          "datetime": "2026-12-01T19:30",
-          "format": null,
-          "ticket_url": "https://hollywoodtheatre.org/event/lady-dragon-2026-12-01-730pm/"
-        }
-      ],
-      "imdb_id": "tt0104667",
-      "rt_score": null,
-      "imdb_rating": 5.1,
-      "metacritic_score": null,
-      "match_confidence": "verified"
-    },
-    {
       "id": null,
       "slug": "drag-on-film",
       "title": "Drag on Film",
@@ -3442,33 +4215,23 @@
       "match_confidence": "fallback"
     },
     {
-      "id": 10944,
-      "slug": "in-the-cut-2003",
-      "title": "In the Cut",
-      "year": 2003,
-      "director": "Jane Campion",
-      "runtime_minutes": 119,
-      "overview": "New York City writing professor Frannie Avery has an affair with a police detective who is investigating the murder of a beautiful young woman in her neighborhood.",
-      "poster_path": "/c8Xg0yc8UQwDXooffBNLLs2BvQH.jpg",
-      "genres": [
-        "Drama",
-        "Mystery",
-        "Thriller",
-        "Romance"
-      ],
+      "id": null,
+      "slug": "why-pee-wee-s-big-adventure-matters",
+      "title": "Why Pee Wee's Big Adventure Matters",
+      "year": null,
+      "director": null,
+      "runtime_minutes": null,
+      "overview": null,
+      "poster_path": null,
+      "genres": [],
       "showtimes": [
         {
           "venue_id": "hollywood",
-          "datetime": "2026-12-01T18:30",
+          "datetime": "2026-12-08T18:30",
           "format": null,
-          "ticket_url": "https://hollywoodtheatre.org/event/in-the-cut-2026-12-01-630pm/"
+          "ticket_url": "https://hollywoodtheatre.org/event/why-pee-wees-big-adventure-matters-2026-12-08-630pm/"
         }
-      ],
-      "imdb_id": "tt0199626",
-      "rt_score": null,
-      "imdb_rating": 5.4,
-      "metacritic_score": 47,
-      "match_confidence": "verified"
+      ]
     },
     {
       "id": 173670,
@@ -3706,24 +4469,6 @@
       "showtimes": [
         {
           "venue_id": "avalon",
-          "datetime": "2026-12-01T13:45:00",
-          "format": "DCP",
-          "ticket_url": null
-        },
-        {
-          "venue_id": "avalon",
-          "datetime": "2026-12-01T16:15:00",
-          "format": "DCP",
-          "ticket_url": null
-        },
-        {
-          "venue_id": "avalon",
-          "datetime": "2026-12-01T18:45:00",
-          "format": "DCP",
-          "ticket_url": null
-        },
-        {
-          "venue_id": "avalon",
           "datetime": "2026-12-02T13:45:00",
           "format": "DCP",
           "ticket_url": null
@@ -3827,6 +4572,24 @@
         {
           "venue_id": "avalon",
           "datetime": "2026-12-06T18:45:00",
+          "format": "DCP",
+          "ticket_url": null
+        },
+        {
+          "venue_id": "avalon",
+          "datetime": "2026-12-07T13:45:00",
+          "format": "DCP",
+          "ticket_url": null
+        },
+        {
+          "venue_id": "avalon",
+          "datetime": "2026-12-07T16:15:00",
+          "format": "DCP",
+          "ticket_url": null
+        },
+        {
+          "venue_id": "avalon",
+          "datetime": "2026-12-07T18:45:00",
           "format": "DCP",
           "ticket_url": null
         }
