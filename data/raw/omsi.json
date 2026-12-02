@@ -2,7 +2,7 @@
   "venue_ids": [
     "omsi"
   ],
-  "scraped_at": "2026-12-01T20:15:37.542Z",
+  "scraped_at": "2026-12-02T02:15:33.183Z",
   "code_hash": "634a8c4b1f5b",
   "films": [
     {
@@ -16,12 +16,6 @@
       "poster_path": null,
       "genres": [],
       "showtimes": [
-        {
-          "venue_id": "omsi",
-          "datetime": "2026-12-01T20:15:00",
-          "format": null,
-          "ticket_url": "https://tickets.omsi.edu/events/01a16b3a-c214-8ad8-9039-e0c0fbce7dc4"
-        },
         {
           "venue_id": "omsi",
           "datetime": "2026-12-02T15:00:00",
@@ -39,6 +33,98 @@
           "datetime": "2026-12-03T19:00:00",
           "format": null,
           "ticket_url": "https://tickets.omsi.edu/events/01a16b3a-c214-8ad8-9039-e0c0fbce7dc4"
+        },
+        {
+          "venue_id": "omsi",
+          "datetime": "2026-12-04T17:00:00",
+          "format": null,
+          "ticket_url": "https://tickets.omsi.edu/events/01a16b3a-c214-8ad8-9039-e0c0fbce7dc4"
+        },
+        {
+          "venue_id": "omsi",
+          "datetime": "2026-12-04T20:00:00",
+          "format": null,
+          "ticket_url": "https://tickets.omsi.edu/events/01a16b3a-c214-8ad8-9039-e0c0fbce7dc4"
+        },
+        {
+          "venue_id": "omsi",
+          "datetime": "2026-12-05T16:00:00",
+          "format": null,
+          "ticket_url": "https://tickets.omsi.edu/events/01a16b3a-c214-8ad8-9039-e0c0fbce7dc4"
+        },
+        {
+          "venue_id": "omsi",
+          "datetime": "2026-12-05T19:00:00",
+          "format": null,
+          "ticket_url": "https://tickets.omsi.edu/events/01a16b3a-c214-8ad8-9039-e0c0fbce7dc4"
+        },
+        {
+          "venue_id": "omsi",
+          "datetime": "2026-12-06T15:00:00",
+          "format": null,
+          "ticket_url": "https://tickets.omsi.edu/events/01a16b3a-c214-8ad8-9039-e0c0fbce7dc4"
+        },
+        {
+          "venue_id": "omsi",
+          "datetime": "2026-12-06T18:00:00",
+          "format": null,
+          "ticket_url": "https://tickets.omsi.edu/events/01a16b3a-c214-8ad8-9039-e0c0fbce7dc4"
+        },
+        {
+          "venue_id": "omsi",
+          "datetime": "2026-12-08T15:00:00",
+          "format": null,
+          "ticket_url": "https://tickets.omsi.edu/events/01a16b3a-c214-8ad8-9039-e0c0fbce7dc4"
+        }
+      ]
+    },
+    {
+      "id": null,
+      "slug": "wildwood",
+      "title": "Wildwood",
+      "year": null,
+      "director": null,
+      "runtime_minutes": null,
+      "overview": null,
+      "poster_path": null,
+      "genres": [],
+      "showtimes": [
+        {
+          "venue_id": "omsi",
+          "datetime": "2026-12-04T14:00:00",
+          "format": null,
+          "ticket_url": "https://tickets.omsi.edu/events/01a04a32-5e8e-d57f-9203-ae603b12c27c"
+        },
+        {
+          "venue_id": "omsi",
+          "datetime": "2026-12-05T13:00:00",
+          "format": null,
+          "ticket_url": "https://tickets.omsi.edu/events/01a04a32-5e8e-d57f-9203-ae603b12c27c"
+        },
+        {
+          "venue_id": "omsi",
+          "datetime": "2026-12-06T12:00:00",
+          "format": null,
+          "ticket_url": "https://tickets.omsi.edu/events/01a04a32-5e8e-d57f-9203-ae603b12c27c"
+        }
+      ]
+    },
+    {
+      "id": null,
+      "slug": "reel-science-snail-hunters",
+      "title": "Reel Science: Snail Hunters",
+      "year": null,
+      "director": null,
+      "runtime_minutes": null,
+      "overview": null,
+      "poster_path": null,
+      "genres": [],
+      "showtimes": [
+        {
+          "venue_id": "omsi",
+          "datetime": "2026-12-08T18:30:00",
+          "format": null,
+          "ticket_url": "https://tickets.omsi.edu/events/01a1460e-8864-9d6c-8760-5c3cc4062efc"
         }
       ]
     },
@@ -53,24 +139,6 @@
       "poster_path": null,
       "genres": [],
       "showtimes": [
-        {
-          "venue_id": "omsi",
-          "datetime": "2026-12-01T13:00:00",
-          "format": null,
-          "ticket_url": "https://tickets.omsi.edu/events/019e4239-a7c0-1590-2d4f-a3686e412dc4"
-        },
-        {
-          "venue_id": "omsi",
-          "datetime": "2026-12-01T15:00:00",
-          "format": null,
-          "ticket_url": "https://tickets.omsi.edu/events/019e4239-a7c0-1590-2d4f-a3686e412dc4"
-        },
-        {
-          "venue_id": "omsi",
-          "datetime": "2026-12-01T17:00:00",
-          "format": null,
-          "ticket_url": "https://tickets.omsi.edu/events/019e4239-a7c0-1590-2d4f-a3686e412dc4"
-        },
         {
           "venue_id": "omsi",
           "datetime": "2026-12-02T11:00:00",
@@ -124,98 +192,18 @@
           "datetime": "2026-12-06T11:00:00",
           "format": null,
           "ticket_url": "https://tickets.omsi.edu/events/019e4239-a7c0-1590-2d4f-a3686e412dc4"
-        }
-      ]
-    },
-    {
-      "id": null,
-      "slug": "shark-kingdom",
-      "title": "Shark Kingdom",
-      "year": null,
-      "director": null,
-      "runtime_minutes": null,
-      "overview": null,
-      "poster_path": null,
-      "genres": [],
-      "showtimes": [
-        {
-          "venue_id": "omsi",
-          "datetime": "2026-12-01T16:00:00",
-          "format": null,
-          "ticket_url": "https://tickets.omsi.edu/events/019987c5-cb0c-bec3-97a1-13641c5b3233"
         },
         {
           "venue_id": "omsi",
-          "datetime": "2026-12-02T12:00:00",
+          "datetime": "2026-12-08T11:00:00",
           "format": null,
-          "ticket_url": "https://tickets.omsi.edu/events/019987c5-cb0c-bec3-97a1-13641c5b3233"
+          "ticket_url": "https://tickets.omsi.edu/events/019e4239-a7c0-1590-2d4f-a3686e412dc4"
         },
         {
           "venue_id": "omsi",
-          "datetime": "2026-12-03T12:00:00",
+          "datetime": "2026-12-08T13:00:00",
           "format": null,
-          "ticket_url": "https://tickets.omsi.edu/events/019987c5-cb0c-bec3-97a1-13641c5b3233"
-        },
-        {
-          "venue_id": "omsi",
-          "datetime": "2026-12-04T12:00:00",
-          "format": null,
-          "ticket_url": "https://tickets.omsi.edu/events/019987c5-cb0c-bec3-97a1-13641c5b3233"
-        },
-        {
-          "venue_id": "omsi",
-          "datetime": "2026-12-05T12:00:00",
-          "format": null,
-          "ticket_url": "https://tickets.omsi.edu/events/019987c5-cb0c-bec3-97a1-13641c5b3233"
-        }
-      ]
-    },
-    {
-      "id": null,
-      "slug": "space-the-new-frontier",
-      "title": "Space: The New Frontier",
-      "year": null,
-      "director": null,
-      "runtime_minutes": null,
-      "overview": null,
-      "poster_path": null,
-      "genres": [],
-      "showtimes": [
-        {
-          "venue_id": "omsi",
-          "datetime": "2026-12-01T12:30:00",
-          "format": null,
-          "ticket_url": "https://tickets.omsi.edu/events/019783f8-5c3e-818c-8db2-9b1c0d1feaaa"
-        },
-        {
-          "venue_id": "omsi",
-          "datetime": "2026-12-01T16:30:00",
-          "format": null,
-          "ticket_url": "https://tickets.omsi.edu/events/019783f8-5c3e-818c-8db2-9b1c0d1feaaa"
-        },
-        {
-          "venue_id": "omsi",
-          "datetime": "2026-12-02T12:30:00",
-          "format": null,
-          "ticket_url": "https://tickets.omsi.edu/events/019783f8-5c3e-818c-8db2-9b1c0d1feaaa"
-        },
-        {
-          "venue_id": "omsi",
-          "datetime": "2026-12-03T12:30:00",
-          "format": null,
-          "ticket_url": "https://tickets.omsi.edu/events/019783f8-5c3e-818c-8db2-9b1c0d1feaaa"
-        },
-        {
-          "venue_id": "omsi",
-          "datetime": "2026-12-04T12:30:00",
-          "format": null,
-          "ticket_url": "https://tickets.omsi.edu/events/019783f8-5c3e-818c-8db2-9b1c0d1feaaa"
-        },
-        {
-          "venue_id": "omsi",
-          "datetime": "2026-12-05T12:30:00",
-          "format": null,
-          "ticket_url": "https://tickets.omsi.edu/events/019783f8-5c3e-818c-8db2-9b1c0d1feaaa"
+          "ticket_url": "https://tickets.omsi.edu/events/019e4239-a7c0-1590-2d4f-a3686e412dc4"
         }
       ]
     },
@@ -232,12 +220,6 @@
       "showtimes": [
         {
           "venue_id": "omsi",
-          "datetime": "2026-12-01T14:00:00",
-          "format": null,
-          "ticket_url": "https://tickets.omsi.edu/events/0198619f-8f24-533c-aabc-fc55e1a1e16e"
-        },
-        {
-          "venue_id": "omsi",
           "datetime": "2026-12-02T14:00:00",
           "format": null,
           "ticket_url": "https://tickets.omsi.edu/events/0198619f-8f24-533c-aabc-fc55e1a1e16e"
@@ -247,13 +229,19 @@
           "datetime": "2026-12-03T14:00:00",
           "format": null,
           "ticket_url": "https://tickets.omsi.edu/events/0198619f-8f24-533c-aabc-fc55e1a1e16e"
+        },
+        {
+          "venue_id": "omsi",
+          "datetime": "2026-12-08T14:00:00",
+          "format": null,
+          "ticket_url": "https://tickets.omsi.edu/events/0198619f-8f24-533c-aabc-fc55e1a1e16e"
         }
       ]
     },
     {
       "id": null,
-      "slug": "t-rex",
-      "title": "T. REX",
+      "slug": "member-museum-admission",
+      "title": "Member - Museum Admission",
       "year": null,
       "director": null,
       "runtime_minutes": null,
@@ -263,21 +251,39 @@
       "showtimes": [
         {
           "venue_id": "omsi",
-          "datetime": "2026-12-01T14:30:00",
+          "datetime": "2026-12-02T09:30:00",
           "format": null,
-          "ticket_url": "https://tickets.omsi.edu/events/018fd064-dd58-14dc-ed5c-dd617dc15720"
+          "ticket_url": "https://tickets.omsi.edu/events/01a15617-b06a-0352-9da6-721a0fdfc6fe"
         },
         {
           "venue_id": "omsi",
-          "datetime": "2026-12-02T14:30:00",
+          "datetime": "2026-12-03T09:30:00",
           "format": null,
-          "ticket_url": "https://tickets.omsi.edu/events/018fd064-dd58-14dc-ed5c-dd617dc15720"
+          "ticket_url": "https://tickets.omsi.edu/events/01a15617-b06a-0352-9da6-721a0fdfc6fe"
         },
         {
           "venue_id": "omsi",
-          "datetime": "2026-12-03T14:30:00",
+          "datetime": "2026-12-04T09:30:00",
           "format": null,
-          "ticket_url": "https://tickets.omsi.edu/events/018fd064-dd58-14dc-ed5c-dd617dc15720"
+          "ticket_url": "https://tickets.omsi.edu/events/01a15617-b06a-0352-9da6-721a0fdfc6fe"
+        },
+        {
+          "venue_id": "omsi",
+          "datetime": "2026-12-05T09:30:00",
+          "format": null,
+          "ticket_url": "https://tickets.omsi.edu/events/01a15617-b06a-0352-9da6-721a0fdfc6fe"
+        },
+        {
+          "venue_id": "omsi",
+          "datetime": "2026-12-06T09:30:00",
+          "format": null,
+          "ticket_url": "https://tickets.omsi.edu/events/01a15617-b06a-0352-9da6-721a0fdfc6fe"
+        },
+        {
+          "venue_id": "omsi",
+          "datetime": "2026-12-08T09:30:00",
+          "format": null,
+          "ticket_url": "https://tickets.omsi.edu/events/01a15617-b06a-0352-9da6-721a0fdfc6fe"
         }
       ]
     }
