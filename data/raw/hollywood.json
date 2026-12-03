@@ -2,7 +2,7 @@
   "venue_ids": [
     "hollywood"
   ],
-  "scraped_at": "2026-12-02T20:15:23.268Z",
+  "scraped_at": "2026-12-03T02:15:18.567Z",
   "code_hash": "634a8c4b1f5b",
   "films": [
     {
@@ -133,25 +133,6 @@
     },
     {
       "id": null,
-      "slug": "drag-on-film",
-      "title": "Drag on Film",
-      "year": null,
-      "director": null,
-      "runtime_minutes": null,
-      "overview": null,
-      "poster_path": null,
-      "genres": [],
-      "showtimes": [
-        {
-          "venue_id": "hollywood",
-          "datetime": "2026-12-02T18:30",
-          "format": null,
-          "ticket_url": "https://hollywoodtheatre.org/event/drag-on-film-2026-12-02-630pm/"
-        }
-      ]
-    },
-    {
-      "id": null,
       "slug": "hail-the-conquering-hero-substantial-silliness-from-preston-sturges",
       "title": "Hail the Conquering Hero: Substantial Silliness from Preston Sturges",
       "year": null,
@@ -190,8 +171,8 @@
     },
     {
       "id": null,
-      "slug": "paper-tiger",
-      "title": "Paper Tiger",
+      "slug": "my-brother-s-wedding",
+      "title": "My Brother's Wedding",
       "year": null,
       "director": null,
       "runtime_minutes": null,
@@ -201,16 +182,23 @@
       "showtimes": [
         {
           "venue_id": "hollywood",
-          "datetime": "2026-12-02T19:00",
+          "datetime": "2026-12-09T19:30",
           "format": null,
-          "ticket_url": "https://hollywoodtheatre.org/event/paper-tiger-2026-12-02-700pm/"
-        },
-        {
-          "venue_id": "hollywood",
-          "datetime": "2026-12-02T21:35",
-          "format": null,
-          "ticket_url": "https://hollywoodtheatre.org/event/paper-tiger-2026-12-02-935pm/"
-        },
+          "ticket_url": "https://hollywoodtheatre.org/event/my-brothers-wedding-2026-12-09-730pm/"
+        }
+      ]
+    },
+    {
+      "id": null,
+      "slug": "paper-tiger",
+      "title": "Paper Tiger",
+      "year": null,
+      "director": null,
+      "runtime_minutes": null,
+      "overview": null,
+      "poster_path": null,
+      "genres": [],
+      "showtimes": [
         {
           "venue_id": "hollywood",
           "datetime": "2026-12-03T19:00",
@@ -307,6 +295,18 @@
           "datetime": "2026-12-08T20:45",
           "format": null,
           "ticket_url": "https://hollywoodtheatre.org/event/ray-gunn-2026-12-08-845pm/"
+        },
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-09T18:00",
+          "format": null,
+          "ticket_url": "https://hollywoodtheatre.org/event/ray-gunn-2026-12-09-600pm/"
+        },
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-09T20:45",
+          "format": null,
+          "ticket_url": "https://hollywoodtheatre.org/event/ray-gunn-2026-12-09-845pm/"
         }
       ]
     },
@@ -350,25 +350,6 @@
     },
     {
       "id": null,
-      "slug": "warlock-the-armageddon",
-      "title": "Warlock: The Armageddon",
-      "year": null,
-      "director": null,
-      "runtime_minutes": null,
-      "overview": null,
-      "poster_path": null,
-      "genres": [],
-      "showtimes": [
-        {
-          "venue_id": "hollywood",
-          "datetime": "2026-12-02T19:30",
-          "format": null,
-          "ticket_url": "https://hollywoodtheatre.org/event/warlock-the-armageddon-2026-12-02-730pm/"
-        }
-      ]
-    },
-    {
-      "id": null,
       "slug": "wild-horse-nine",
       "title": "Wild Horse Nine",
       "year": null,
@@ -378,18 +359,6 @@
       "poster_path": null,
       "genres": [],
       "showtimes": [
-        {
-          "venue_id": "hollywood",
-          "datetime": "2026-12-02T18:30",
-          "format": null,
-          "ticket_url": "https://hollywoodtheatre.org/event/wild-horse-nine-2026-12-02-630pm/"
-        },
-        {
-          "venue_id": "hollywood",
-          "datetime": "2026-12-02T21:15",
-          "format": null,
-          "ticket_url": "https://hollywoodtheatre.org/event/wild-horse-nine-2026-12-02-915pm/"
-        },
         {
           "venue_id": "hollywood",
           "datetime": "2026-12-03T18:30",
@@ -443,6 +412,12 @@
           "datetime": "2026-12-08T19:00",
           "format": null,
           "ticket_url": "https://hollywoodtheatre.org/event/wild-horse-nine-2026-12-08-700pm/"
+        },
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-09T19:00",
+          "format": "Open Captions",
+          "ticket_url": "https://hollywoodtheatre.org/event/wild-horse-nine-with-open-captions-2026-12-09-700pm/"
         }
       ]
     }
