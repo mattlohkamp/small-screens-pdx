@@ -2,7 +2,7 @@
   "venue_ids": [
     "hollywood"
   ],
-  "scraped_at": "2026-12-03T20:15:19.512Z",
+  "scraped_at": "2026-12-04T02:15:25.299Z",
   "code_hash": "634a8c4b1f5b",
   "films": [
     {
@@ -89,6 +89,25 @@
     },
     {
       "id": null,
+      "slug": "die-hard",
+      "title": "Die Hard",
+      "year": null,
+      "director": null,
+      "runtime_minutes": null,
+      "overview": null,
+      "poster_path": null,
+      "genres": [],
+      "showtimes": [
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-10T19:00",
+          "format": "35mm",
+          "ticket_url": "https://hollywoodtheatre.org/event/die-hard-in-35mm-2026-12-10-700pm/"
+        }
+      ]
+    },
+    {
+      "id": null,
       "slug": "gkids-presents-love-pop",
       "title": "GKIDS Presents – LOVE & POP",
       "year": null,
@@ -133,8 +152,8 @@
     },
     {
       "id": null,
-      "slug": "hail-the-conquering-hero-substantial-silliness-from-preston-sturges",
-      "title": "Hail the Conquering Hero: Substantial Silliness from Preston Sturges",
+      "slug": "kiyoshi-kurosawa-s-off-kilter-cinema",
+      "title": "Kiyoshi Kurosawa's Off-Kilter Cinema",
       "year": null,
       "director": null,
       "runtime_minutes": null,
@@ -144,9 +163,9 @@
       "showtimes": [
         {
           "venue_id": "hollywood",
-          "datetime": "2026-12-03T18:30",
+          "datetime": "2026-12-10T18:30",
           "format": null,
-          "ticket_url": "https://hollywoodtheatre.org/event/hail-the-conquering-hero-substantial-silliness-from-preston-sturges-2026-12-03-630pm/"
+          "ticket_url": "https://hollywoodtheatre.org/event/kiyoshi-kurosawas-off-kilter-cinema-2026-12-10-630pm/"
         }
       ]
     },
@@ -190,8 +209,8 @@
     },
     {
       "id": null,
-      "slug": "paper-tiger",
-      "title": "Paper Tiger",
+      "slug": "paris-was-a-woman-with-andrea-weiss-book-signing",
+      "title": "PARIS WAS A WOMAN with Andrea Weiss + Book Signing",
       "year": null,
       "director": null,
       "runtime_minutes": null,
@@ -201,15 +220,9 @@
       "showtimes": [
         {
           "venue_id": "hollywood",
-          "datetime": "2026-12-03T19:00",
+          "datetime": "2026-12-10T19:30",
           "format": null,
-          "ticket_url": "https://hollywoodtheatre.org/event/paper-tiger-2026-12-03-700pm/"
-        },
-        {
-          "venue_id": "hollywood",
-          "datetime": "2026-12-03T21:35",
-          "format": null,
-          "ticket_url": "https://hollywoodtheatre.org/event/paper-tiger-2026-12-03-935pm/"
+          "ticket_url": "https://hollywoodtheatre.org/event/paris-was-a-woman-with-andrea-weiss-book-signing-2026-12-10-730pm/"
         }
       ]
     },
@@ -307,6 +320,12 @@
           "datetime": "2026-12-09T20:45",
           "format": null,
           "ticket_url": "https://hollywoodtheatre.org/event/ray-gunn-2026-12-09-845pm/"
+        },
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-10T18:00",
+          "format": null,
+          "ticket_url": "https://hollywoodtheatre.org/event/ray-gunn-2026-12-10-600pm/"
         }
       ]
     },
@@ -331,25 +350,6 @@
     },
     {
       "id": null,
-      "slug": "the-fountain",
-      "title": "The Fountain",
-      "year": null,
-      "director": null,
-      "runtime_minutes": null,
-      "overview": null,
-      "poster_path": null,
-      "genres": [],
-      "showtimes": [
-        {
-          "venue_id": "hollywood",
-          "datetime": "2026-12-03T19:30",
-          "format": "35mm",
-          "ticket_url": "https://hollywoodtheatre.org/event/the-fountain-in-35mm-2026-12-03-730pm/"
-        }
-      ]
-    },
-    {
-      "id": null,
       "slug": "wild-horse-nine",
       "title": "Wild Horse Nine",
       "year": null,
@@ -359,18 +359,6 @@
       "poster_path": null,
       "genres": [],
       "showtimes": [
-        {
-          "venue_id": "hollywood",
-          "datetime": "2026-12-03T18:30",
-          "format": null,
-          "ticket_url": "https://hollywoodtheatre.org/event/wild-horse-nine-2026-12-03-630pm/"
-        },
-        {
-          "venue_id": "hollywood",
-          "datetime": "2026-12-03T21:15",
-          "format": null,
-          "ticket_url": "https://hollywoodtheatre.org/event/wild-horse-nine-2026-12-03-915pm/"
-        },
         {
           "venue_id": "hollywood",
           "datetime": "2026-12-04T19:00",
