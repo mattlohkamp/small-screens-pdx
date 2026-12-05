@@ -2,7 +2,7 @@
   "venue_ids": [
     "hollywood"
   ],
-  "scraped_at": "2026-12-04T20:15:17.748Z",
+  "scraped_at": "2026-12-05T02:15:17.980Z",
   "code_hash": "634a8c4b1f5b",
   "films": [
     {
@@ -133,25 +133,6 @@
     },
     {
       "id": null,
-      "slug": "gremlins",
-      "title": "Gremlins",
-      "year": null,
-      "director": null,
-      "runtime_minutes": null,
-      "overview": null,
-      "poster_path": null,
-      "genres": [],
-      "showtimes": [
-        {
-          "venue_id": "hollywood",
-          "datetime": "2026-12-04T19:30",
-          "format": null,
-          "ticket_url": "https://hollywoodtheatre.org/event/gremlins-2026-12-04-730pm/"
-        }
-      ]
-    },
-    {
-      "id": null,
       "slug": "kiyoshi-kurosawa-s-off-kilter-cinema",
       "title": "Kiyoshi Kurosawa's Off-Kilter Cinema",
       "year": null,
@@ -239,18 +220,6 @@
       "showtimes": [
         {
           "venue_id": "hollywood",
-          "datetime": "2026-12-04T18:00",
-          "format": null,
-          "ticket_url": "https://hollywoodtheatre.org/event/ray-gunn-2026-12-04-600pm/"
-        },
-        {
-          "venue_id": "hollywood",
-          "datetime": "2026-12-04T20:45",
-          "format": null,
-          "ticket_url": "https://hollywoodtheatre.org/event/ray-gunn-2026-12-04-845pm/"
-        },
-        {
-          "venue_id": "hollywood",
           "datetime": "2026-12-05T14:30",
           "format": null,
           "ticket_url": "https://hollywoodtheatre.org/event/ray-gunn-2026-12-05-230pm/"
@@ -326,6 +295,12 @@
           "datetime": "2026-12-10T18:00",
           "format": null,
           "ticket_url": "https://hollywoodtheatre.org/event/ray-gunn-2026-12-10-600pm/"
+        },
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-11T15:30",
+          "format": null,
+          "ticket_url": "https://hollywoodtheatre.org/event/ray-gunn-2026-12-11-330pm/"
         }
       ]
     },
@@ -350,8 +325,8 @@
     },
     {
       "id": null,
-      "slug": "wild-horse-nine",
-      "title": "Wild Horse Nine",
+      "slug": "the-man-in-the-white-suit",
+      "title": "The Man In The White Suit",
       "year": null,
       "director": null,
       "runtime_minutes": null,
@@ -361,10 +336,23 @@
       "showtimes": [
         {
           "venue_id": "hollywood",
-          "datetime": "2026-12-04T19:00",
+          "datetime": "2026-12-11T19:30",
           "format": null,
-          "ticket_url": "https://hollywoodtheatre.org/event/wild-horse-nine-2026-12-04-700pm/"
-        },
+          "ticket_url": "https://hollywoodtheatre.org/event/the-man-in-the-white-suit-2026-12-11-730pm/"
+        }
+      ]
+    },
+    {
+      "id": null,
+      "slug": "wild-horse-nine",
+      "title": "Wild Horse Nine",
+      "year": null,
+      "director": null,
+      "runtime_minutes": null,
+      "overview": null,
+      "poster_path": null,
+      "genres": [],
+      "showtimes": [
         {
           "venue_id": "hollywood",
           "datetime": "2026-12-05T15:00",
@@ -406,6 +394,56 @@
           "datetime": "2026-12-09T19:00",
           "format": "Open Captions",
           "ticket_url": "https://hollywoodtheatre.org/event/wild-horse-nine-with-open-captions-2026-12-09-700pm/"
+        }
+      ]
+    },
+    {
+      "id": null,
+      "slug": "the-further-mis-adventures-of-cliff-booth",
+      "title": "The Further Mis-adventures Of Cliff Booth",
+      "year": null,
+      "director": null,
+      "runtime_minutes": null,
+      "overview": null,
+      "poster_path": null,
+      "genres": [],
+      "showtimes": [
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-11T14:00",
+          "format": "35mm",
+          "ticket_url": "https://hollywoodtheatre.org/event/the-further-mis-adventures-of-cliff-booth-in-35mm-2026-12-11-200pm/"
+        },
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-11T18:00",
+          "format": "35mm",
+          "ticket_url": "https://hollywoodtheatre.org/event/the-further-mis-adventures-of-cliff-booth-in-35mm-2026-12-11-600pm/"
+        },
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-11T21:30",
+          "format": "35mm",
+          "ticket_url": "https://hollywoodtheatre.org/event/the-further-mis-adventures-of-cliff-booth-in-35mm-2026-12-11-930pm/"
+        }
+      ]
+    },
+    {
+      "id": null,
+      "slug": "the-further-mis-adventures-of-cliff-booth-digital",
+      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH (Digital)",
+      "year": null,
+      "director": null,
+      "runtime_minutes": null,
+      "overview": null,
+      "poster_path": null,
+      "genres": [],
+      "showtimes": [
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-11T15:00",
+          "format": null,
+          "ticket_url": "https://hollywoodtheatre.org/event/the-further-mis-adventures-of-cliff-booth-digital-2026-12-11-300pm/"
         }
       ]
     }
