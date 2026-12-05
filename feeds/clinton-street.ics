@@ -10,20 +10,6 @@ X-WR-TIMEZONE:America/Los_Angeles
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:clinton-street-20261204T190000-dungeon-battle-karaoke@small-screens-pdx
-DTSTAMP:20261128T105149Z
-DTSTART:20261205T030000Z
-DTEND:20261205T050000Z
-SUMMARY:Dungeon Battle Karaoke
-LOCATION:Clinton Street Theater\, 2522 SE Clinton St\, Portland OR
-GEO:45.5058;-122.6482
-DESCRIPTION:Tickets: https://www.eventbrite.com/e/dungeon-battle-karaoke-ti
- ckets-2003554735147?aff=oddtdtcreator\n\nMore showtimes: https://mattlohka
- mp.github.io/small-screens-pdx/
-URL:https://www.eventbrite.com/e/dungeon-battle-karaoke-tickets-20035547351
- 47?aff=oddtdtcreator
-END:VEVENT
-BEGIN:VEVENT
 UID:clinton-street-20261205T150000-the-nerd-reich-with-gil-dur-n@small-scre
  ens-pdx
 DTSTAMP:20261129T105828Z
@@ -154,5 +140,20 @@ DESCRIPTION:Tickets: https://www.eventbrite.com/e/the-best-stand-up-comedy-
  amp.github.io/small-screens-pdx/
 URL:https://www.eventbrite.com/e/the-best-stand-up-comedy-show-in-portland-
  tickets-1984909629133
+END:VEVENT
+BEGIN:VEVENT
+UID:clinton-street-20261211T200000-cult-of-star-wars-holiday-drag-burlesque
+ -show@small-screens-pdx
+DTSTAMP:20261205T104442Z
+DTSTART:20261212T040000Z
+DTEND:20261212T060000Z
+SUMMARY:Cult of! Star Wars Holiday Drag & Burlesque Show
+LOCATION:Clinton Street Theater\, 2522 SE Clinton St\, Portland OR
+GEO:45.5058;-122.6482
+DESCRIPTION:Tickets: https://cultofproductions.ticketpill.com/cult-of-star-
+ wars-holiday-drag-burlesque-show\n\nMore showtimes: https://mattlohkamp.gi
+ thub.io/small-screens-pdx/
+URL:https://cultofproductions.ticketpill.com/cult-of-star-wars-holiday-drag
+ -burlesque-show
 END:VEVENT
 END:VCALENDAR

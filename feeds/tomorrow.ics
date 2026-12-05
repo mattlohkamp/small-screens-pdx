@@ -10,30 +10,15 @@ X-WR-TIMEZONE:America/Los_Angeles
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:tomorrow-20261204T1900-rent-2005@small-screens-pdx
-DTSTAMP:20261128T105149Z
-DTSTART:20261205T030000Z
-DTEND:20261205T051500Z
-SUMMARY:RENT (2005)
-LOCATION:Tomorrow Theater\, 1219 SW Park Ave\, Portland OR
-GEO:45.5158;-122.6831
-DESCRIPTION:Dir. Chris Columbus · 135 min\n\nIn New York City's gritty Eas
- t Village\, a group of bohemians strive for success and acceptance while e
- nduring the obstacles of poverty\, illness and the AIDS epidemic.\n\nTicke
- ts: https://tomorrowtheater.org/showtimes/rent-movie-bingo-12-4-26-700-pm/
- \n\nMore showtimes: https://mattlohkamp.github.io/small-screens-pdx/
-URL:https://tomorrowtheater.org/showtimes/rent-movie-bingo-12-4-26-700-pm/
-END:VEVENT
-BEGIN:VEVENT
 UID:tomorrow-20261205T1500-the-muppet-christmas-carol-1992@small-screens-pd
  x
 DTSTAMP:20261129T105828Z
 DTSTART:20261205T230000Z
-DTEND:20261206T002900Z
+DTEND:20261206T002600Z
 SUMMARY:The Muppet Christmas Carol (1992)
 LOCATION:Tomorrow Theater\, 1219 SW Park Ave\, Portland OR
 GEO:45.5158;-122.6831
-DESCRIPTION:Dir. Brian Henson · 89 min\n\n'Tis the season for love\, laugh
+DESCRIPTION:Dir. Brian Henson · 86 min\n\n'Tis the season for love\, laugh
  ter\, and one of the most cherished stories of all time! Join Kermit the F
  rog\, Miss Piggy\, and all the hilarious Muppets in this merry\, magical v
  ersion of Charles Dickens' classic tale of Ebenezer Scrooge\, miser extrao
@@ -126,5 +111,19 @@ DESCRIPTION:Dir. Brydie O'Connor · 102 min\n\nAn archive-driven exploratio
  /mattlohkamp.github.io/small-screens-pdx/
 URL:https://tomorrowtheater.org/showtimes/barbara-forever-x-lesbian-cinema-
  club-12-10-26-700-pm/
+END:VEVENT
+BEGIN:VEVENT
+UID:tomorrow-20261211T1900-rough-crowd@small-screens-pdx
+DTSTAMP:20261205T104442Z
+DTSTART:20261212T030000Z
+DTEND:20261212T043000Z
+SUMMARY:Rough Crowd
+LOCATION:Tomorrow Theater\, 1219 SW Park Ave\, Portland OR
+GEO:45.5158;-122.6831
+DESCRIPTION:90 min\n\nTickets: https://tomorrowtheater.org/showtimes/rough-
+ crowd-w-mary-houlihan-12-11-26-700-pm/\n\nMore showtimes: https://mattlohk
+ amp.github.io/small-screens-pdx/
+URL:https://tomorrowtheater.org/showtimes/rough-crowd-w-mary-houlihan-12-11
+ -26-700-pm/
 END:VEVENT
 END:VCALENDAR
