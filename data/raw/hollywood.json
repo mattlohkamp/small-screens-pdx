@@ -2,7 +2,7 @@
   "venue_ids": [
     "hollywood"
   ],
-  "scraped_at": "2026-12-05T20:15:17.740Z",
+  "scraped_at": "2026-12-06T02:15:16.719Z",
   "code_hash": "634a8c4b1f5b",
   "films": [
     {
@@ -56,34 +56,9 @@
       "showtimes": [
         {
           "venue_id": "hollywood",
-          "datetime": "2026-12-05T15:30",
-          "format": "35mm",
-          "ticket_url": "https://hollywoodtheatre.org/event/arsenic-and-old-lace-in-35mm-2026-12-05-330pm/"
-        },
-        {
-          "venue_id": "hollywood",
           "datetime": "2026-12-06T15:30",
           "format": "35mm",
           "ticket_url": "https://hollywoodtheatre.org/event/arsenic-and-old-lace-in-35mm-2026-12-06-330pm/"
-        }
-      ]
-    },
-    {
-      "id": null,
-      "slug": "bridget-jones-s-diary",
-      "title": "Bridget Jones's Diary",
-      "year": null,
-      "director": null,
-      "runtime_minutes": null,
-      "overview": null,
-      "poster_path": null,
-      "genres": [],
-      "showtimes": [
-        {
-          "venue_id": "hollywood",
-          "datetime": "2026-12-05T19:00",
-          "format": null,
-          "ticket_url": "https://hollywoodtheatre.org/event/bridget-joness-diary-2026-12-05-700pm/"
         }
       ]
     },
@@ -220,24 +195,6 @@
       "showtimes": [
         {
           "venue_id": "hollywood",
-          "datetime": "2026-12-05T14:30",
-          "format": null,
-          "ticket_url": "https://hollywoodtheatre.org/event/ray-gunn-2026-12-05-230pm/"
-        },
-        {
-          "venue_id": "hollywood",
-          "datetime": "2026-12-05T18:00",
-          "format": null,
-          "ticket_url": "https://hollywoodtheatre.org/event/ray-gunn-2026-12-05-600pm/"
-        },
-        {
-          "venue_id": "hollywood",
-          "datetime": "2026-12-05T20:45",
-          "format": null,
-          "ticket_url": "https://hollywoodtheatre.org/event/ray-gunn-2026-12-05-845pm/"
-        },
-        {
-          "venue_id": "hollywood",
           "datetime": "2026-12-06T14:30",
           "format": null,
           "ticket_url": "https://hollywoodtheatre.org/event/ray-gunn-2026-12-06-230pm/"
@@ -301,6 +258,12 @@
           "datetime": "2026-12-11T15:30",
           "format": null,
           "ticket_url": "https://hollywoodtheatre.org/event/ray-gunn-2026-12-11-330pm/"
+        },
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-12T15:30",
+          "format": null,
+          "ticket_url": "https://hollywoodtheatre.org/event/ray-gunn-2026-12-12-330pm/"
         }
       ]
     },
@@ -344,8 +307,8 @@
     },
     {
       "id": null,
-      "slug": "wild-horse-nine",
-      "title": "Wild Horse Nine",
+      "slug": "wallace-gromit-the-classic-shorts",
+      "title": "Wallace & Gromit: The Classic Shorts",
       "year": null,
       "director": null,
       "runtime_minutes": null,
@@ -355,16 +318,23 @@
       "showtimes": [
         {
           "venue_id": "hollywood",
-          "datetime": "2026-12-05T15:00",
+          "datetime": "2026-12-12T15:00",
           "format": null,
-          "ticket_url": "https://hollywoodtheatre.org/event/wild-horse-nine-2026-12-05-300pm/"
-        },
-        {
-          "venue_id": "hollywood",
-          "datetime": "2026-12-05T19:30",
-          "format": null,
-          "ticket_url": "https://hollywoodtheatre.org/event/wild-horse-nine-2026-12-05-730pm/"
-        },
+          "ticket_url": "https://hollywoodtheatre.org/event/wallace-gromit-the-classic-shorts-2026-12-12-300pm/"
+        }
+      ]
+    },
+    {
+      "id": null,
+      "slug": "wild-horse-nine",
+      "title": "Wild Horse Nine",
+      "year": null,
+      "director": null,
+      "runtime_minutes": null,
+      "overview": null,
+      "poster_path": null,
+      "genres": [],
+      "showtimes": [
         {
           "venue_id": "hollywood",
           "datetime": "2026-12-06T15:00",
@@ -399,6 +369,25 @@
     },
     {
       "id": null,
+      "slug": "end-of-the-century-the-story-of-the-ramones",
+      "title": "End Of The Century: The Story Of The Ramones",
+      "year": null,
+      "director": null,
+      "runtime_minutes": null,
+      "overview": null,
+      "poster_path": null,
+      "genres": [],
+      "showtimes": [
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-12T19:30",
+          "format": null,
+          "ticket_url": "https://hollywoodtheatre.org/event/end-of-the-century-the-story-of-the-ramones-2026-12-12-730pm/"
+        }
+      ]
+    },
+    {
+      "id": null,
       "slug": "the-further-mis-adventures-of-cliff-booth",
       "title": "The Further Mis-adventures Of Cliff Booth",
       "year": null,
@@ -425,6 +414,24 @@
           "datetime": "2026-12-11T21:30",
           "format": "35mm",
           "ticket_url": "https://hollywoodtheatre.org/event/the-further-mis-adventures-of-cliff-booth-in-35mm-2026-12-11-930pm/"
+        },
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-12T14:00",
+          "format": "35mm",
+          "ticket_url": "https://hollywoodtheatre.org/event/the-further-mis-adventures-of-cliff-booth-in-35mm-2026-12-12-200pm/"
+        },
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-12T18:00",
+          "format": "35mm",
+          "ticket_url": "https://hollywoodtheatre.org/event/the-further-mis-adventures-of-cliff-booth-in-35mm-2026-12-12-600pm/"
+        },
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-12T21:30",
+          "format": "35mm",
+          "ticket_url": "https://hollywoodtheatre.org/event/the-further-mis-adventures-of-cliff-booth-in-35mm-2026-12-12-930pm/"
         }
       ]
     },
