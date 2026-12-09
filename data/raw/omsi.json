@@ -2,8 +2,8 @@
   "venue_ids": [
     "omsi"
   ],
-  "scraped_at": "2026-12-09T12:15:33.642Z",
-  "code_hash": "634a8c4b1f5b",
+  "scraped_at": "2026-12-09T20:15:26.943Z",
+  "code_hash": "2ddaaed9e9d2",
   "films": [
     {
       "id": null,
@@ -86,12 +86,6 @@
       "showtimes": [
         {
           "venue_id": "omsi",
-          "datetime": "2026-12-09T11:00:00",
-          "format": null,
-          "ticket_url": "https://tickets.omsi.edu/events/019e4239-a7c0-1590-2d4f-a3686e412dc4"
-        },
-        {
-          "venue_id": "omsi",
           "datetime": "2026-12-10T13:00:00",
           "format": null,
           "ticket_url": "https://tickets.omsi.edu/events/019e4239-a7c0-1590-2d4f-a3686e412dc4"
@@ -148,6 +142,62 @@
     },
     {
       "id": null,
+      "slug": "shark-kingdom",
+      "title": "Shark Kingdom",
+      "year": null,
+      "director": null,
+      "runtime_minutes": null,
+      "overview": null,
+      "poster_path": null,
+      "genres": [],
+      "showtimes": [
+        {
+          "venue_id": "omsi",
+          "datetime": "2026-12-11T12:00:00",
+          "format": null,
+          "ticket_url": "https://tickets.omsi.edu/events/019987c5-cb0c-bec3-97a1-13641c5b3233"
+        },
+        {
+          "venue_id": "omsi",
+          "datetime": "2026-12-12T10:00:00",
+          "format": null,
+          "ticket_url": "https://tickets.omsi.edu/events/019987c5-cb0c-bec3-97a1-13641c5b3233"
+        }
+      ]
+    },
+    {
+      "id": null,
+      "slug": "space-the-new-frontier",
+      "title": "Space: The New Frontier",
+      "year": null,
+      "director": null,
+      "runtime_minutes": null,
+      "overview": null,
+      "poster_path": null,
+      "genres": [],
+      "showtimes": [
+        {
+          "venue_id": "omsi",
+          "datetime": "2026-12-09T12:30:00",
+          "format": null,
+          "ticket_url": "https://tickets.omsi.edu/events/019783f8-5c3e-818c-8db2-9b1c0d1feaaa"
+        },
+        {
+          "venue_id": "omsi",
+          "datetime": "2026-12-11T12:30:00",
+          "format": null,
+          "ticket_url": "https://tickets.omsi.edu/events/019783f8-5c3e-818c-8db2-9b1c0d1feaaa"
+        },
+        {
+          "venue_id": "omsi",
+          "datetime": "2026-12-12T10:30:00",
+          "format": null,
+          "ticket_url": "https://tickets.omsi.edu/events/019783f8-5c3e-818c-8db2-9b1c0d1feaaa"
+        }
+      ]
+    },
+    {
+      "id": null,
       "slug": "elephants-giants-of-the-desert",
       "title": "Elephants: Giants of the Desert",
       "year": null,
@@ -174,55 +224,6 @@
           "datetime": "2026-12-13T12:00:00",
           "format": null,
           "ticket_url": "https://tickets.omsi.edu/events/0198619f-8f24-533c-aabc-fc55e1a1e16e"
-        }
-      ]
-    },
-    {
-      "id": null,
-      "slug": "member-museum-admission",
-      "title": "Member - Museum Admission",
-      "year": null,
-      "director": null,
-      "runtime_minutes": null,
-      "overview": null,
-      "poster_path": null,
-      "genres": [],
-      "showtimes": [
-        {
-          "venue_id": "omsi",
-          "datetime": "2026-12-09T09:30:00",
-          "format": null,
-          "ticket_url": "https://tickets.omsi.edu/events/01a15617-b06a-0352-9da6-721a0fdfc6fe"
-        },
-        {
-          "venue_id": "omsi",
-          "datetime": "2026-12-10T09:30:00",
-          "format": null,
-          "ticket_url": "https://tickets.omsi.edu/events/01a15617-b06a-0352-9da6-721a0fdfc6fe"
-        },
-        {
-          "venue_id": "omsi",
-          "datetime": "2026-12-11T09:30:00",
-          "format": null,
-          "ticket_url": "https://tickets.omsi.edu/events/01a15617-b06a-0352-9da6-721a0fdfc6fe"
-        },
-        {
-          "venue_id": "omsi",
-          "datetime": "2026-12-12T09:30:00",
-          "format": null,
-          "ticket_url": "https://tickets.omsi.edu/events/01a15617-b06a-0352-9da6-721a0fdfc6fe"
-        },
-        {
-          "venue_id": "omsi",
-          "datetime": "2026-12-13T09:30:00",
-          "format": null,
-          "ticket_url": "https://tickets.omsi.edu/events/01a15617-b06a-0352-9da6-721a0fdfc6fe"
-        },
-        {
-          "venue_id": "omsi",
-          "datetime": "2026-12-15T09:30:00",
-          "format": null,
-          "ticket_url": "https://tickets.omsi.edu/events/01a15617-b06a-0352-9da6-721a0fdfc6fe"
         }
       ]
     }
