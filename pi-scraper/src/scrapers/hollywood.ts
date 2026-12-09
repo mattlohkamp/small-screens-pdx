@@ -57,7 +57,20 @@ let _apiPage: Page | null = null;
 async function getApiPage(): Promise<Page> {
   if (_apiPage) return _apiPage;
   _profileDir = mkdtempSync(join(tmpdir(), "hollywood-profile-"));
-  _ctx = await chromium.launchPersistentContext(_profileDir, { headless: false, viewport: null });
+  _ctx = await chromium.launchPersistentContext(_profileDir, {
+    headless: false,
+    viewport: null,
+    // Trim memory with flags the page can't see. Deliberately not --disable-gpu or
+    // blocking images/fonts as OMSI does: the challenge fingerprints WebGL and loads its
+    // own assets, and the API pages are bare JSON anyway, so there'd be nothing to save.
+    args: [
+      "--disable-dev-shm-usage",
+      "--disable-background-networking",
+      "--disable-component-update",
+      "--renderer-process-limit=1",
+      "--js-flags=--max-old-space-size=256",
+    ],
+  });
   _apiPage = _ctx.pages()[0] ?? (await _ctx.newPage());
   return _apiPage;
 }

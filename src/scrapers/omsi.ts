@@ -2,7 +2,7 @@ import * as cheerio from "cheerio";
 import type { Page } from "playwright";
 import type { Film, Showtime } from "../types.js";
 import { fetchText } from "../fetch.js";
-import { getBrowser, closeBrowser } from "../browser.js";
+import { getBrowser, closeBrowser, blockHeavyResources } from "../browser.js";
 import { USER_AGENT } from "../version.js";
 import { WINDOW_DAYS } from "../window.js";
 
@@ -76,6 +76,8 @@ async function getApiPage(): Promise<Page> {
   if (_apiPage) return _apiPage;
   const browser = await getBrowser();
   const ctx = await browser.newContext({ userAgent: BROWSER_UA });
+  // The page is only a same-origin base for fetch(); nothing it draws is needed.
+  await blockHeavyResources(ctx);
   const page = await ctx.newPage();
   await page.goto(`${TICKETS_ORIGIN}/`, { waitUntil: "domcontentloaded", timeout: 30000 });
   _apiPage = page;
