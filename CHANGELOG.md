@@ -2,6 +2,11 @@
 
 ## [Unreleased]
 
+## [1.7.1] — 2026-12-09
+
+### Changed
+- The Hollywood and OMSI scrapers run a leaner browser (skips images and fonts where it can, caps memory), easing the memory spike on the small home server they run on. Listings are unchanged.
+
 ## [1.7.0] — 2026-11-04
 
 ### Added
