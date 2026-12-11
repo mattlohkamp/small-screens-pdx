@@ -10,22 +10,6 @@ X-WR-TIMEZONE:America/Los_Angeles
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:tomorrow-20261210T1900-barbara-forever-2026@small-screens-pdx
-DTSTAMP:20261204T094245Z
-DTSTART:20261211T030000Z
-DTEND:20261211T044200Z
-SUMMARY:Barbara Forever (2026)
-LOCATION:Tomorrow Theater\, 1219 SW Park Ave\, Portland OR
-GEO:45.5158;-122.6831
-DESCRIPTION:Dir. Brydie O'Connor · 102 min\n\nAn archive-driven exploratio
- n of the life\, work\, and legacy of iconic\, pioneering lesbian filmmaker
-  Barbara Hammer.\n\nTickets: https://tomorrowtheater.org/showtimes/barbara
- -forever-x-lesbian-cinema-club-12-10-26-700-pm/\n\nMore showtimes: https:/
- /mattlohkamp.github.io/small-screens-pdx/
-URL:https://tomorrowtheater.org/showtimes/barbara-forever-x-lesbian-cinema-
- club-12-10-26-700-pm/
-END:VEVENT
-BEGIN:VEVENT
 UID:tomorrow-20261211T1900-rough-crowd@small-screens-pdx
 DTSTAMP:20261205T104442Z
 DTSTART:20261212T030000Z
@@ -133,5 +117,20 @@ DESCRIPTION:Dir. Wayne Orr · 49 min\n\nPee-wee Herman and pals are celebra
  https://mattlohkamp.github.io/small-screens-pdx/
 URL:https://tomorrowtheater.org/showtimes/pee-wees-playhouse-christmas-spec
  ial-6-pm-screening-12-13-26-600-pm/
+END:VEVENT
+BEGIN:VEVENT
+UID:tomorrow-20261216T1900-nobody-broke-your-heart-an-elliott-smith-benefit
+ -concert@small-screens-pdx
+DTSTAMP:20261211T033235Z
+DTSTART:20261217T030000Z
+DTEND:20261217T050000Z
+SUMMARY:Nobody Broke Your Heart: An Elliott Smith Benefit Concert
+LOCATION:Tomorrow Theater\, 1219 SW Park Ave\, Portland OR
+GEO:45.5158;-122.6831
+DESCRIPTION:120 min\n\nTickets: https://tomorrowtheater.org/showtimes/nobod
+ y-broke-your-heart-an-elliott-smith-benefit-concert-12-16-26-700-pm/\n\nMo
+ re showtimes: https://mattlohkamp.github.io/small-screens-pdx/
+URL:https://tomorrowtheater.org/showtimes/nobody-broke-your-heart-an-elliot
+ t-smith-benefit-concert-12-16-26-700-pm/
 END:VEVENT
 END:VCALENDAR

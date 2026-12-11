@@ -10,21 +10,6 @@ X-WR-TIMEZONE:America/Los_Angeles
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:moreland-20261210T190000-elsinore-2026@small-screens-pdx
-DTSTAMP:20261118T104137Z
-DTSTART:20261211T030000Z
-DTEND:20261211T045100Z
-SUMMARY:Elsinore (2026)
-LOCATION:Moreland Theater\, 6712 SE Milwaukie Ave\, Portland OR
-GEO:45.4752;-122.6504
-DESCRIPTION:Dir. Simon Stone · 111 min\n\nThe true story of a gifted actor
-  who faces his own mortality with courage\, wit and grace\, turning his gr
- eatest personal challenge into a source of strength and inspiration for th
- ose around him.\n\nTickets: https://morelandtheater.com/tickets/\n\nMore s
- howtimes: https://mattlohkamp.github.io/small-screens-pdx/
-URL:https://morelandtheater.com/tickets/
-END:VEVENT
-BEGIN:VEVENT
 UID:moreland-20261211T160000-gremlins-1984@small-screens-pdx
 DTSTAMP:20261128T105149Z
 DTSTART:20261212T000000Z
@@ -288,6 +273,36 @@ DESCRIPTION:Dir. Jeremiah S. Chechik · 97 min\n\nIt's Christmastime\, and
  anages to keep going\, knowing that his Christmas bonus is due soon.\n\nTi
  ckets: https://morelandtheater.com/tickets/\n\nMore showtimes: https://mat
  tlohkamp.github.io/small-screens-pdx/
+URL:https://morelandtheater.com/tickets/
+END:VEVENT
+BEGIN:VEVENT
+UID:moreland-20261216T170000-a-christmas-story-1983@small-screens-pdx
+DTSTAMP:20261211T033235Z
+DTSTART:20261217T010000Z
+DTEND:20261217T023300Z
+SUMMARY:A Christmas Story (1983)
+LOCATION:Moreland Theater\, 6712 SE Milwaukie Ave\, Portland OR
+GEO:45.4752;-122.6504
+DESCRIPTION:Dir. Bob Clark · 93 min\n\nThe comic mishaps and adventures of
+  a young boy named Ralph\, trying to convince his parents\, teachers\, and
+  Santa that a Red Ryder B.B. gun really is the perfect Christmas gift for 
+ the 1940s.\n\nTickets: https://morelandtheater.com/tickets/\n\nMore showti
+ mes: https://mattlohkamp.github.io/small-screens-pdx/
+URL:https://morelandtheater.com/tickets/
+END:VEVENT
+BEGIN:VEVENT
+UID:moreland-20261216T190000-elf-2023@small-screens-pdx
+DTSTAMP:20261206T085434Z
+DTSTART:20261217T030000Z
+DTEND:20261217T043900Z
+SUMMARY:Elf (2023)
+LOCATION:Moreland Theater\, 6712 SE Milwaukie Ave\, Portland OR
+GEO:45.4752;-122.6504
+DESCRIPTION:Dir. Antonio Usbergo · 99 min\n\nA bumbling Christmas elf whos
+ e Santa's helper job is jeopardized by a complete inability in building to
+ ys teams up with a kid harassed by bullies.\n\nTickets: https://morelandth
+ eater.com/tickets/\n\nMore showtimes: https://mattlohkamp.github.io/small-
+ screens-pdx/
 URL:https://morelandtheater.com/tickets/
 END:VEVENT
 END:VCALENDAR

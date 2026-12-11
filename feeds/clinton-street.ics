@@ -10,21 +10,6 @@ X-WR-TIMEZONE:America/Los_Angeles
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:clinton-street-20261210T190000-jamie-wolf-psycho-live-taping@small-scre
- ens-pdx
-DTSTAMP:20261204T094245Z
-DTSTART:20261211T030000Z
-DTEND:20261211T050000Z
-SUMMARY:Jamie Wolf – “Psycho” Live Taping
-LOCATION:Clinton Street Theater\, 2522 SE Clinton St\, Portland OR
-GEO:45.5058;-122.6482
-DESCRIPTION:Tickets: https://www.eventbrite.com/e/the-best-stand-up-comedy-
- show-in-portland-tickets-1984909629133\n\nMore showtimes: https://mattlohk
- amp.github.io/small-screens-pdx/
-URL:https://www.eventbrite.com/e/the-best-stand-up-comedy-show-in-portland-
- tickets-1984909629133
-END:VEVENT
-BEGIN:VEVENT
 UID:clinton-street-20261211T200000-cult-of-star-wars-holiday-drag-burlesque
  -show@small-screens-pdx
 DTSTAMP:20261205T104442Z
@@ -162,5 +147,21 @@ DESCRIPTION:Dir. Mike Cheslik · 108 min\n\nIn the 19th century\, a drunken
  mp.github.io/small-screens-pdx/
 URL:https://cstpdxtickets.square.site/product/hundreds-of-beavers-tuesday-d
  ecember-15th-at-7-00-pm/ZLWKIYU5RYUT4NAYK2SRTPV2
+END:VEVENT
+BEGIN:VEVENT
+UID:clinton-street-20261216T190000-the-cat-s-mill-1993@small-screens-pdx
+DTSTAMP:20261211T033235Z
+DTSTART:20261217T030000Z
+DTEND:20261217T035600Z
+SUMMARY:THE CAT’S MILL (1993)
+LOCATION:Clinton Street Theater\, 2522 SE Clinton St\, Portland OR
+GEO:45.5058;-122.6482
+DESCRIPTION:Dir. Roze Stiebra · 56 min\n\nA white cat owns a mill\, but lo
+ ses the mill to a black cat and the devil.\n\nTickets: https://cstpdxticke
+ ts.square.site/product/the-cat-s-mill-church-of-film-wednesday-december-16
+ th-at-7-00-pm/MX2WRXJFZQPMGRDUOSXIRXB3\n\nMore showtimes: https://mattlohk
+ amp.github.io/small-screens-pdx/
+URL:https://cstpdxtickets.square.site/product/the-cat-s-mill-church-of-film
+ -wednesday-december-16th-at-7-00-pm/MX2WRXJFZQPMGRDUOSXIRXB3
 END:VEVENT
 END:VCALENDAR
