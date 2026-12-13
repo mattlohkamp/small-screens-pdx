@@ -2,7 +2,7 @@
   "venue_ids": [
     "hollywood"
   ],
-  "scraped_at": "2026-12-12T20:15:18.380Z",
+  "scraped_at": "2026-12-13T02:15:19.218Z",
   "code_hash": "2ddaaed9e9d2",
   "films": [
     {
@@ -89,6 +89,24 @@
           "datetime": "2026-12-18T21:40",
           "format": "70mm",
           "ticket_url": "https://hollywoodtheatre.org/event/dune-part-3-in-70mm-2026-12-18-940pm/"
+        },
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-19T14:00",
+          "format": "70mm",
+          "ticket_url": "https://hollywoodtheatre.org/event/dune-part-3-in-70mm-2026-12-19-200pm/"
+        },
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-19T18:00",
+          "format": "70mm",
+          "ticket_url": "https://hollywoodtheatre.org/event/dune-part-3-in-70mm-2026-12-19-600pm/"
+        },
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-19T21:40",
+          "format": "70mm",
+          "ticket_url": "https://hollywoodtheatre.org/event/dune-part-3-in-70mm-2026-12-19-940pm/"
         }
       ]
     },
@@ -105,12 +123,6 @@
       "showtimes": [
         {
           "venue_id": "hollywood",
-          "datetime": "2026-12-12T19:30",
-          "format": null,
-          "ticket_url": "https://hollywoodtheatre.org/event/end-of-the-century-the-story-of-the-ramones-2026-12-12-730pm/"
-        },
-        {
-          "venue_id": "hollywood",
           "datetime": "2026-12-13T21:00",
           "format": null,
           "ticket_url": "https://hollywoodtheatre.org/event/end-of-the-century-the-story-of-the-ramones-2026-12-13-900pm/"
@@ -120,6 +132,37 @@
           "datetime": "2026-12-14T19:00",
           "format": null,
           "ticket_url": "https://hollywoodtheatre.org/event/end-of-the-century-the-story-of-the-ramones-2026-12-14-700pm/"
+        }
+      ]
+    },
+    {
+      "id": null,
+      "slug": "first-blood",
+      "title": "First Blood",
+      "year": null,
+      "director": null,
+      "runtime_minutes": null,
+      "overview": null,
+      "poster_path": null,
+      "genres": [],
+      "showtimes": [
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-19T14:45",
+          "format": null,
+          "ticket_url": "https://hollywoodtheatre.org/event/first-blood-2026-12-19-245pm/"
+        },
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-19T17:00",
+          "format": null,
+          "ticket_url": "https://hollywoodtheatre.org/event/first-blood-2026-12-19-500pm/"
+        },
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-19T19:30",
+          "format": null,
+          "ticket_url": "https://hollywoodtheatre.org/event/first-blood-2026-12-19-730pm/"
         }
       ]
     },
@@ -139,6 +182,25 @@
           "datetime": "2026-12-18T19:30",
           "format": null,
           "ticket_url": "https://hollywoodtheatre.org/event/hell-night-2026-12-18-730pm/"
+        }
+      ]
+    },
+    {
+      "id": null,
+      "slug": "intruder",
+      "title": "Intruder",
+      "year": null,
+      "director": null,
+      "runtime_minutes": null,
+      "overview": null,
+      "poster_path": null,
+      "genres": [],
+      "showtimes": [
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-19T21:30",
+          "format": null,
+          "ticket_url": "https://hollywoodtheatre.org/event/intruder-2026-12-19-930pm/"
         }
       ]
     },
@@ -235,18 +297,6 @@
       "poster_path": null,
       "genres": [],
       "showtimes": [
-        {
-          "venue_id": "hollywood",
-          "datetime": "2026-12-12T15:30",
-          "format": null,
-          "ticket_url": "https://hollywoodtheatre.org/event/ray-gunn-2026-12-12-330pm/"
-        },
-        {
-          "venue_id": "hollywood",
-          "datetime": "2026-12-12T19:00",
-          "format": null,
-          "ticket_url": "https://hollywoodtheatre.org/event/ray-gunn-2026-12-12-700pm/"
-        },
         {
           "venue_id": "hollywood",
           "datetime": "2026-12-13T15:30",
@@ -350,6 +400,18 @@
           "datetime": "2026-12-18T19:00",
           "format": null,
           "ticket_url": "https://hollywoodtheatre.org/event/the-further-mis-adventures-of-cliff-booth-digital-2026-12-18-700pm/"
+        },
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-19T15:15",
+          "format": null,
+          "ticket_url": "https://hollywoodtheatre.org/event/the-further-mis-adventures-of-cliff-booth-digital-2026-12-19-315pm/"
+        },
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-19T18:30",
+          "format": null,
+          "ticket_url": "https://hollywoodtheatre.org/event/the-further-mis-adventures-of-cliff-booth-digital-2026-12-19-630pm/"
         }
       ]
     },
@@ -364,24 +426,6 @@
       "poster_path": null,
       "genres": [],
       "showtimes": [
-        {
-          "venue_id": "hollywood",
-          "datetime": "2026-12-12T14:00",
-          "format": "35mm",
-          "ticket_url": "https://hollywoodtheatre.org/event/the-further-mis-adventures-of-cliff-booth-in-35mm-2026-12-12-200pm/"
-        },
-        {
-          "venue_id": "hollywood",
-          "datetime": "2026-12-12T18:00",
-          "format": "35mm",
-          "ticket_url": "https://hollywoodtheatre.org/event/the-further-mis-adventures-of-cliff-booth-in-35mm-2026-12-12-600pm/"
-        },
-        {
-          "venue_id": "hollywood",
-          "datetime": "2026-12-12T21:30",
-          "format": "35mm",
-          "ticket_url": "https://hollywoodtheatre.org/event/the-further-mis-adventures-of-cliff-booth-in-35mm-2026-12-12-930pm/"
-        },
         {
           "venue_id": "hollywood",
           "datetime": "2026-12-13T14:00",
@@ -431,12 +475,6 @@
       "poster_path": null,
       "genres": [],
       "showtimes": [
-        {
-          "venue_id": "hollywood",
-          "datetime": "2026-12-12T15:00",
-          "format": null,
-          "ticket_url": "https://hollywoodtheatre.org/event/wallace-gromit-the-classic-shorts-2026-12-12-300pm/"
-        },
         {
           "venue_id": "hollywood",
           "datetime": "2026-12-13T15:00",
