@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-15T05:12:53.916Z",
-  "generator": "1.7.1-f9e3790",
+  "generated_at": "2026-12-15T10:19:05.588Z",
+  "generator": "1.7.1-57037cf",
   "window": {
-    "start": "2026-12-14",
-    "end": "2026-12-20"
+    "start": "2026-12-15",
+    "end": "2026-12-21"
   },
   "venues": [
     {
@@ -175,18 +175,6 @@
       "showtimes": [
         {
           "venue_id": "cinemagic",
-          "datetime": "2026-12-14T16:00:00",
-          "format": null,
-          "ticket_url": "https://tickets.thecinemagictheater.com/checkout/showing/godzilla-minus-zero/4367359/"
-        },
-        {
-          "venue_id": "cinemagic",
-          "datetime": "2026-12-14T19:00:00",
-          "format": null,
-          "ticket_url": "https://tickets.thecinemagictheater.com/checkout/showing/godzilla-minus-zero/4367356/"
-        },
-        {
-          "venue_id": "cinemagic",
           "datetime": "2026-12-15T16:00:00",
           "format": null,
           "ticket_url": "https://tickets.thecinemagictheater.com/checkout/showing/godzilla-minus-zero/4368970/"
@@ -275,6 +263,12 @@
           "datetime": "2026-12-19T21:00:00",
           "format": null,
           "ticket_url": "https://tickets.thecinemagictheater.com/checkout/showing/diehard/4368994/"
+        },
+        {
+          "venue_id": "cinemagic",
+          "datetime": "2026-12-21T19:00:00",
+          "format": null,
+          "ticket_url": "https://tickets.thecinemagictheater.com/checkout/showing/diehard/4367485/"
         }
       ],
       "imdb_id": "tt0095016",
@@ -394,6 +388,33 @@
       "rt_score": 100,
       "imdb_rating": 7.1,
       "metacritic_score": null,
+      "match_confidence": "verified"
+    },
+    {
+      "id": 840430,
+      "slug": "the-holdovers-2023",
+      "title": "The Holdovers",
+      "year": 2023,
+      "director": "Alexander Payne",
+      "runtime_minutes": 133,
+      "overview": "A curmudgeonly instructor at a New England prep school is forced to remain on campus during Christmas break to babysit the handful of students with nowhere to go. Eventually, he forms an unlikely bond with one of them — a damaged, brainy troublemaker — and with the school’s head cook, who has just lost a son in Vietnam.",
+      "poster_path": "/VHSzNBTwxV8vh7wylo7O9CLdac.jpg",
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "showtimes": [
+        {
+          "venue_id": "cinemagic",
+          "datetime": "2026-12-21T16:10:00",
+          "format": null,
+          "ticket_url": "https://tickets.thecinemagictheater.com/checkout/showing/the-holdovers/4367507/"
+        }
+      ],
+      "imdb_id": "tt14849194",
+      "rt_score": 97,
+      "imdb_rating": 7.9,
+      "metacritic_score": 82,
       "match_confidence": "verified"
     },
     {
@@ -600,6 +621,12 @@
           "datetime": "2026-12-20T19:00:00",
           "format": null,
           "ticket_url": "https://cstpdxtickets.square.site/product/the-big-lebowski-sunday-december-20th-at-7-00-pm/P2SI7OPF7UWKSFS2CLS4KAOM"
+        },
+        {
+          "venue_id": "clinton-street",
+          "datetime": "2026-12-21T19:00:00",
+          "format": null,
+          "ticket_url": "https://cstpdxtickets.square.site/product/the-big-lebowski-monday-december-21st-at-7-00-pm/5EHIBRDXCKPY5ZXEER57Q2QV"
         }
       ],
       "imdb_id": "tt0118715",
@@ -693,6 +720,24 @@
           "datetime": "2026-12-20T18:15:00",
           "format": null,
           "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46964"
+        },
+        {
+          "venue_id": "laurelhurst",
+          "datetime": "2026-12-21T11:45:00",
+          "format": null,
+          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46977"
+        },
+        {
+          "venue_id": "laurelhurst",
+          "datetime": "2026-12-21T15:00:00",
+          "format": null,
+          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46975"
+        },
+        {
+          "venue_id": "laurelhurst",
+          "datetime": "2026-12-21T18:15:00",
+          "format": null,
+          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46976"
         },
         {
           "venue_id": "academy",
@@ -803,6 +848,18 @@
           "ticket_url": "https://tickets.omsi.edu/events/01a16ae2-1a4e-a565-0c2f-b6787a997843"
         },
         {
+          "venue_id": "omsi",
+          "datetime": "2026-12-21T16:30:00",
+          "format": null,
+          "ticket_url": "https://tickets.omsi.edu/events/01a16ae2-1a4e-a565-0c2f-b6787a997843"
+        },
+        {
+          "venue_id": "omsi",
+          "datetime": "2026-12-21T19:15:00",
+          "format": null,
+          "ticket_url": "https://tickets.omsi.edu/events/01a16ae2-1a4e-a565-0c2f-b6787a997843"
+        },
+        {
           "venue_id": "cinema-21",
           "datetime": "2026-12-17T19:00",
           "format": null,
@@ -863,6 +920,18 @@
           "ticket_url": "https://ticketing.uswest.veezi.com/purchase/31381?siteToken=02fhxgcv98zq7pswjm69s8n9tc"
         },
         {
+          "venue_id": "cinema-21",
+          "datetime": "2026-12-21T15:30",
+          "format": null,
+          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/31385?siteToken=02fhxgcv98zq7pswjm69s8n9tc"
+        },
+        {
+          "venue_id": "cinema-21",
+          "datetime": "2026-12-21T19:00",
+          "format": null,
+          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/31382?siteToken=02fhxgcv98zq7pswjm69s8n9tc"
+        },
+        {
           "venue_id": "st-johns",
           "datetime": "2026-12-17T15:30",
           "format": null,
@@ -921,6 +990,18 @@
           "datetime": "2026-12-20T19:30",
           "format": null,
           "ticket_url": "https://ticketing.useast.veezi.com/purchase/19762?siteToken=wa27tvhkay8eqf8wswr30vk6xg"
+        },
+        {
+          "venue_id": "st-johns",
+          "datetime": "2026-12-21T15:30",
+          "format": null,
+          "ticket_url": "https://ticketing.useast.veezi.com/purchase/19765?siteToken=wa27tvhkay8eqf8wswr30vk6xg"
+        },
+        {
+          "venue_id": "st-johns",
+          "datetime": "2026-12-21T19:30",
+          "format": null,
+          "ticket_url": "https://ticketing.useast.veezi.com/purchase/19766?siteToken=wa27tvhkay8eqf8wswr30vk6xg"
         },
         {
           "venue_id": "hollywood",
@@ -989,6 +1070,24 @@
           "ticket_url": "https://hollywoodtheatre.org/event/dune-part-3-in-70mm-2026-12-20-600pm/"
         },
         {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-21T14:00",
+          "format": "70mm",
+          "ticket_url": "https://hollywoodtheatre.org/event/dune-part-3-in-70mm-2026-12-21-200pm/"
+        },
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-21T18:00",
+          "format": "70mm",
+          "ticket_url": "https://hollywoodtheatre.org/event/dune-part-3-in-70mm-2026-12-21-600pm/"
+        },
+        {
+          "venue_id": "moreland",
+          "datetime": "2026-12-21T18:45:00",
+          "format": null,
+          "ticket_url": "https://morelandtheater.com/tickets/"
+        },
+        {
           "venue_id": "moreland",
           "datetime": "2026-12-20T15:30:00",
           "format": null,
@@ -1002,7 +1101,19 @@
         },
         {
           "venue_id": "moreland",
+          "datetime": "2026-12-21T12:15:00",
+          "format": null,
+          "ticket_url": "https://morelandtheater.com/tickets/"
+        },
+        {
+          "venue_id": "moreland",
           "datetime": "2026-12-19T12:15:00",
+          "format": null,
+          "ticket_url": "https://morelandtheater.com/tickets/"
+        },
+        {
+          "venue_id": "moreland",
+          "datetime": "2026-12-21T15:30:00",
           "format": null,
           "ticket_url": "https://morelandtheater.com/tickets/"
         },
@@ -1084,18 +1195,6 @@
       "showtimes": [
         {
           "venue_id": "laurelhurst",
-          "datetime": "2026-12-14T15:15:00",
-          "format": null,
-          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46910"
-        },
-        {
-          "venue_id": "laurelhurst",
-          "datetime": "2026-12-14T18:45:00",
-          "format": null,
-          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46911"
-        },
-        {
-          "venue_id": "laurelhurst",
           "datetime": "2026-12-15T15:15:00",
           "format": null,
           "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46919"
@@ -1165,6 +1264,24 @@
           "datetime": "2026-12-20T18:45:00",
           "format": null,
           "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46962"
+        },
+        {
+          "venue_id": "laurelhurst",
+          "datetime": "2026-12-21T12:15:00",
+          "format": null,
+          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46978"
+        },
+        {
+          "venue_id": "laurelhurst",
+          "datetime": "2026-12-21T15:30:00",
+          "format": null,
+          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46973"
+        },
+        {
+          "venue_id": "laurelhurst",
+          "datetime": "2026-12-21T18:45:00",
+          "format": null,
+          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46974"
         },
         {
           "venue_id": "laurelhurst",
@@ -1294,6 +1411,18 @@
         },
         {
           "venue_id": "hollywood",
+          "datetime": "2026-12-21T15:00",
+          "format": "Digital",
+          "ticket_url": "https://hollywoodtheatre.org/event/the-further-mis-adventures-of-cliff-booth-digital-2026-12-21-300pm/"
+        },
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-21T19:00",
+          "format": "Digital",
+          "ticket_url": "https://hollywoodtheatre.org/event/the-further-mis-adventures-of-cliff-booth-digital-2026-12-21-700pm/"
+        },
+        {
+          "venue_id": "hollywood",
           "datetime": "2026-12-15T18:00",
           "format": "35mm",
           "ticket_url": "https://hollywoodtheatre.org/event/the-further-mis-adventures-of-cliff-booth-in-35mm-2026-12-15-600pm/"
@@ -1327,12 +1456,6 @@
         "Mystery"
       ],
       "showtimes": [
-        {
-          "venue_id": "laurelhurst",
-          "datetime": "2026-12-14T15:30:00",
-          "format": null,
-          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46898"
-        },
         {
           "venue_id": "laurelhurst",
           "datetime": "2026-12-15T15:30:00",
@@ -1396,18 +1519,6 @@
         "Drama"
       ],
       "showtimes": [
-        {
-          "venue_id": "laurelhurst",
-          "datetime": "2026-12-14T16:00:00",
-          "format": null,
-          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46906"
-        },
-        {
-          "venue_id": "laurelhurst",
-          "datetime": "2026-12-14T19:00:00",
-          "format": null,
-          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46907"
-        },
         {
           "venue_id": "laurelhurst",
           "datetime": "2026-12-15T16:00:00",
@@ -1539,6 +1650,12 @@
           "datetime": "2026-12-20T15:30",
           "format": null,
           "ticket_url": "https://ticketing.uswest.veezi.com/purchase/31781?siteToken=02fhxgcv98zq7pswjm69s8n9tc"
+        },
+        {
+          "venue_id": "cinema-21",
+          "datetime": "2026-12-21T15:45",
+          "format": null,
+          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/31789?siteToken=02fhxgcv98zq7pswjm69s8n9tc"
         }
       ],
       "imdb_id": "tt36415529",
@@ -1560,18 +1677,6 @@
         "Drama"
       ],
       "showtimes": [
-        {
-          "venue_id": "laurelhurst",
-          "datetime": "2026-12-14T15:45:00",
-          "format": null,
-          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46899"
-        },
-        {
-          "venue_id": "laurelhurst",
-          "datetime": "2026-12-14T18:30:00",
-          "format": null,
-          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46900"
-        },
         {
           "venue_id": "laurelhurst",
           "datetime": "2026-12-15T15:45:00",
@@ -1727,6 +1832,12 @@
           "datetime": "2026-12-20T18:45",
           "format": null,
           "ticket_url": "https://ticketing.uswest.veezi.com/purchase/31776?siteToken=02fhxgcv98zq7pswjm69s8n9tc"
+        },
+        {
+          "venue_id": "cinema-21",
+          "datetime": "2026-12-21T18:45",
+          "format": null,
+          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/31791?siteToken=02fhxgcv98zq7pswjm69s8n9tc"
         }
       ],
       "imdb_id": "tt37363222",
@@ -1750,12 +1861,6 @@
         "Adventure"
       ],
       "showtimes": [
-        {
-          "venue_id": "laurelhurst",
-          "datetime": "2026-12-14T18:15:00",
-          "format": null,
-          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=46903"
-        },
         {
           "venue_id": "laurelhurst",
           "datetime": "2026-12-15T18:15:00",
@@ -1989,6 +2094,24 @@
           "datetime": "2026-12-20T19:00:00",
           "format": null,
           "ticket_url": "https://ticketing.uswest.veezi.com/purchase/103858?siteToken=ta6mvcbmchak78n7cqtdb8e3jw"
+        },
+        {
+          "venue_id": "baghdad",
+          "datetime": "2026-12-21T11:00:00",
+          "format": null,
+          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/103845?siteToken=ta6mvcbmchak78n7cqtdb8e3jw"
+        },
+        {
+          "venue_id": "baghdad",
+          "datetime": "2026-12-21T14:45:00",
+          "format": null,
+          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/103853?siteToken=ta6mvcbmchak78n7cqtdb8e3jw"
+        },
+        {
+          "venue_id": "baghdad",
+          "datetime": "2026-12-21T19:00:00",
+          "format": null,
+          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/103859?siteToken=ta6mvcbmchak78n7cqtdb8e3jw"
         }
       ]
     },
@@ -2350,6 +2473,18 @@
           "datetime": "2026-12-20T19:00",
           "format": null,
           "ticket_url": "https://ticketing.useast.veezi.com/purchase/19763?siteToken=wa27tvhkay8eqf8wswr30vk6xg"
+        },
+        {
+          "venue_id": "st-johns",
+          "datetime": "2026-12-21T15:00",
+          "format": null,
+          "ticket_url": "https://ticketing.useast.veezi.com/purchase/19768?siteToken=wa27tvhkay8eqf8wswr30vk6xg"
+        },
+        {
+          "venue_id": "st-johns",
+          "datetime": "2026-12-21T19:00",
+          "format": null,
+          "ticket_url": "https://ticketing.useast.veezi.com/purchase/19767?siteToken=wa27tvhkay8eqf8wswr30vk6xg"
         }
       ],
       "imdb_id": "tt21357150",
@@ -2454,6 +2589,12 @@
           "datetime": "2026-12-20T18:30",
           "format": null,
           "ticket_url": "https://hollywoodtheatre.org/event/its-a-wonderful-life-2026-12-20-630pm/"
+        },
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-21T19:30",
+          "format": null,
+          "ticket_url": "https://hollywoodtheatre.org/event/its-a-wonderful-life-2026-12-21-730pm/"
         }
       ],
       "imdb_id": "tt0038650",
@@ -2935,6 +3076,24 @@
           "datetime": "2026-12-20T13:00:00",
           "format": null,
           "ticket_url": "https://tickets.omsi.edu/events/019e4239-a7c0-1590-2d4f-a3686e412dc4"
+        },
+        {
+          "venue_id": "omsi",
+          "datetime": "2026-12-21T11:00:00",
+          "format": null,
+          "ticket_url": "https://tickets.omsi.edu/events/019e4239-a7c0-1590-2d4f-a3686e412dc4"
+        },
+        {
+          "venue_id": "omsi",
+          "datetime": "2026-12-21T13:00:00",
+          "format": null,
+          "ticket_url": "https://tickets.omsi.edu/events/019e4239-a7c0-1590-2d4f-a3686e412dc4"
+        },
+        {
+          "venue_id": "omsi",
+          "datetime": "2026-12-21T15:00:00",
+          "format": null,
+          "ticket_url": "https://tickets.omsi.edu/events/019e4239-a7c0-1590-2d4f-a3686e412dc4"
         }
       ],
       "imdb_id": "tt42702648",
@@ -2989,6 +3148,12 @@
         {
           "venue_id": "omsi",
           "datetime": "2026-12-20T14:00:00",
+          "format": null,
+          "ticket_url": "https://tickets.omsi.edu/events/0198619f-8f24-533c-aabc-fc55e1a1e16e"
+        },
+        {
+          "venue_id": "omsi",
+          "datetime": "2026-12-21T14:00:00",
           "format": null,
           "ticket_url": "https://tickets.omsi.edu/events/0198619f-8f24-533c-aabc-fc55e1a1e16e"
         }
@@ -3108,6 +3273,18 @@
           "datetime": "2026-12-20T19:00",
           "format": null,
           "ticket_url": "https://ticketing.uswest.veezi.com/purchase/31777?siteToken=02fhxgcv98zq7pswjm69s8n9tc"
+        },
+        {
+          "venue_id": "cinema-21",
+          "datetime": "2026-12-21T16:00",
+          "format": null,
+          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/31785?siteToken=02fhxgcv98zq7pswjm69s8n9tc"
+        },
+        {
+          "venue_id": "cinema-21",
+          "datetime": "2026-12-21T19:15",
+          "format": null,
+          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/31782?siteToken=02fhxgcv98zq7pswjm69s8n9tc"
         },
         {
           "venue_id": "st-johns",
@@ -3327,6 +3504,31 @@
           "datetime": "2026-12-15T18:30",
           "format": null,
           "ticket_url": "https://hollywoodtheatre.org/event/crash-course-another-you-the-plural-self-in-two-sci-fi-films-2026-12-15-630pm/"
+        }
+      ]
+    },
+    {
+      "id": null,
+      "slug": "vinegar-syndrome-presents-blood-beat",
+      "title": "Vinegar Syndrome Presents – BLOOD BEAT",
+      "year": null,
+      "director": null,
+      "runtime_minutes": null,
+      "overview": null,
+      "poster_path": null,
+      "genres": [],
+      "showtimes": [
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-21T18:00",
+          "format": null,
+          "ticket_url": "https://hollywoodtheatre.org/event/vinegar-syndrome-presents-blood-beat-2026-12-21-600pm/"
+        },
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-21T20:00",
+          "format": null,
+          "ticket_url": "https://hollywoodtheatre.org/event/vinegar-syndrome-presents-blood-beat-2026-12-21-800pm/"
         }
       ]
     },
