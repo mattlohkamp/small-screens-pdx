@@ -2,7 +2,7 @@
   "venue_ids": [
     "hollywood"
   ],
-  "scraped_at": "2026-12-15T20:15:19.338Z",
+  "scraped_at": "2026-12-16T02:15:22.756Z",
   "code_hash": "2ddaaed9e9d2",
   "films": [
     {
@@ -150,6 +150,18 @@
           "datetime": "2026-12-21T18:00",
           "format": "70mm",
           "ticket_url": "https://hollywoodtheatre.org/event/dune-part-3-in-70mm-2026-12-21-600pm/"
+        },
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-22T14:00",
+          "format": "70mm",
+          "ticket_url": "https://hollywoodtheatre.org/event/dune-part-3-in-70mm-2026-12-22-200pm/"
+        },
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-22T18:00",
+          "format": "70mm",
+          "ticket_url": "https://hollywoodtheatre.org/event/dune-part-3-in-70mm-2026-12-22-600pm/"
         }
       ]
     },
@@ -261,44 +273,6 @@
     },
     {
       "id": null,
-      "slug": "crash-course-another-you-the-plural-self-in-two-sci-fi-films",
-      "title": "Crash Course | Another You: The Plural Self in Two Sci-Fi Films",
-      "year": null,
-      "director": null,
-      "runtime_minutes": null,
-      "overview": null,
-      "poster_path": null,
-      "genres": [],
-      "showtimes": [
-        {
-          "venue_id": "hollywood",
-          "datetime": "2026-12-15T18:30",
-          "format": null,
-          "ticket_url": "https://hollywoodtheatre.org/event/crash-course-another-you-the-plural-self-in-two-sci-fi-films-2026-12-15-630pm/"
-        }
-      ]
-    },
-    {
-      "id": null,
-      "slug": "psychotronic-after-school-christmas-special",
-      "title": "Psychotronic After School Christmas Special",
-      "year": null,
-      "director": null,
-      "runtime_minutes": null,
-      "overview": null,
-      "poster_path": null,
-      "genres": [],
-      "showtimes": [
-        {
-          "venue_id": "hollywood",
-          "datetime": "2026-12-15T19:00",
-          "format": null,
-          "ticket_url": "https://hollywoodtheatre.org/event/psychotronic-after-school-christmas-special-2026-12-15-700pm/"
-        }
-      ]
-    },
-    {
-      "id": null,
       "slug": "ray-gunn",
       "title": "Ray Gunn",
       "year": null,
@@ -308,12 +282,6 @@
       "poster_path": null,
       "genres": [],
       "showtimes": [
-        {
-          "venue_id": "hollywood",
-          "datetime": "2026-12-15T19:30",
-          "format": null,
-          "ticket_url": "https://hollywoodtheatre.org/event/ray-gunn-2026-12-15-730pm/"
-        },
         {
           "venue_id": "hollywood",
           "datetime": "2026-12-16T18:30",
@@ -404,31 +372,24 @@
           "datetime": "2026-12-21T19:00",
           "format": null,
           "ticket_url": "https://hollywoodtheatre.org/event/the-further-mis-adventures-of-cliff-booth-digital-2026-12-21-700pm/"
-        }
-      ]
-    },
-    {
-      "id": null,
-      "slug": "the-further-mis-adventures-of-cliff-booth",
-      "title": "The Further Mis-adventures Of Cliff Booth",
-      "year": null,
-      "director": null,
-      "runtime_minutes": null,
-      "overview": null,
-      "poster_path": null,
-      "genres": [],
-      "showtimes": [
-        {
-          "venue_id": "hollywood",
-          "datetime": "2026-12-15T18:00",
-          "format": "35mm",
-          "ticket_url": "https://hollywoodtheatre.org/event/the-further-mis-adventures-of-cliff-booth-in-35mm-2026-12-15-600pm/"
         },
         {
           "venue_id": "hollywood",
-          "datetime": "2026-12-15T21:30",
-          "format": "35mm",
-          "ticket_url": "https://hollywoodtheatre.org/event/the-further-mis-adventures-of-cliff-booth-in-35mm-2026-12-15-930pm/"
+          "datetime": "2026-12-22T15:00",
+          "format": null,
+          "ticket_url": "https://hollywoodtheatre.org/event/the-further-mis-adventures-of-cliff-booth-digital-2026-12-22-300pm/"
+        },
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-22T19:00",
+          "format": null,
+          "ticket_url": "https://hollywoodtheatre.org/event/the-further-mis-adventures-of-cliff-booth-digital-2026-12-22-700pm/"
+        },
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-22T19:30",
+          "format": null,
+          "ticket_url": "https://hollywoodtheatre.org/event/the-further-mis-adventures-of-cliff-booth-digital-2026-12-22-730pm/"
         }
       ]
     },
