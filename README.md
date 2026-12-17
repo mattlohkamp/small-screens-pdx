@@ -1,5 +1,7 @@
 # Small Screens PDX
 
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=portland-cinema-screenings)
+
 A unified showtime aggregator for Portland's independent cinemas. Each theater publishes its own schedule on its own site — this pulls them all together into one searchable, filterable view.
 
 **Live site:** https://mattlohkamp.github.io/small-screens-pdx/
