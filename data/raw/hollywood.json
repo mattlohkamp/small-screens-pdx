@@ -2,28 +2,9 @@
   "venue_ids": [
     "hollywood"
   ],
-  "scraped_at": "2026-12-16T20:15:19.271Z",
+  "scraped_at": "2026-12-17T02:15:19.261Z",
   "code_hash": "2ddaaed9e9d2",
   "films": [
-    {
-      "id": null,
-      "slug": "a-girl-walks-home-alone-at-night",
-      "title": "A Girl Walks Home Alone At Night",
-      "year": null,
-      "director": null,
-      "runtime_minutes": null,
-      "overview": null,
-      "poster_path": null,
-      "genres": [],
-      "showtimes": [
-        {
-          "venue_id": "hollywood",
-          "datetime": "2026-12-16T19:30",
-          "format": null,
-          "ticket_url": "https://hollywoodtheatre.org/event/a-girl-walks-home-alone-at-night-2026-12-16-730pm/"
-        }
-      ]
-    },
     {
       "id": null,
       "slug": "another-annette-bening-mug",
@@ -40,6 +21,25 @@
           "datetime": "2026-12-20T18:00",
           "format": null,
           "ticket_url": "https://hollywoodtheatre.org/event/another-annette-bening-mug-2026-12-20-600pm/"
+        }
+      ]
+    },
+    {
+      "id": null,
+      "slug": "christmas-in-space",
+      "title": "Christmas In Space",
+      "year": null,
+      "director": null,
+      "runtime_minutes": null,
+      "overview": null,
+      "poster_path": null,
+      "genres": [],
+      "showtimes": [
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-23T19:30",
+          "format": null,
+          "ticket_url": "https://hollywoodtheatre.org/event/christmas-in-space-2026-12-23-730pm/"
         }
       ]
     },
@@ -162,6 +162,18 @@
           "datetime": "2026-12-22T18:00",
           "format": "70mm",
           "ticket_url": "https://hollywoodtheatre.org/event/dune-part-3-in-70mm-2026-12-22-600pm/"
+        },
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-23T14:00",
+          "format": "70mm",
+          "ticket_url": "https://hollywoodtheatre.org/event/dune-part-3-in-70mm-2026-12-23-200pm/"
+        },
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-23T18:00",
+          "format": "70mm",
+          "ticket_url": "https://hollywoodtheatre.org/event/dune-part-3-in-70mm-2026-12-23-600pm/"
         }
       ]
     },
@@ -273,25 +285,6 @@
     },
     {
       "id": null,
-      "slug": "ray-gunn",
-      "title": "Ray Gunn",
-      "year": null,
-      "director": null,
-      "runtime_minutes": null,
-      "overview": null,
-      "poster_path": null,
-      "genres": [],
-      "showtimes": [
-        {
-          "venue_id": "hollywood",
-          "datetime": "2026-12-16T18:30",
-          "format": null,
-          "ticket_url": "https://hollywoodtheatre.org/event/ray-gunn-2026-12-16-630pm/"
-        }
-      ]
-    },
-    {
-      "id": null,
       "slug": "the-further-mis-adventures-of-cliff-booth-digital",
       "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH (Digital)",
       "year": null,
@@ -301,18 +294,6 @@
       "poster_path": null,
       "genres": [],
       "showtimes": [
-        {
-          "venue_id": "hollywood",
-          "datetime": "2026-12-16T19:00",
-          "format": null,
-          "ticket_url": "https://hollywoodtheatre.org/event/the-further-mis-adventures-of-cliff-booth-digital-2026-12-16-700pm/"
-        },
-        {
-          "venue_id": "hollywood",
-          "datetime": "2026-12-16T21:15",
-          "format": null,
-          "ticket_url": "https://hollywoodtheatre.org/event/the-further-mis-adventures-of-cliff-booth-digital-2026-12-16-915pm/"
-        },
         {
           "venue_id": "hollywood",
           "datetime": "2026-12-17T19:00",
@@ -390,6 +371,18 @@
           "datetime": "2026-12-22T19:30",
           "format": null,
           "ticket_url": "https://hollywoodtheatre.org/event/the-further-mis-adventures-of-cliff-booth-digital-2026-12-22-730pm/"
+        },
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-23T15:00",
+          "format": null,
+          "ticket_url": "https://hollywoodtheatre.org/event/the-further-mis-adventures-of-cliff-booth-digital-2026-12-23-300pm/"
+        },
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-23T19:00",
+          "format": null,
+          "ticket_url": "https://hollywoodtheatre.org/event/the-further-mis-adventures-of-cliff-booth-digital-2026-12-23-700pm/"
         }
       ]
     },
