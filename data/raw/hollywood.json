@@ -2,7 +2,7 @@
   "venue_ids": [
     "hollywood"
   ],
-  "scraped_at": "2026-12-18T20:15:21.694Z",
+  "scraped_at": "2026-12-19T02:15:22.480Z",
   "code_hash": "2ddaaed9e9d2",
   "films": [
     {
@@ -54,24 +54,6 @@
       "poster_path": null,
       "genres": [],
       "showtimes": [
-        {
-          "venue_id": "hollywood",
-          "datetime": "2026-12-18T14:00",
-          "format": "70mm",
-          "ticket_url": "https://hollywoodtheatre.org/event/dune-part-3-in-70mm-2026-12-18-200pm/"
-        },
-        {
-          "venue_id": "hollywood",
-          "datetime": "2026-12-18T18:00",
-          "format": "70mm",
-          "ticket_url": "https://hollywoodtheatre.org/event/dune-part-3-in-70mm-2026-12-18-600pm/"
-        },
-        {
-          "venue_id": "hollywood",
-          "datetime": "2026-12-18T21:40",
-          "format": "70mm",
-          "ticket_url": "https://hollywoodtheatre.org/event/dune-part-3-in-70mm-2026-12-18-940pm/"
-        },
         {
           "venue_id": "hollywood",
           "datetime": "2026-12-19T14:00",
@@ -137,6 +119,18 @@
           "datetime": "2026-12-23T18:00",
           "format": "70mm",
           "ticket_url": "https://hollywoodtheatre.org/event/dune-part-3-in-70mm-2026-12-23-600pm/"
+        },
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-25T14:00",
+          "format": "70mm",
+          "ticket_url": "https://hollywoodtheatre.org/event/dune-part-3-in-70mm-2026-12-25-200pm/"
+        },
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-25T18:00",
+          "format": "70mm",
+          "ticket_url": "https://hollywoodtheatre.org/event/dune-part-3-in-70mm-2026-12-25-600pm/"
         }
       ]
     },
@@ -168,25 +162,6 @@
           "datetime": "2026-12-19T19:30",
           "format": null,
           "ticket_url": "https://hollywoodtheatre.org/event/first-blood-2026-12-19-730pm/"
-        }
-      ]
-    },
-    {
-      "id": null,
-      "slug": "hell-night",
-      "title": "Hell Night",
-      "year": null,
-      "director": null,
-      "runtime_minutes": null,
-      "overview": null,
-      "poster_path": null,
-      "genres": [],
-      "showtimes": [
-        {
-          "venue_id": "hollywood",
-          "datetime": "2026-12-18T19:30",
-          "format": null,
-          "ticket_url": "https://hollywoodtheatre.org/event/hell-night-2026-12-18-730pm/"
         }
       ]
     },
@@ -248,8 +223,8 @@
     },
     {
       "id": null,
-      "slug": "the-further-mis-adventures-of-cliff-booth-digital",
-      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH (Digital)",
+      "slug": "the-debut",
+      "title": "The Debut",
       "year": null,
       "director": null,
       "runtime_minutes": null,
@@ -259,16 +234,35 @@
       "showtimes": [
         {
           "venue_id": "hollywood",
-          "datetime": "2026-12-18T15:00",
+          "datetime": "2026-12-25T14:30",
           "format": null,
-          "ticket_url": "https://hollywoodtheatre.org/event/the-further-mis-adventures-of-cliff-booth-digital-2026-12-18-300pm/"
+          "ticket_url": "https://hollywoodtheatre.org/event/the-debut-2026-12-25-230pm/"
         },
         {
           "venue_id": "hollywood",
-          "datetime": "2026-12-18T19:00",
+          "datetime": "2026-12-25T17:00",
           "format": null,
-          "ticket_url": "https://hollywoodtheatre.org/event/the-further-mis-adventures-of-cliff-booth-digital-2026-12-18-700pm/"
+          "ticket_url": "https://hollywoodtheatre.org/event/the-debut-2026-12-25-500pm/"
         },
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-25T19:30",
+          "format": null,
+          "ticket_url": "https://hollywoodtheatre.org/event/the-debut-2026-12-25-730pm/"
+        }
+      ]
+    },
+    {
+      "id": null,
+      "slug": "the-further-mis-adventures-of-cliff-booth-digital",
+      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH (Digital)",
+      "year": null,
+      "director": null,
+      "runtime_minutes": null,
+      "overview": null,
+      "poster_path": null,
+      "genres": [],
+      "showtimes": [
         {
           "venue_id": "hollywood",
           "datetime": "2026-12-19T15:15",
@@ -378,6 +372,37 @@
           "datetime": "2026-12-20T19:45",
           "format": null,
           "ticket_url": "https://hollywoodtheatre.org/event/wasington-2026-12-20-745pm/"
+        }
+      ]
+    },
+    {
+      "id": null,
+      "slug": "werwulf",
+      "title": "Werwulf",
+      "year": null,
+      "director": null,
+      "runtime_minutes": null,
+      "overview": null,
+      "poster_path": null,
+      "genres": [],
+      "showtimes": [
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-25T13:00",
+          "format": "35mm",
+          "ticket_url": "https://hollywoodtheatre.org/event/werwulf-in-35mm-2026-12-25-100pm/"
+        },
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-25T16:00",
+          "format": "35mm",
+          "ticket_url": "https://hollywoodtheatre.org/event/werwulf-in-35mm-2026-12-25-400pm/"
+        },
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-25T19:00",
+          "format": "35mm",
+          "ticket_url": "https://hollywoodtheatre.org/event/werwulf-in-35mm-2026-12-25-700pm/"
         }
       ]
     }
