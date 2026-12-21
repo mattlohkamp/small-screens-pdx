@@ -10,37 +10,6 @@ X-WR-TIMEZONE:America/Los_Angeles
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:baghdad-20261221T110000-avengers-doomsday-infinity-vision@small-screens
- -pdx
-DTSTAMP:20261211T205650Z
-DTSTART:20261221T190000Z
-DTEND:20261221T213000Z
-SUMMARY:Avengers: Doomsday Infinity Vision
-LOCATION:Bagdad Theater & Pub\, 3702 SE Hawthorne Blvd\, Portland OR
-GEO:45.512;-122.6244
-DESCRIPTION:150 min\n\nTickets: https://ticketing.uswest.veezi.com/purchase
- /103845?siteToken=ta6mvcbmchak78n7cqtdb8e3jw\n\nMore showtimes: https://ma
- ttlohkamp.github.io/small-screens-pdx/
-URL:https://ticketing.uswest.veezi.com/purchase/103845?siteToken=ta6mvcbmch
- ak78n7cqtdb8e3jw
-END:VEVENT
-BEGIN:VEVENT
-UID:omsi-20261221T110000-running-wild-return-to-the-river-2026@small-screen
- s-pdx
-DTSTAMP:20261104T202843Z
-DTSTART:20261221T190000Z
-DTEND:20261221T194500Z
-SUMMARY:Running Wild: Return to the River (2026)
-LOCATION:OMSI Empirical Theatre\, 1945 SE Water Ave\, Portland OR
-GEO:45.5083;-122.6672
-DESCRIPTION:Dir. Myles Connolly · 45 min\n\nPacific salmon swim upstream o
- n their homeward journey\, bearing witness to the interconnected web of li
- fe linking land and sea.\n\nTickets: https://tickets.omsi.edu/events/019e4
- 239-a7c0-1590-2d4f-a3686e412dc4\n\nMore showtimes: https://mattlohkamp.git
- hub.io/small-screens-pdx/
-URL:https://tickets.omsi.edu/events/019e4239-a7c0-1590-2d4f-a3686e412dc4
-END:VEVENT
-BEGIN:VEVENT
 UID:academy-20261221T113000-avengers-doomsday-2026@small-screens-pdx
 DTSTAMP:20261211T205650Z
 DTSTART:20261221T193000Z
@@ -154,30 +123,6 @@ DESCRIPTION:Dir. David Austin · 101 min\n\nA stunning delve into George Mi
  ore showtimes: https://mattlohkamp.github.io/small-screens-pdx/
 URL:https://pdx.livingroomtheaters.com/purchase/george-michael-the-faith-to
  ur?showingId=4544893
-END:VEVENT
-BEGIN:VEVENT
-UID:omsi-20261221T120000-shark-kingdom-2025@small-screens-pdx
-DTSTAMP:20261107T001903Z
-DTSTART:20261221T200000Z
-DTEND:20261221T204000Z
-SUMMARY:Shark Kingdom (2025)
-LOCATION:OMSI Empirical Theatre\, 1945 SE Water Ave\, Portland OR
-GEO:45.5083;-122.6672
-DESCRIPTION:Dir. Dave Duce · 40 min\n\nShark heroes and conservationists J
- ess Cramp\, Liv Rose and Cristina Zenato lead this epic family adventure i
- nto the kingdom of sharks\, where we’ll come face to face with these anc
- ient and awe-inspiring animals and learn how our future is intertwined wit
- h theirs.  Each shark species wields unique powers that help them survive 
- in diverse ecosystems\, whether it’s a great white hunting in the wild a
- nd wind-swept seas of New Zealand\, whaler sharks learning to coexist with
-  Australian fishermen\, or elusive oceanic white tip “shipwreck sharks
- ” traversing uncharted depths of the Pacific.  In some of the world’s 
- most beautiful diving locations\, join the action to understand and help t
- hese magnificent creatures\, and be immersed in the larger story of our sh
- ared oceans.\n\nTickets: https://tickets.omsi.edu/events/019987c5-cb0c-bec
- 3-97a1-13641c5b3233\n\nMore showtimes: https://mattlohkamp.github.io/small
- -screens-pdx/
-URL:https://tickets.omsi.edu/events/019987c5-cb0c-bec3-97a1-13641c5b3233
 END:VEVENT
 BEGIN:VEVENT
 UID:living-room-20261221T121000-wild-horse-nine-2026@small-screens-pdx
@@ -329,25 +274,6 @@ DESCRIPTION:Dir. Jake Flannery · 45 min\n\nA second golden age of space ha
 URL:https://tickets.omsi.edu/events/019783f8-5c3e-818c-8db2-9b1c0d1feaaa
 END:VEVENT
 BEGIN:VEVENT
-UID:kennedy-school-20261221T130000-the-cat-in-the-hat-2026@small-screens-pd
- x
-DTSTAMP:20261105T010352Z
-DTSTART:20261221T210000Z
-DTEND:20261221T224800Z
-SUMMARY:The Cat in the Hat (2026)
-LOCATION:Kennedy School Theater\, 5736 NE 33rd Ave\, Portland OR
-GEO:45.5613;-122.6481
-DESCRIPTION:Dir. Erica Rivinoja · 108 min\n\nAssigned his toughest mission
-  yet\, the Cat must cheer up siblings Gabby and Sebastian as they adjust t
- o life in a new town. Known for pushing boundaries\, this agent of chaos m
- ust prove himself or risk losing his magical hat forever.\n\nTickets: http
- s://ticketing.uswest.veezi.com/purchase/104021?siteToken=wh74yr6fq3am4qbkh
- 72fhcyr4g\n\nMore showtimes: https://mattlohkamp.github.io/small-screens-p
- dx/
-URL:https://ticketing.uswest.veezi.com/purchase/104021?siteToken=wh74yr6fq3
- am4qbkh72fhcyr4g
-END:VEVENT
-BEGIN:VEVENT
 UID:omsi-20261221T130000-running-wild-return-to-the-river-2026@small-screen
  s-pdx
 DTSTAMP:20261104T202843Z
@@ -459,6 +385,22 @@ DESCRIPTION:Dir. Ryusuke Hamaguchi · 197 min\n\nDirector of a care facilit
  : https://mattlohkamp.github.io/small-screens-pdx/
 URL:https://pdx.livingroomtheaters.com/purchase/all-of-a-sudden?showingId=4
  544898
+END:VEVENT
+BEGIN:VEVENT
+UID:omsi-20261221T143000-t-rex-2024@small-screens-pdx
+DTSTAMP:20261129T205310Z
+DTSTART:20261221T223000Z
+DTEND:20261221T231200Z
+SUMMARY:T. REX (2024)
+LOCATION:OMSI Empirical Theatre\, 1945 SE Water Ave\, Portland OR
+GEO:45.5083;-122.6672
+DESCRIPTION:Dir. David Clark · 42 min\n\nFrom the team behind the NSF-supp
+ orted prehistoric hits Dinosaurs Alive\, Titans of the Ice Age\, and Dinos
+ aurs of Antarctica comes the planet’s most famous dinosaur — the hit-m
+ aker\, the headliner\, the apex attraction — TYRANNOSAURUS REX.\n\nTicke
+ ts: https://tickets.omsi.edu/events/018fd064-dd58-14dc-ed5c-dd617dc15720\n
+ \nMore showtimes: https://mattlohkamp.github.io/small-screens-pdx/
+URL:https://tickets.omsi.edu/events/018fd064-dd58-14dc-ed5c-dd617dc15720
 END:VEVENT
 BEGIN:VEVENT
 UID:living-room-20261221T143500-wild-horse-nine-2026@small-screens-pdx
@@ -1962,6 +1904,22 @@ URL:https://pdx.livingroomtheaters.com/purchase/all-of-a-sudden?showingId=4
  545978
 END:VEVENT
 BEGIN:VEVENT
+UID:omsi-20261222T143000-t-rex-2024@small-screens-pdx
+DTSTAMP:20261129T205310Z
+DTSTART:20261222T223000Z
+DTEND:20261222T231200Z
+SUMMARY:T. REX (2024)
+LOCATION:OMSI Empirical Theatre\, 1945 SE Water Ave\, Portland OR
+GEO:45.5083;-122.6672
+DESCRIPTION:Dir. David Clark · 42 min\n\nFrom the team behind the NSF-supp
+ orted prehistoric hits Dinosaurs Alive\, Titans of the Ice Age\, and Dinos
+ aurs of Antarctica comes the planet’s most famous dinosaur — the hit-m
+ aker\, the headliner\, the apex attraction — TYRANNOSAURUS REX.\n\nTicke
+ ts: https://tickets.omsi.edu/events/018fd064-dd58-14dc-ed5c-dd617dc15720\n
+ \nMore showtimes: https://mattlohkamp.github.io/small-screens-pdx/
+URL:https://tickets.omsi.edu/events/018fd064-dd58-14dc-ed5c-dd617dc15720
+END:VEVENT
+BEGIN:VEVENT
 UID:living-room-20261222T143500-wild-horse-nine-2026@small-screens-pdx
 DTSTAMP:20261104T202843Z
 DTSTART:20261222T223500Z
@@ -3438,6 +3396,22 @@ DESCRIPTION:Dir. Ryusuke Hamaguchi · 197 min\n\nDirector of a care facilit
  : https://mattlohkamp.github.io/small-screens-pdx/
 URL:https://pdx.livingroomtheaters.com/purchase/all-of-a-sudden?showingId=4
  545651
+END:VEVENT
+BEGIN:VEVENT
+UID:omsi-20261223T143000-t-rex-2024@small-screens-pdx
+DTSTAMP:20261129T205310Z
+DTSTART:20261223T223000Z
+DTEND:20261223T231200Z
+SUMMARY:T. REX (2024)
+LOCATION:OMSI Empirical Theatre\, 1945 SE Water Ave\, Portland OR
+GEO:45.5083;-122.6672
+DESCRIPTION:Dir. David Clark · 42 min\n\nFrom the team behind the NSF-supp
+ orted prehistoric hits Dinosaurs Alive\, Titans of the Ice Age\, and Dinos
+ aurs of Antarctica comes the planet’s most famous dinosaur — the hit-m
+ aker\, the headliner\, the apex attraction — TYRANNOSAURUS REX.\n\nTicke
+ ts: https://tickets.omsi.edu/events/018fd064-dd58-14dc-ed5c-dd617dc15720\n
+ \nMore showtimes: https://mattlohkamp.github.io/small-screens-pdx/
+URL:https://tickets.omsi.edu/events/018fd064-dd58-14dc-ed5c-dd617dc15720
 END:VEVENT
 BEGIN:VEVENT
 UID:living-room-20261223T143500-wild-horse-nine-2026@small-screens-pdx
@@ -7327,6 +7301,22 @@ DESCRIPTION:Dir. Ryusuke Hamaguchi · 197 min\n\nDirector of a care facilit
  : https://mattlohkamp.github.io/small-screens-pdx/
 URL:https://pdx.livingroomtheaters.com/purchase/all-of-a-sudden?showingId=4
  545334
+END:VEVENT
+BEGIN:VEVENT
+UID:omsi-20261226T143000-t-rex-2024@small-screens-pdx
+DTSTAMP:20261129T205310Z
+DTSTART:20261226T223000Z
+DTEND:20261226T231200Z
+SUMMARY:T. REX (2024)
+LOCATION:OMSI Empirical Theatre\, 1945 SE Water Ave\, Portland OR
+GEO:45.5083;-122.6672
+DESCRIPTION:Dir. David Clark · 42 min\n\nFrom the team behind the NSF-supp
+ orted prehistoric hits Dinosaurs Alive\, Titans of the Ice Age\, and Dinos
+ aurs of Antarctica comes the planet’s most famous dinosaur — the hit-m
+ aker\, the headliner\, the apex attraction — TYRANNOSAURUS REX.\n\nTicke
+ ts: https://tickets.omsi.edu/events/018fd064-dd58-14dc-ed5c-dd617dc15720\n
+ \nMore showtimes: https://mattlohkamp.github.io/small-screens-pdx/
+URL:https://tickets.omsi.edu/events/018fd064-dd58-14dc-ed5c-dd617dc15720
 END:VEVENT
 BEGIN:VEVENT
 UID:hollywood-20261226T1430-the-debut-2026@small-screens-pdx
