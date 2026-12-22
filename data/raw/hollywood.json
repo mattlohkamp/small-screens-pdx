@@ -2,7 +2,7 @@
   "venue_ids": [
     "hollywood"
   ],
-  "scraped_at": "2026-12-21T20:15:19.688Z",
+  "scraped_at": "2026-12-22T02:15:18.234Z",
   "code_hash": "2ddaaed9e9d2",
   "films": [
     {
@@ -35,18 +35,6 @@
       "poster_path": null,
       "genres": [],
       "showtimes": [
-        {
-          "venue_id": "hollywood",
-          "datetime": "2026-12-21T14:00",
-          "format": "70mm",
-          "ticket_url": "https://hollywoodtheatre.org/event/dune-part-3-in-70mm-2026-12-21-200pm/"
-        },
-        {
-          "venue_id": "hollywood",
-          "datetime": "2026-12-21T18:00",
-          "format": "70mm",
-          "ticket_url": "https://hollywoodtheatre.org/event/dune-part-3-in-70mm-2026-12-21-600pm/"
-        },
         {
           "venue_id": "hollywood",
           "datetime": "2026-12-22T14:00",
@@ -106,13 +94,19 @@
           "datetime": "2026-12-27T18:00",
           "format": "70mm",
           "ticket_url": "https://hollywoodtheatre.org/event/dune-part-3-in-70mm-2026-12-27-600pm/"
+        },
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-28T18:00",
+          "format": "70mm",
+          "ticket_url": "https://hollywoodtheatre.org/event/dune-part-3-in-70mm-2026-12-28-600pm/"
         }
       ]
     },
     {
       "id": null,
-      "slug": "it-s-a-wonderful-life",
-      "title": "It's A Wonderful Life",
+      "slug": "severin-presents-viy",
+      "title": "Severin Presents – VIY",
       "year": null,
       "director": null,
       "runtime_minutes": null,
@@ -122,9 +116,15 @@
       "showtimes": [
         {
           "venue_id": "hollywood",
-          "datetime": "2026-12-21T19:30",
+          "datetime": "2026-12-28T18:00",
           "format": null,
-          "ticket_url": "https://hollywoodtheatre.org/event/its-a-wonderful-life-2026-12-21-730pm/"
+          "ticket_url": "https://hollywoodtheatre.org/event/severin-presents-viy-2026-12-28-600pm/"
+        },
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-28T20:00",
+          "format": null,
+          "ticket_url": "https://hollywoodtheatre.org/event/severin-presents-viy-2026-12-28-800pm/"
         }
       ]
     },
@@ -192,6 +192,18 @@
           "datetime": "2026-12-27T19:30",
           "format": null,
           "ticket_url": "https://hollywoodtheatre.org/event/the-debut-2026-12-27-730pm/"
+        },
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-28T17:00",
+          "format": null,
+          "ticket_url": "https://hollywoodtheatre.org/event/the-debut-2026-12-28-500pm/"
+        },
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-28T19:30",
+          "format": null,
+          "ticket_url": "https://hollywoodtheatre.org/event/the-debut-2026-12-28-730pm/"
         }
       ]
     },
@@ -206,18 +218,6 @@
       "poster_path": null,
       "genres": [],
       "showtimes": [
-        {
-          "venue_id": "hollywood",
-          "datetime": "2026-12-21T15:00",
-          "format": null,
-          "ticket_url": "https://hollywoodtheatre.org/event/the-further-mis-adventures-of-cliff-booth-digital-2026-12-21-300pm/"
-        },
-        {
-          "venue_id": "hollywood",
-          "datetime": "2026-12-21T19:00",
-          "format": null,
-          "ticket_url": "https://hollywoodtheatre.org/event/the-further-mis-adventures-of-cliff-booth-digital-2026-12-21-700pm/"
-        },
         {
           "venue_id": "hollywood",
           "datetime": "2026-12-22T15:00",
@@ -247,31 +247,6 @@
           "datetime": "2026-12-23T19:00",
           "format": null,
           "ticket_url": "https://hollywoodtheatre.org/event/the-further-mis-adventures-of-cliff-booth-digital-2026-12-23-700pm/"
-        }
-      ]
-    },
-    {
-      "id": null,
-      "slug": "vinegar-syndrome-presents-blood-beat",
-      "title": "Vinegar Syndrome Presents – BLOOD BEAT",
-      "year": null,
-      "director": null,
-      "runtime_minutes": null,
-      "overview": null,
-      "poster_path": null,
-      "genres": [],
-      "showtimes": [
-        {
-          "venue_id": "hollywood",
-          "datetime": "2026-12-21T18:00",
-          "format": null,
-          "ticket_url": "https://hollywoodtheatre.org/event/vinegar-syndrome-presents-blood-beat-2026-12-21-600pm/"
-        },
-        {
-          "venue_id": "hollywood",
-          "datetime": "2026-12-21T20:00",
-          "format": null,
-          "ticket_url": "https://hollywoodtheatre.org/event/vinegar-syndrome-presents-blood-beat-2026-12-21-800pm/"
         }
       ]
     },
@@ -339,6 +314,18 @@
           "datetime": "2026-12-27T19:00",
           "format": "35mm",
           "ticket_url": "https://hollywoodtheatre.org/event/werwulf-in-35mm-2026-12-27-700pm/"
+        },
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-28T16:00",
+          "format": "35mm",
+          "ticket_url": "https://hollywoodtheatre.org/event/werwulf-in-35mm-2026-12-28-400pm/"
+        },
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-28T19:00",
+          "format": "35mm",
+          "ticket_url": "https://hollywoodtheatre.org/event/werwulf-in-35mm-2026-12-28-700pm/"
         }
       ]
     }
