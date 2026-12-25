@@ -2,7 +2,7 @@
   "venue_ids": [
     "hollywood"
   ],
-  "scraped_at": "2026-12-24T20:15:19.565Z",
+  "scraped_at": "2026-12-25T02:15:18.184Z",
   "code_hash": "2ddaaed9e9d2",
   "films": [
     {
@@ -69,6 +69,12 @@
           "datetime": "2026-12-30T18:00",
           "format": "70mm",
           "ticket_url": "https://hollywoodtheatre.org/event/dune-part-3-in-70mm-2026-12-30-600pm/"
+        },
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-31T18:00",
+          "format": "70mm",
+          "ticket_url": "https://hollywoodtheatre.org/event/dune-part-3-in-70mm-2026-12-31-600pm/"
         }
       ]
     },
@@ -197,6 +203,18 @@
           "datetime": "2026-12-30T19:30",
           "format": null,
           "ticket_url": "https://hollywoodtheatre.org/event/the-debut-2026-12-30-730pm/"
+        },
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-31T17:00",
+          "format": null,
+          "ticket_url": "https://hollywoodtheatre.org/event/the-debut-2026-12-31-500pm/"
+        },
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-31T19:30",
+          "format": null,
+          "ticket_url": "https://hollywoodtheatre.org/event/the-debut-2026-12-31-730pm/"
         }
       ]
     },
@@ -300,6 +318,18 @@
           "datetime": "2026-12-30T19:00",
           "format": "35mm",
           "ticket_url": "https://hollywoodtheatre.org/event/werwulf-in-35mm-2026-12-30-700pm/"
+        },
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-31T16:00",
+          "format": "35mm",
+          "ticket_url": "https://hollywoodtheatre.org/event/werwulf-in-35mm-2026-12-31-400pm/"
+        },
+        {
+          "venue_id": "hollywood",
+          "datetime": "2026-12-31T19:00",
+          "format": "35mm",
+          "ticket_url": "https://hollywoodtheatre.org/event/werwulf-in-35mm-2026-12-31-700pm/"
         }
       ]
     }
