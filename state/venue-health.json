@@ -268,10 +268,10 @@
         },
         "2026-12-26": {
           "showtimes": 15,
-          "status": "ok"
+          "status": "failed"
         }
       },
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "alerting": {
         "failing": false,
         "empty": false
@@ -337,10 +337,10 @@
         },
         "2026-12-26": {
           "showtimes": 15,
-          "status": "ok"
+          "status": "failed"
         }
       },
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "alerting": {
         "failing": false,
         "empty": false
@@ -958,10 +958,10 @@
         },
         "2026-12-26": {
           "showtimes": 0,
-          "status": "ok"
+          "status": "failed"
         }
       },
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "alerting": {
         "failing": false,
         "empty": false
