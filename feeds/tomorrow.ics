@@ -9,4 +9,38 @@ X-WR-CALDESC:Independent cinema showtimes from https://mattlohkamp.github.i
 X-WR-TIMEZONE:America/Los_Angeles
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:tomorrow-20270102T1600-teen-wolf-1985@small-screens-pdx
+DTSTAMP:20261227T092554Z
+DTSTART:20270103T000000Z
+DTEND:20270103T013200Z
+SUMMARY:Teen Wolf (1985)
+LOCATION:Tomorrow Theater\, 1219 SW Park Ave\, Portland OR
+GEO:45.5158;-122.6831
+DESCRIPTION:Dir. Rod Daniel · 92 min\n\nWhen a shy teenager's new-found po
+ wers help him score at basketball - and with the popular girls - he has so
+ me pretty hairy decisions to make.\n\nTickets: https://tomorrowtheater.org
+ /showtimes/teen-wolf-1-2-27-400-pm/\n\nMore showtimes: https://mattlohkamp
+ .github.io/small-screens-pdx/
+URL:https://tomorrowtheater.org/showtimes/teen-wolf-1-2-27-400-pm/
+END:VEVENT
+BEGIN:VEVENT
+UID:tomorrow-20270102T1900-an-american-werewolf-in-london-1981@small-screen
+ s-pdx
+DTSTAMP:20261227T092554Z
+DTSTART:20270103T030000Z
+DTEND:20270103T043700Z
+SUMMARY:An American Werewolf in London (1981)
+LOCATION:Tomorrow Theater\, 1219 SW Park Ave\, Portland OR
+GEO:45.5158;-122.6831
+DESCRIPTION:Dir. John Landis · 97 min\n\nAmerican tourists David and Jack 
+ are savagely attacked by an unidentified animal while hiking on the Yorksh
+ ire Moors. After retiring to the home of a beautiful nurse to recuperate\,
+  David soon begins experiencing disturbing changes to his body and mind.\n
+ \nTickets: https://tomorrowtheater.org/showtimes/an-american-werewolf-in-l
+ ondon-1-2-27-700-pm/\n\nMore showtimes: https://mattlohkamp.github.io/smal
+ l-screens-pdx/
+URL:https://tomorrowtheater.org/showtimes/an-american-werewolf-in-london-1-
+ 2-27-700-pm/
+END:VEVENT
 END:VCALENDAR
