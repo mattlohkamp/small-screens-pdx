@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-27T00:00:45.407Z",
-  "generator": "1.7.1-5a9281d",
+  "generated_at": "2026-12-27T09:25:54.012Z",
+  "generator": "1.7.1-7a176da",
   "window": {
-    "start": "2026-12-26",
-    "end": "2027-01-01"
+    "start": "2026-12-27",
+    "end": "2027-01-02"
   },
   "venues": [
     {
@@ -176,12 +176,6 @@
       "showtimes": [
         {
           "venue_id": "cinemagic",
-          "datetime": "2026-12-26T14:15:00",
-          "format": null,
-          "ticket_url": "https://tickets.thecinemagictheater.com/checkout/showing/coyote-vs-acme/4513022/"
-        },
-        {
-          "venue_id": "cinemagic",
           "datetime": "2026-12-27T13:00:00",
           "format": null,
           "ticket_url": "https://tickets.thecinemagictheater.com/checkout/showing/coyote-vs-acme/4513023/"
@@ -191,45 +185,6 @@
       "rt_score": 96,
       "imdb_rating": 7.3,
       "metacritic_score": 77,
-      "match_confidence": "verified"
-    },
-    {
-      "id": 1596296,
-      "slug": "the-history-of-concrete-2026",
-      "title": "The History of Concrete",
-      "year": 2026,
-      "director": "John Wilson",
-      "runtime_minutes": 101,
-      "overview": "After attending a workshop on how to write and sell a Hallmark movie, filmmaker John Wilson tries to use the same formula to sell a documentary about concrete.",
-      "poster_path": "/2GWR1g1VdUNnNpLh6XfAQ6LVfyd.jpg",
-      "genres": [
-        "Documentary",
-        "Comedy"
-      ],
-      "showtimes": [
-        {
-          "venue_id": "cinemagic",
-          "datetime": "2026-12-26T16:40:00",
-          "format": null,
-          "ticket_url": "https://tickets.thecinemagictheater.com/checkout/showing/the-history-of-concrete/4513018/"
-        },
-        {
-          "venue_id": "cinemagic",
-          "datetime": "2026-12-27T19:00:00",
-          "format": null,
-          "ticket_url": "https://tickets.thecinemagictheater.com/checkout/showing/the-history-of-concrete/4513217/"
-        },
-        {
-          "venue_id": "cinemagic",
-          "datetime": "2026-12-29T16:40:00",
-          "format": null,
-          "ticket_url": "https://tickets.thecinemagictheater.com/checkout/showing/the-history-of-concrete/4513222/"
-        }
-      ],
-      "imdb_id": "tt39150234",
-      "rt_score": 95,
-      "imdb_rating": 7.5,
-      "metacritic_score": 81,
       "match_confidence": "verified"
     },
     {
@@ -247,12 +202,6 @@
       "showtimes": [
         {
           "venue_id": "cinemagic",
-          "datetime": "2026-12-26T19:00:00",
-          "format": null,
-          "ticket_url": "https://tickets.thecinemagictheater.com/checkout/showing/you-can-see-everything/4513213/"
-        },
-        {
-          "venue_id": "cinemagic",
           "datetime": "2026-12-27T15:20:00",
           "format": null,
           "ticket_url": "https://tickets.thecinemagictheater.com/checkout/showing/you-can-see-everything/4513019/"
@@ -262,12 +211,6 @@
           "datetime": "2026-12-31T15:00:00",
           "format": null,
           "ticket_url": "https://tickets.thecinemagictheater.com/checkout/showing/you-can-see-everything/4513020/"
-        },
-        {
-          "venue_id": "kennedy-school",
-          "datetime": "2026-12-26T19:00:00",
-          "format": null,
-          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/104106?siteToken=wh74yr6fq3am4qbkh72fhcyr4g"
         },
         {
           "venue_id": "kennedy-school",
@@ -298,6 +241,39 @@
       "rt_score": 97,
       "imdb_rating": 7.9,
       "metacritic_score": 98,
+      "match_confidence": "verified"
+    },
+    {
+      "id": 1596296,
+      "slug": "the-history-of-concrete-2026",
+      "title": "The History of Concrete",
+      "year": 2026,
+      "director": "John Wilson",
+      "runtime_minutes": 101,
+      "overview": "After attending a workshop on how to write and sell a Hallmark movie, filmmaker John Wilson tries to use the same formula to sell a documentary about concrete.",
+      "poster_path": "/2GWR1g1VdUNnNpLh6XfAQ6LVfyd.jpg",
+      "genres": [
+        "Documentary",
+        "Comedy"
+      ],
+      "showtimes": [
+        {
+          "venue_id": "cinemagic",
+          "datetime": "2026-12-27T19:00:00",
+          "format": null,
+          "ticket_url": "https://tickets.thecinemagictheater.com/checkout/showing/the-history-of-concrete/4513217/"
+        },
+        {
+          "venue_id": "cinemagic",
+          "datetime": "2026-12-29T16:40:00",
+          "format": null,
+          "ticket_url": "https://tickets.thecinemagictheater.com/checkout/showing/the-history-of-concrete/4513222/"
+        }
+      ],
+      "imdb_id": "tt39150234",
+      "rt_score": 95,
+      "imdb_rating": 7.5,
+      "metacritic_score": 81,
       "match_confidence": "verified"
     },
     {
@@ -431,6 +407,89 @@
       "match_confidence": "verified"
     },
     {
+      "id": 950028,
+      "slug": "the-invite-2026",
+      "title": "The Invite",
+      "year": 2026,
+      "director": "Olivia Wilde",
+      "runtime_minutes": 107,
+      "overview": "Joe and Angela's marriage is on thin ice. When they invite their enigmatic upstairs neighbors for a dinner party, the night spirals into unexpected places. Have they reignited the spark or lit the match that burns it all down?",
+      "poster_path": "/b7Dr8Chzse8VagexAporUu2RtLx.jpg",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "showtimes": [
+        {
+          "venue_id": "cinemagic",
+          "datetime": "2027-01-02T16:40:00",
+          "format": null,
+          "ticket_url": "https://tickets.thecinemagictheater.com/checkout/showing/the-invite-2/4513285/"
+        }
+      ],
+      "imdb_id": "tt14173636",
+      "rt_score": 95,
+      "imdb_rating": 7.5,
+      "metacritic_score": 82,
+      "match_confidence": "verified"
+    },
+    {
+      "id": 1280738,
+      "slug": "the-furious-2026",
+      "title": "The Furious",
+      "year": 2026,
+      "director": "Kenji Tanigaki",
+      "runtime_minutes": 113,
+      "overview": "When Wang Wei's daughter is abducted by a criminal organization and law enforcement declines to intervene due to corruption, Wei embarks on a solo mission to find her. His sole ally is Navin, a determined journalist whose wife has also mysteriously disappeared. Together, this improbable pair confronts the kidnappers in a fierce martial arts confrontation, driven by an intense desire for retribution.",
+      "poster_path": "/ivQ1Z3lI1xWvAeGDHBw3CCYZDGJ.jpg",
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "showtimes": [
+        {
+          "venue_id": "cinemagic",
+          "datetime": "2027-01-02T19:00:00",
+          "format": null,
+          "ticket_url": "https://tickets.thecinemagictheater.com/checkout/showing/the-furious/4513439/"
+        }
+      ],
+      "imdb_id": "tt33311069",
+      "rt_score": 97,
+      "imdb_rating": 7.2,
+      "metacritic_score": 85,
+      "match_confidence": "verified"
+    },
+    {
+      "id": 1339713,
+      "slug": "obsession-2026",
+      "title": "Obsession",
+      "year": 2026,
+      "director": "Curry Barker",
+      "runtime_minutes": 109,
+      "overview": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
+      "poster_path": "/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "showtimes": [
+        {
+          "venue_id": "cinemagic",
+          "datetime": "2027-01-02T21:30:00",
+          "format": null,
+          "ticket_url": "https://tickets.thecinemagictheater.com/checkout/showing/obsession/4513280/"
+        }
+      ],
+      "imdb_id": "tt37287335",
+      "rt_score": 93,
+      "imdb_rating": 7.8,
+      "metacritic_score": 77,
+      "match_confidence": "verified"
+    },
+    {
       "id": null,
       "slug": "melange-a-queer-and-p-o-c-variety-show",
       "title": "Melange: A Queer and P.O.C. Variety Show",
@@ -476,6 +535,34 @@
       "match_confidence": "verified"
     },
     {
+      "id": 36685,
+      "slug": "the-rocky-horror-picture-show-1975",
+      "title": "The Rocky Horror Picture Show",
+      "year": 1975,
+      "director": "Jim Sharman",
+      "runtime_minutes": 100,
+      "overview": "After getting a flat tire in the middle of nowhere, newly engaged couple Brad and Janet encounter the eerie mansion of the flamboyant, seductive Dr Frank-N-Furter and a variety of eccentric characters. Through elaborate dance and rock music, the mad scientist unveils his latest creation: a perfect, muscular man.",
+      "poster_path": "/3pyE6ZqDbuJi7zrNzzQzcKTWdmN.jpg",
+      "genres": [
+        "Comedy",
+        "Science Fiction",
+        "Horror"
+      ],
+      "showtimes": [
+        {
+          "venue_id": "clinton-street",
+          "datetime": "2027-01-02T22:30:00",
+          "format": null,
+          "ticket_url": "https://cstpdxtickets.square.site/product/the-rocky-horror-picture-show-with-the-clinton-street-cabaret-saturday-january-2nd-at-10-30-pm/WUXCAATZSYI4NBSOHIK245J5"
+        }
+      ],
+      "imdb_id": "tt0073629",
+      "rt_score": 81,
+      "imdb_rating": 7.4,
+      "metacritic_score": 65,
+      "match_confidence": "verified"
+    },
+    {
       "id": 1421903,
       "slug": "werwulf-2026",
       "title": "Werwulf",
@@ -488,36 +575,6 @@
         "Horror"
       ],
       "showtimes": [
-        {
-          "venue_id": "laurelhurst",
-          "datetime": "2026-12-26T12:30:00",
-          "format": null,
-          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=47026"
-        },
-        {
-          "venue_id": "laurelhurst",
-          "datetime": "2026-12-26T15:45:00",
-          "format": null,
-          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=47020"
-        },
-        {
-          "venue_id": "laurelhurst",
-          "datetime": "2026-12-26T18:30:00",
-          "format": null,
-          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=47022"
-        },
-        {
-          "venue_id": "laurelhurst",
-          "datetime": "2026-12-26T19:00:00",
-          "format": null,
-          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=47161"
-        },
-        {
-          "venue_id": "laurelhurst",
-          "datetime": "2026-12-26T21:10:00",
-          "format": null,
-          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=47027"
-        },
         {
           "venue_id": "laurelhurst",
           "datetime": "2026-12-27T12:30:00",
@@ -940,24 +997,6 @@
         },
         {
           "venue_id": "hollywood",
-          "datetime": "2026-12-26T13:00",
-          "format": "35mm",
-          "ticket_url": "https://hollywoodtheatre.org/event/werwulf-in-35mm-2026-12-26-100pm/"
-        },
-        {
-          "venue_id": "hollywood",
-          "datetime": "2026-12-26T16:00",
-          "format": "35mm",
-          "ticket_url": "https://hollywoodtheatre.org/event/werwulf-in-35mm-2026-12-26-400pm/"
-        },
-        {
-          "venue_id": "hollywood",
-          "datetime": "2026-12-26T19:00",
-          "format": "35mm",
-          "ticket_url": "https://hollywoodtheatre.org/event/werwulf-in-35mm-2026-12-26-700pm/"
-        },
-        {
-          "venue_id": "hollywood",
           "datetime": "2026-12-27T13:00",
           "format": "35mm",
           "ticket_url": "https://hollywoodtheatre.org/event/werwulf-in-35mm-2026-12-27-100pm/"
@@ -1044,36 +1083,6 @@
         "Drama"
       ],
       "showtimes": [
-        {
-          "venue_id": "laurelhurst",
-          "datetime": "2026-12-26T12:45:00",
-          "format": null,
-          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=47021"
-        },
-        {
-          "venue_id": "laurelhurst",
-          "datetime": "2026-12-26T15:20:00",
-          "format": null,
-          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=47160"
-        },
-        {
-          "venue_id": "laurelhurst",
-          "datetime": "2026-12-26T16:00:00",
-          "format": null,
-          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=47019"
-        },
-        {
-          "venue_id": "laurelhurst",
-          "datetime": "2026-12-26T18:45:00",
-          "format": null,
-          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=47018"
-        },
-        {
-          "venue_id": "laurelhurst",
-          "datetime": "2026-12-26T21:00:00",
-          "format": null,
-          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=47028"
-        },
         {
           "venue_id": "laurelhurst",
           "datetime": "2026-12-27T12:45:00",
@@ -1262,24 +1271,6 @@
         },
         {
           "venue_id": "hollywood",
-          "datetime": "2026-12-26T14:30",
-          "format": null,
-          "ticket_url": "https://hollywoodtheatre.org/event/the-debut-2026-12-26-230pm/"
-        },
-        {
-          "venue_id": "hollywood",
-          "datetime": "2026-12-26T17:00",
-          "format": null,
-          "ticket_url": "https://hollywoodtheatre.org/event/the-debut-2026-12-26-500pm/"
-        },
-        {
-          "venue_id": "hollywood",
-          "datetime": "2026-12-26T19:30",
-          "format": null,
-          "ticket_url": "https://hollywoodtheatre.org/event/the-debut-2026-12-26-730pm/"
-        },
-        {
-          "venue_id": "hollywood",
           "datetime": "2026-12-27T14:30",
           "format": null,
           "ticket_url": "https://hollywoodtheatre.org/event/the-debut-2026-12-27-230pm/"
@@ -1366,30 +1357,6 @@
         "Action"
       ],
       "showtimes": [
-        {
-          "venue_id": "laurelhurst",
-          "datetime": "2026-12-26T11:45:00",
-          "format": null,
-          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=47023"
-        },
-        {
-          "venue_id": "laurelhurst",
-          "datetime": "2026-12-26T15:00:00",
-          "format": null,
-          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=47024"
-        },
-        {
-          "venue_id": "laurelhurst",
-          "datetime": "2026-12-26T18:15:00",
-          "format": null,
-          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=47025"
-        },
-        {
-          "venue_id": "laurelhurst",
-          "datetime": "2026-12-26T21:25:00",
-          "format": null,
-          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=47029"
-        },
         {
           "venue_id": "laurelhurst",
           "datetime": "2026-12-27T11:45:00",
@@ -1709,22 +1676,28 @@
           "ticket_url": "https://pdx.livingroomtheaters.com/purchase/dune-part-three?showingId=4224075"
         },
         {
-          "venue_id": "omsi",
-          "datetime": "2026-12-26T15:00:00",
+          "venue_id": "living-room",
+          "datetime": "2027-01-02T12:15:00",
           "format": null,
-          "ticket_url": "https://tickets.omsi.edu/events/01a16ae2-1a4e-a565-0c2f-b6787a997843"
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/dune-part-three?showingId=4224076"
         },
         {
-          "venue_id": "omsi",
-          "datetime": "2026-12-26T17:45:00",
+          "venue_id": "living-room",
+          "datetime": "2027-01-02T15:30:00",
           "format": null,
-          "ticket_url": "https://tickets.omsi.edu/events/01a16ae2-1a4e-a565-0c2f-b6787a997843"
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/dune-part-three?showingId=4224077"
         },
         {
-          "venue_id": "omsi",
-          "datetime": "2026-12-26T20:30:00",
+          "venue_id": "living-room",
+          "datetime": "2027-01-02T18:45:00",
           "format": null,
-          "ticket_url": "https://tickets.omsi.edu/events/01a16ae2-1a4e-a565-0c2f-b6787a997843"
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/dune-part-three?showingId=4224078"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2027-01-02T21:40:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/dune-part-three?showingId=4224079"
         },
         {
           "venue_id": "omsi",
@@ -1801,6 +1774,24 @@
         {
           "venue_id": "omsi",
           "datetime": "2027-01-01T19:15:00",
+          "format": null,
+          "ticket_url": "https://tickets.omsi.edu/events/01a16ae2-1a4e-a565-0c2f-b6787a997843"
+        },
+        {
+          "venue_id": "omsi",
+          "datetime": "2027-01-02T14:00:00",
+          "format": null,
+          "ticket_url": "https://tickets.omsi.edu/events/01a16ae2-1a4e-a565-0c2f-b6787a997843"
+        },
+        {
+          "venue_id": "omsi",
+          "datetime": "2027-01-02T16:45:00",
+          "format": null,
+          "ticket_url": "https://tickets.omsi.edu/events/01a16ae2-1a4e-a565-0c2f-b6787a997843"
+        },
+        {
+          "venue_id": "omsi",
+          "datetime": "2027-01-02T19:30:00",
           "format": null,
           "ticket_url": "https://tickets.omsi.edu/events/01a16ae2-1a4e-a565-0c2f-b6787a997843"
         },
@@ -1944,18 +1935,6 @@
         },
         {
           "venue_id": "hollywood",
-          "datetime": "2026-12-26T14:00",
-          "format": "70mm",
-          "ticket_url": "https://hollywoodtheatre.org/event/dune-part-3-in-70mm-2026-12-26-200pm/"
-        },
-        {
-          "venue_id": "hollywood",
-          "datetime": "2026-12-26T18:00",
-          "format": "70mm",
-          "ticket_url": "https://hollywoodtheatre.org/event/dune-part-3-in-70mm-2026-12-26-600pm/"
-        },
-        {
-          "venue_id": "hollywood",
           "datetime": "2026-12-27T14:00",
           "format": "70mm",
           "ticket_url": "https://hollywoodtheatre.org/event/dune-part-3-in-70mm-2026-12-27-200pm/"
@@ -2016,30 +1995,6 @@
         },
         {
           "venue_id": "moreland",
-          "datetime": "2026-12-27T15:30:00",
-          "format": null,
-          "ticket_url": "https://morelandtheater.com/tickets/"
-        },
-        {
-          "venue_id": "moreland",
-          "datetime": "2026-12-29T18:45:00",
-          "format": null,
-          "ticket_url": "https://morelandtheater.com/tickets/"
-        },
-        {
-          "venue_id": "moreland",
-          "datetime": "2026-12-27T12:15:00",
-          "format": null,
-          "ticket_url": "https://morelandtheater.com/tickets/"
-        },
-        {
-          "venue_id": "moreland",
-          "datetime": "2026-12-27T18:45:00",
-          "format": null,
-          "ticket_url": "https://morelandtheater.com/tickets/"
-        },
-        {
-          "venue_id": "moreland",
           "datetime": "2026-12-28T12:15:00",
           "format": null,
           "ticket_url": "https://morelandtheater.com/tickets/"
@@ -2047,12 +2002,6 @@
         {
           "venue_id": "moreland",
           "datetime": "2026-12-28T15:30:00",
-          "format": null,
-          "ticket_url": "https://morelandtheater.com/tickets/"
-        },
-        {
-          "venue_id": "moreland",
-          "datetime": "2026-12-28T18:45:00",
           "format": null,
           "ticket_url": "https://morelandtheater.com/tickets/"
         },
@@ -2079,6 +2028,36 @@
           "datetime": "2026-12-31T12:15:00",
           "format": null,
           "ticket_url": "https://morelandtheater.com/tickets/"
+        },
+        {
+          "venue_id": "moreland",
+          "datetime": "2026-12-29T18:45:00",
+          "format": null,
+          "ticket_url": "https://morelandtheater.com/tickets/"
+        },
+        {
+          "venue_id": "moreland",
+          "datetime": "2026-12-28T18:45:00",
+          "format": null,
+          "ticket_url": "https://morelandtheater.com/tickets/"
+        },
+        {
+          "venue_id": "moreland",
+          "datetime": "2026-12-27T15:30:00",
+          "format": null,
+          "ticket_url": "https://morelandtheater.com/tickets/"
+        },
+        {
+          "venue_id": "moreland",
+          "datetime": "2026-12-27T12:15:00",
+          "format": null,
+          "ticket_url": "https://morelandtheater.com/tickets/"
+        },
+        {
+          "venue_id": "moreland",
+          "datetime": "2026-12-27T18:45:00",
+          "format": null,
+          "ticket_url": "https://morelandtheater.com/tickets/"
         }
       ],
       "imdb_id": "tt31378509",
@@ -2099,21 +2078,10 @@
       "genres": [
         "Animation",
         "Fantasy",
-        "Adventure"
+        "Adventure",
+        "Family"
       ],
       "showtimes": [
-        {
-          "venue_id": "laurelhurst",
-          "datetime": "2026-12-26T12:00:00",
-          "format": null,
-          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=47158"
-        },
-        {
-          "venue_id": "laurelhurst",
-          "datetime": "2026-12-26T21:40:00",
-          "format": null,
-          "ticket_url": "https://3677.formovietickets.com:2235/T.ASP?WCI=bt&Page=PickTickets&SHOWID=47159"
-        },
         {
           "venue_id": "laurelhurst",
           "datetime": "2026-12-27T12:00:00",
@@ -2192,24 +2160,6 @@
       "poster_path": null,
       "genres": [],
       "showtimes": [
-        {
-          "venue_id": "baghdad",
-          "datetime": "2026-12-26T11:00:00",
-          "format": null,
-          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/103875?siteToken=ta6mvcbmchak78n7cqtdb8e3jw"
-        },
-        {
-          "venue_id": "baghdad",
-          "datetime": "2026-12-26T14:45:00",
-          "format": null,
-          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/103863?siteToken=ta6mvcbmchak78n7cqtdb8e3jw"
-        },
-        {
-          "venue_id": "baghdad",
-          "datetime": "2026-12-26T19:00:00",
-          "format": null,
-          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/103870?siteToken=ta6mvcbmchak78n7cqtdb8e3jw"
-        },
         {
           "venue_id": "baghdad",
           "datetime": "2026-12-27T11:00:00",
@@ -2303,12 +2253,6 @@
       "showtimes": [
         {
           "venue_id": "kennedy-school",
-          "datetime": "2026-12-26T16:00:00",
-          "format": null,
-          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/104101?siteToken=wh74yr6fq3am4qbkh72fhcyr4g"
-        },
-        {
-          "venue_id": "kennedy-school",
           "datetime": "2026-12-27T16:00:00",
           "format": null,
           "ticket_url": "https://ticketing.uswest.veezi.com/purchase/104102?siteToken=wh74yr6fq3am4qbkh72fhcyr4g"
@@ -2355,12 +2299,6 @@
         "Comedy"
       ],
       "showtimes": [
-        {
-          "venue_id": "kennedy-school",
-          "datetime": "2026-12-26T13:00:00",
-          "format": null,
-          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/104096?siteToken=wh74yr6fq3am4qbkh72fhcyr4g"
-        },
         {
           "venue_id": "kennedy-school",
           "datetime": "2026-12-27T13:00:00",
@@ -2858,6 +2796,38 @@
       "match_confidence": "verified"
     },
     {
+      "id": 568683,
+      "slug": "national-theatre-live-all-my-sons-2019",
+      "title": "National Theatre Live: All My Sons",
+      "year": 2019,
+      "director": "Ross MacGibbon",
+      "runtime_minutes": 140,
+      "overview": "America, 1947. Despite hard choices and even harder knocks, Joe and Kate Keller are a success story. They have built a home, raised two sons and established a thriving business.  But nothing lasts forever and their contented lives, already shadowed by the loss of their eldest boy to war, are about to shatter. With the return of a figure from the past, long buried truths are forced to the surface and the price of their American dream is laid bare.",
+      "poster_path": "/jWblUug4V4LcMnkJUtF2MhFMl5X.jpg",
+      "genres": [
+        "Drama"
+      ],
+      "showtimes": [
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-27T11:45:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/national-theatre-live-all-my-sons?showingId=4544717"
+        },
+        {
+          "venue_id": "living-room",
+          "datetime": "2026-12-30T18:30:00",
+          "format": null,
+          "ticket_url": "https://pdx.livingroomtheaters.com/purchase/national-theatre-live-all-my-sons?showingId=4544718"
+        }
+      ],
+      "imdb_id": "tt9382224",
+      "rt_score": 100,
+      "imdb_rating": 8.3,
+      "metacritic_score": null,
+      "match_confidence": "verified"
+    },
+    {
       "id": 1458099,
       "slug": "the-only-living-pickpocket-in-new-york-2026",
       "title": "The Only Living Pickpocket In New York",
@@ -3060,12 +3030,6 @@
       "showtimes": [
         {
           "venue_id": "omsi",
-          "datetime": "2026-12-26T13:00:00",
-          "format": null,
-          "ticket_url": "https://tickets.omsi.edu/events/019e4239-a7c0-1590-2d4f-a3686e412dc4"
-        },
-        {
-          "venue_id": "omsi",
           "datetime": "2026-12-27T11:00:00",
           "format": null,
           "ticket_url": "https://tickets.omsi.edu/events/019e4239-a7c0-1590-2d4f-a3686e412dc4"
@@ -3159,6 +3123,18 @@
           "datetime": "2027-01-01T15:00:00",
           "format": null,
           "ticket_url": "https://tickets.omsi.edu/events/019e4239-a7c0-1590-2d4f-a3686e412dc4"
+        },
+        {
+          "venue_id": "omsi",
+          "datetime": "2027-01-02T11:00:00",
+          "format": null,
+          "ticket_url": "https://tickets.omsi.edu/events/019e4239-a7c0-1590-2d4f-a3686e412dc4"
+        },
+        {
+          "venue_id": "omsi",
+          "datetime": "2027-01-02T13:00:00",
+          "format": null,
+          "ticket_url": "https://tickets.omsi.edu/events/019e4239-a7c0-1590-2d4f-a3686e412dc4"
         }
       ],
       "imdb_id": "tt42702648",
@@ -3221,6 +3197,12 @@
           "datetime": "2027-01-01T16:00:00",
           "format": null,
           "ticket_url": "https://tickets.omsi.edu/events/019987c5-cb0c-bec3-97a1-13641c5b3233"
+        },
+        {
+          "venue_id": "omsi",
+          "datetime": "2027-01-02T12:00:00",
+          "format": null,
+          "ticket_url": "https://tickets.omsi.edu/events/019987c5-cb0c-bec3-97a1-13641c5b3233"
         }
       ],
       "imdb_id": "tt22077760",
@@ -3242,12 +3224,6 @@
         "Documentary"
       ],
       "showtimes": [
-        {
-          "venue_id": "omsi",
-          "datetime": "2026-12-26T14:00:00",
-          "format": null,
-          "ticket_url": "https://tickets.omsi.edu/events/0198619f-8f24-533c-aabc-fc55e1a1e16e"
-        },
         {
           "venue_id": "omsi",
           "datetime": "2026-12-28T14:00:00",
@@ -3286,6 +3262,34 @@
       "match_confidence": "verified"
     },
     {
+      "id": 303,
+      "slug": "notorious-1946",
+      "title": "Notorious",
+      "year": 1946,
+      "director": "Alfred Hitchcock",
+      "runtime_minutes": 103,
+      "overview": "In order to help bring Nazis to justice, U.S. government agent T.R. Devlin recruits Alicia Huberman, the American daughter of a convicted German war criminal, as a spy. As they begin to fall for one another, Alicia is instructed to win the affections of Alexander Sebastian, a Nazi hiding out in Brazil. When Sebastian becomes serious about his relationship with Alicia, the stakes get higher, and Devlin must watch her slip further undercover.",
+      "poster_path": "/yUjKnpColooH88BFQJwwgNOQ56N.jpg",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Thriller"
+      ],
+      "showtimes": [
+        {
+          "venue_id": "cinema-21",
+          "datetime": "2027-01-02T11:00",
+          "format": null,
+          "ticket_url": "https://ticketing.uswest.veezi.com/purchase/31190?siteToken=02fhxgcv98zq7pswjm69s8n9tc"
+        }
+      ],
+      "imdb_id": "tt0038787",
+      "rt_score": 96,
+      "imdb_rating": 7.9,
+      "metacritic_score": 100,
+      "match_confidence": "verified"
+    },
+    {
       "id": null,
       "slug": "severin-presents-viy",
       "title": "Severin Presents – VIY",
@@ -3309,6 +3313,61 @@
           "ticket_url": "https://hollywoodtheatre.org/event/severin-presents-viy-2026-12-28-800pm/"
         }
       ]
+    },
+    {
+      "id": 11824,
+      "slug": "teen-wolf-1985",
+      "title": "Teen Wolf",
+      "year": 1985,
+      "director": "Rod Daniel",
+      "runtime_minutes": 92,
+      "overview": "When a shy teenager's new-found powers help him score at basketball - and with the popular girls - he has some pretty hairy decisions to make.",
+      "poster_path": "/bv9rY9eoue2Hat6tcvrKVQ0ow8v.jpg",
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Romance"
+      ],
+      "showtimes": [
+        {
+          "venue_id": "tomorrow",
+          "datetime": "2027-01-02T16:00",
+          "format": null,
+          "ticket_url": "https://tomorrowtheater.org/showtimes/teen-wolf-1-2-27-400-pm/"
+        }
+      ],
+      "imdb_id": "tt0090142",
+      "rt_score": 46,
+      "imdb_rating": 6.1,
+      "metacritic_score": 25,
+      "match_confidence": "verified"
+    },
+    {
+      "id": 814,
+      "slug": "an-american-werewolf-in-london-1981",
+      "title": "An American Werewolf in London",
+      "year": 1981,
+      "director": "John Landis",
+      "runtime_minutes": 97,
+      "overview": "American tourists David and Jack are savagely attacked by an unidentified animal while hiking on the Yorkshire Moors. After retiring to the home of a beautiful nurse to recuperate, David soon begins experiencing disturbing changes to his body and mind.",
+      "poster_path": "/hVEqUASJmCQaolkKFEySCHZ8uKG.jpg",
+      "genres": [
+        "Comedy",
+        "Horror"
+      ],
+      "showtimes": [
+        {
+          "venue_id": "tomorrow",
+          "datetime": "2027-01-02T19:00",
+          "format": null,
+          "ticket_url": "https://tomorrowtheater.org/showtimes/an-american-werewolf-in-london-1-2-27-700-pm/"
+        }
+      ],
+      "imdb_id": "tt0082010",
+      "rt_score": 81,
+      "imdb_rating": 7.5,
+      "metacritic_score": 55,
+      "match_confidence": "verified"
     },
     {
       "id": 1260649,
