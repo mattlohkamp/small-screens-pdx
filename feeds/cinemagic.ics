@@ -10,24 +10,6 @@ X-WR-TIMEZONE:America/Los_Angeles
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:cinemagic-20261231T150000-you-can-see-everything-2026@small-screens-pdx
-DTSTAMP:20261104T202843Z
-DTSTART:20261231T230000Z
-DTEND:20270101T015500Z
-SUMMARY:You Can See Everything (2026)
-LOCATION:The Cinemagic Theater\, 2021 SE Hawthorne Blvd\, Portland OR
-GEO:45.5122;-122.6366
-DESCRIPTION:Dir. Nathan Fielder · 175 min\n\nThirty-four days before she's
-  sent to prison\, notorious Silicon Valley founder Elizabeth Holmes invite
- s a skeptical film crew to document her every move. What begins as an inti
- mate portrait of an enigmatic felon becomes a mind-bending three-year jour
- ney into the abyss.\n\nTickets: https://tickets.thecinemagictheater.com/ch
- eckout/showing/you-can-see-everything/4513020/\n\nMore showtimes: https://
- mattlohkamp.github.io/small-screens-pdx/
-URL:https://tickets.thecinemagictheater.com/checkout/showing/you-can-see-ev
- erything/4513020/
-END:VEVENT
-BEGIN:VEVENT
 UID:cinemagic-20270101T190000-teenage-sex-and-death-at-camp-miasma-2026@sma
  ll-screens-pdx
 DTSTAMP:20261226T090212Z
@@ -275,5 +257,38 @@ DESCRIPTION:Dir. Jane Schoenbrun · 112 min\n\nAfter years of slapdash sequ
  -pdx/
 URL:https://tickets.thecinemagictheater.com/checkout/showing/teenage-sex-an
  d-death-at-camp-miasma/4513282/
+END:VEVENT
+BEGIN:VEVENT
+UID:cinemagic-20270107T163000-obsession-2026@small-screens-pdx
+DTSTAMP:20261227T092554Z
+DTSTART:20270108T003000Z
+DTEND:20270108T021900Z
+SUMMARY:Obsession (2026)
+LOCATION:The Cinemagic Theater\, 2021 SE Hawthorne Blvd\, Portland OR
+GEO:45.5122;-122.6366
+DESCRIPTION:Dir. Curry Barker · 109 min\n\nAfter breaking the mysterious "
+ One Wish Willow" to win his crush's heart\, a hopeless romantic finds hims
+ elf getting exactly what he asked for but soon discovers that some desires
+  come at a dark\, sinister price.\n\nTickets: https://tickets.thecinemagic
+ theater.com/checkout/showing/obsession/4513293/\n\nMore showtimes: https:/
+ /mattlohkamp.github.io/small-screens-pdx/
+URL:https://tickets.thecinemagictheater.com/checkout/showing/obsession/4513
+ 293/
+END:VEVENT
+BEGIN:VEVENT
+UID:cinemagic-20270107T190000-mccabe-mrs-miller-1971@small-screens-pdx
+DTSTAMP:20261228T102054Z
+DTSTART:20270108T030000Z
+DTEND:20270108T050000Z
+SUMMARY:McCabe & Mrs. Miller (1971)
+LOCATION:The Cinemagic Theater\, 2021 SE Hawthorne Blvd\, Portland OR
+GEO:45.5122;-122.6366
+DESCRIPTION:Dir. Robert Altman · 120 min\n\nA gambler and a prostitute bec
+ ome thriving business partners in a remote Old West mining town until a la
+ rge corporation arrives on the scene.\n\nTickets: https://tickets.thecinem
+ agictheater.com/checkout/showing/mccabe-mrs-miller/4512992/\n\nMore showti
+ mes: https://mattlohkamp.github.io/small-screens-pdx/
+URL:https://tickets.thecinemagictheater.com/checkout/showing/mccabe-mrs-mil
+ ler/4512992/
 END:VEVENT
 END:VCALENDAR
